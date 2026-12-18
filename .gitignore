@@ -7,3 +7,4 @@ dist/
 research/scrape/pages/*.html
 # Public repo: scraped images include licensed stock from the old site. Their own photos live in brand/images/.
 research/scrape/images/
+website/.impeccable/review/

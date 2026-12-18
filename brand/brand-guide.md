@@ -6,7 +6,7 @@
 - **Primary:** `logos/overholt-heating-air-logo-mascot-horizontal.png`, 4525 x 1623 transparent PNG: the Big O mascot + "Overholt" slab wordmark + red "HEATING & AIR" pill + script slogan. Source: their site (`brand/image-manifest.csv`).
 - **Mascot alone:** `logos/overholt-big-o-mascot.png` (700 x 680). Favicon set: `logos/overholt-site-icon-32/180/192.png`.
 - **Light/dark:** one full-color version only. It reads on white and cream. On navy it needs a white or cream plate behind it (the navy wordmark disappears).
-- **Minimum size:** horizontal logo 180px wide on screen (the slogan becomes unreadable below about 260px, so header use at small sizes should hide the slogan by cropping to mascot + wordmark if a cropped file is made).
+- **Minimum size:** about 260px wide for the full logo with a readable slogan. The staging header uses it at 150-250px, where the wordmark stays readable and the slogan is decorative. Make a mascot + wordmark crop (no slogan) for small sizes, then set its own minimum.
 - **Missing:** no vector (SVG/AI/EPS) and no slogan-free or one-color version. Ask the owner for the original files from whoever designed the van wrap.
 
 ## 2. Colors
@@ -20,7 +20,9 @@
 | Logo red | `#ED3532` | decorative only: mascot, rules, large display accents |
 | Brand blue | `#0D72B9` | secondary buttons, icons, accents |
 | Link blue | `#0B5F9C` | body-text links on white or cream |
-| Cream | `#F7F3EC` | alternate section background (warm, echoes the mascot's gloves and their tan) |
+| Wrap-blue tint | `#EEF4FA` | alternate section background on the staged homepage (a pale tint of their blue, chosen over cream at build to stay in the van-wrap palette) |
+| Cream | `#F7F3EC` | reserve only (proposed at Checkpoint 1, not used on the staged homepage) |
+| Soft navy text | `#C9D6E4` | secondary text on navy |
 | Ink | `#14202E` | body text |
 | Slate | `#4F5B69` | secondary text |
 
@@ -38,6 +40,9 @@
 | Cream on navy | 12.51:1 | AAA |
 | Light red `#FF6B66` on navy | 4.97:1 | AA (red accents inside the navy hero) |
 | Logo red on navy | 3.40:1 | large/decorative only |
+| Ink / navy / slate / link blue on wrap-blue tint | 14.86 / 12.49 / 6.25 / 6.05:1 | AA body (all) |
+| Soft navy `#C9D6E4` on navy / on footer navy `#13243A` | 9.37 / 10.6:1 | AA body |
+| Pale pink `#FFE3E2` on CTA red | 4.17:1 | fails body text: don't use (captions on red stay white, 5.05:1) |
 
 ## 3. Typography
 - **Current site:** Open Sans (body, 140 uses), Bree Serif (headings, 61), plus leftover Thrive fonts (Josefin Sans, Ubuntu, Playfair Display, Roboto, Barlow). Too many families.
@@ -59,7 +64,7 @@ Three real lines that capture how they talk:
 - "Available. Affordable. Efficient. No BS or upselling like you get with others." (Google review, B D, 2026-06-15)
 
 **CTAs:** "Call (440) 944-1202" (primary, always the number itself), "Request an appointment" (secondary). Avoid "Submit," "Learn more" alone, "Get started."
-**Words to avoid:** see `foundation/voice.md` "Never sound like this" and the Anti Slop list. Also avoid ALL CAPS phrases.
+**Words to avoid:** see `foundation/voice.md` "Never sound like this" and the Anti Slop list. Also avoid ALL CAPS phrases. These rules apply to our own copy only: verbatim customer reviews keep their original spelling, capitalization and punctuation.
 
 ## 6. Canonical NAP
 ```
@@ -68,7 +73,7 @@ Willoughby, OH 44094 (service-area business)
 (440) 944-1202
 ```
 - Phone link: `tel:+14409441202`. Schema telephone: `+1-440-944-1202`.
-- Street address and suite are **not shown** on the site or in schema until the owner confirms the GBP is set as a service-area business. Mailing address on file: 5900 Som Center Rd, Suite 12-157, Willoughby, OH 44094.
+- City-level only ("Willoughby, OH") on the site and in schema. The mailbox suite (Suite 12-157) never goes in schema or citations, even after confirmation. Use a street address only if Brad supplies a real base address. Mailing address on file (internal only): 5900 Som Center Rd, Suite 12-157, Willoughby, OH 44094.
 - **Where it currently differs:**
   - GBP shows the full street address publicly and writes it "5900 SOM Ctr Rd Suite 12-157" (site writes "Som Center Rd • Suite 12-157").
   - Old site shows two extra numbers in hidden tel: buttons: (440) 664-2787 and (440) 291-3169 (likely ad tracking).

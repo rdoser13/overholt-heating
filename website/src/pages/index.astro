@@ -37,7 +37,7 @@ const steps = [
 const services = [
   {
     name: 'Furnace and boiler repair',
-    body: "We repair all makes and models, even if we didn't do the original installation. Every repair includes a carbon monoxide test.",
+    body: "We repair all makes and models, even if we didn't do the original installation.",
   },
   {
     name: 'Air conditioning repair',
@@ -45,11 +45,11 @@ const services = [
   },
   {
     name: 'Furnace and AC replacement',
-    body: 'We walk you through all available options for a new system, then install it with care. The day a furnace or air conditioner goes in matters for every year after.',
+    body: 'Replacing a furnace or air conditioner in Lake County? We walk you through all available options and what each one costs, so you can make an informed decision. Financing is available through Synchrony, subject to credit approval.',
   },
   {
     name: 'Maintenance and the Comfort Club',
-    body: 'Tune-ups cover cleaning, lubrication, a refrigerant check, carbon monoxide testing, drain clearing and more. Comfort Club members get two visits a year included and priority scheduling.',
+    body: 'Tune-ups cover cleaning, lubrication, a refrigerant check, carbon monoxide testing, drain clearing and more. Comfort Club members get two visits a year included, plus priority scheduling when the system fails.',
   },
   {
     name: 'Plumbing and water heaters',
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: 'How much does an HVAC service call cost?',
-    a: 'It depends on the job and the time of day. Call and ask for the current service charge. Once we find the problem, we go over every option and its cost before any work starts.',
+    a: 'Call and ask for the current service charge. Once we find the problem, we go over every option and its cost before any work starts.',
   },
   {
     q: 'How will I know when the technician is coming?',
@@ -106,7 +106,7 @@ const schema = [
     logo: `${base}images/overholt-heating-air-logo.png`,
     foundingDate: String(site.founded),
     founder: { '@type': 'Person', name: 'Robert Overholt' },
-    address: { '@type': 'PostalAddress', addressLocality: 'Willoughby', addressRegion: 'OH', addressCountry: 'US' },
+    address: { '@type': 'PostalAddress', addressLocality: 'Willoughby', addressRegion: 'OH', postalCode: '44094', addressCountry: 'US' },
     areaServed: [
       ...site.cities.map((c) => ({ '@type': 'City', name: `${c}, OH` })),
       { '@type': 'AdministrativeArea', name: 'Lake County, OH' },
@@ -177,7 +177,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   <section class="facts" aria-label="Quick facts">
     <ul class="wrap facts-row">
       <li><strong>Since 1968</strong> in Willoughby</li>
-      <li><strong>24/7</strong> real people on the phone</li>
+      <li><strong>24/7</strong> phone answering</li>
       <li><strong>All makes and models</strong> repaired</li>
       <li><strong>No subcontractors</strong></li>
       <li><strong>{site.license}</strong></li>
@@ -264,7 +264,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   <section id="reviews" class="reviews" aria-labelledby="reviews-title">
     <div class="wrap">
       <div class="reviews-head">
-        <h2 id="reviews-title">Rated {site.rating.value} out of 5 by {site.rating.count} customers on Google</h2>
+        <h2 id="reviews-title">Rated {site.rating.value} out of 5 from {site.rating.count} Google reviews</h2>
         <a class="reviews-link" href={site.googleUrl}>Read every review on Google</a>
       </div>
       <div class="review-grid">
@@ -289,7 +289,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
       <div class="about-copy">
         <h2 id="about-title">Serving Willoughby since 1968</h2>
         <p>{site.entity}</p>
-        <p>Robert Overholt started the company in 1968. His son Brad took over in 1999. The Big O stands for the same promise we've always made: if your furnace won't go, we'll come out and get it going.</p>
+        <p>Robert Overholt started the company in 1968. His son Brad took over in 1999. Our slogan still says it best: if your furnace won't go, call the Big O.</p>
         <ul class="promises">
           <li>Our own technicians, no subcontractors</li>
           <li>All makes and models, whoever installed them</li>
@@ -299,8 +299,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
       </div>
       <figure class="about-van">
         <picture>
-          <source srcset="/images/hvac-service-van-willoughby-oh-overholt-big-o.webp" type="image/webp" />
-          <img src="/images/hvac-service-van-willoughby-oh-overholt-big-o.jpg" alt="Overholt Heating & Air van wrap with the Big O mascot and the slogan If your furnace won't go, call the Big O" width="1600" height="1016" decoding="async" />
+          <img src="/images/hvac-service-van-willoughby-oh-overholt-big-o.jpg" alt="Overholt Heating & Air van wrap with the Big O mascot and the slogan If your furnace won't go, call the Big O" width="1600" height="1016" />
         </picture>
       </figure>
     </div>
@@ -334,7 +333,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
     <div class="wrap closer-grid">
       <div class="closer-copy">
         <h2 id="closer-title">Furnace out? AC down? Call the Big O.</h2>
-        <p>A real person answers 24 hours a day, 7 days a week. Tell us what's going on and we'll set up your visit.</p>
+        <p>We answer 24 hours a day, 7 days a week. Tell us what's going on and we'll set up your visit.</p>
         <a class="closer-phone" href={`tel:${site.phoneE164}`}>{site.phone}</a>
       </div>
       <form class="request" action="#" method="post" aria-describedby="form-status" onsubmit="return false;">
@@ -512,7 +511,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   .review figcaption { font-size: 0.95rem; color: var(--slate); font-weight: 600; }
   .review-lead { background: var(--red); border-color: var(--red); }
   .review-lead p { font-family: var(--font-head); font-weight: 600; font-size: 1.45rem; line-height: 1.3; color: var(--white); }
-  .review-lead figcaption { color: #ffe3e2; }
+  .review-lead figcaption { color: var(--white); }
 
   /* ---------- About ---------- */
   .about { padding: var(--space-xl) 0; background: var(--tint); }
