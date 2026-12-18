@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T20:39:21+00:00",
+  "title": "Design System: Overholt Heating & Air Conditioning",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Wrap Navy",
+        "canonical": "#192e45",
+        "oklch": "oklch(29.5% 0.050 252)",
+        "tonalRamp": [
+          "#030c18",
+          "#172637",
+          "#314458",
+          "#4e637c",
+          "#6e859f",
+          "#92a7bf",
+          "#b8cbe1",
+          "#dff1ff"
+        ]
+      },
+      "navy-deep": {
+        "role": "primary",
+        "displayName": "Night Navy",
+        "canonical": "#13243a",
+        "oklch": "oklch(25.8% 0.048 255)",
+        "tonalRamp": [
+          "#040b18",
+          "#192636",
+          "#344357",
+          "#50637b",
+          "#71849e",
+          "#95a7bf",
+          "#bacbe0",
+          "#e1f0ff"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Brand Blue",
+        "canonical": "#0d72b9",
+        "oklch": "oklch(53.7% 0.138 247)",
+        "tonalRamp": [
+          "#00082d",
+          "#002553",
+          "#00447c",
+          "#0065a7",
+          "#3587cc",
+          "#65abea",
+          "#92d0ff",
+          "#bff5ff"
+        ]
+      },
+      "link": {
+        "role": "secondary",
+        "displayName": "Link Blue",
+        "canonical": "#0b5f9c",
+        "oklch": "oklch(47.3% 0.122 248)",
+        "tonalRamp": [
+          "#000929",
+          "#00264e",
+          "#004475",
+          "#1d659f",
+          "#4387c4",
+          "#6fabe3",
+          "#9acfff",
+          "#c5f4ff"
+        ]
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Call Red",
+        "canonical": "#d42a27",
+        "oklch": "oklch(56.5% 0.205 28)",
+        "tonalRamp": [
+          "#300000",
+          "#5a0000",
+          "#870000",
+          "#b60e14",
+          "#df423a",
+          "#ff7366",
+          "#ffa091",
+          "#ffccbe"
+        ]
+      },
+      "red-logo": {
+        "role": "tertiary",
+        "displayName": "Logo Red",
+        "canonical": "#ed3532",
+        "oklch": "oklch(61.9% 0.220 27)",
+        "tonalRamp": [
+          "#320000",
+          "#5d0000",
+          "#8b0000",
+          "#bb0009",
+          "#e43934",
+          "#ff6e62",
+          "#ff9c8e",
+          "#ffc9bb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#14202e",
+        "oklch": "oklch(23.9% 0.032 253)",
+        "tonalRamp": [
+          "#060c14",
+          "#1d2630",
+          "#384350",
+          "#556372",
+          "#768495",
+          "#99a6b6",
+          "#bfcad9",
+          "#e5f0fc"
+        ]
+      },
+      "slate": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#4f5b69",
+        "oklch": "oklch(46.6% 0.027 252)",
+        "tonalRamp": [
+          "#060c12",
+          "#1e262f",
+          "#39434e",
+          "#576270",
+          "#788492",
+          "#9ba6b4",
+          "#c0cad6",
+          "#e6f0fa"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Wrap Tint",
+        "canonical": "#eef4fa",
+        "oklch": "oklch(96.4% 0.010 248)",
+        "tonalRamp": [
+          "#080c0f",
+          "#21262a",
+          "#3e4347",
+          "#5d6267",
+          "#7e8388",
+          "#a0a6ab",
+          "#c4cad0",
+          "#e9eff5"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d5e0eb",
+        "oklch": "oklch(90.2% 0.019 248)",
+        "tonalRamp": [
+          "#050c13",
+          "#1e262e",
+          "#3a434c",
+          "#59626c",
+          "#7a848e",
+          "#9ca6b1",
+          "#c0cbd5",
+          "#e5f0fb"
+        ]
+      },
+      "on-dark-soft": {
+        "role": "neutral",
+        "displayName": "On-Dark Soft",
+        "canonical": "#c9d6e4",
+        "oklch": "oklch(87.0% 0.024 250)",
+        "tonalRamp": [
+          "#070c11",
+          "#1f262e",
+          "#3a434d",
+          "#58626e",
+          "#788490",
+          "#9ca6b2",
+          "#c1cad5",
+          "#e7f0f9"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "red-press": {
+        "role": "tertiary",
+        "displayName": "Pressed Red",
+        "canonical": "#b9221f"
+      },
+      "star-gold": {
+        "role": "neutral",
+        "displayName": "Star Gold",
+        "canonical": "#f6b93b"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero slogan, closer headline, 404 headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Route stop heads, service names, form heading, footer name."
+      },
+      "quote-feature": {
+        "displayName": "Quote Feature",
+        "purpose": "Featured customer quotes only: pull-quote story and red lead review."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text; never below 1.125rem."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Paragraph under a section H2, in slate."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, buttons, FAQ questions, form labels, city pills, fact row."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Review attributions, photo note, footer base line."
+      }
+    },
+    "shadows": [
+      {
+        "name": "photo-lift",
+        "value": "0 10px 30px -12px rgba(19, 36, 58, 0.35)",
+        "purpose": "Technician photos and the van image."
+      },
+      {
+        "name": "call-glow",
+        "value": "0 8px 20px -10px rgba(212, 42, 39, 0.8)",
+        "purpose": "Under every red call pill."
+      },
+      {
+        "name": "panel-on-red",
+        "value": "0 24px 50px -24px rgba(60, 8, 8, 0.6)",
+        "purpose": "The request form panel on the red closer."
+      },
+      {
+        "name": "mascot-drop",
+        "value": "drop-shadow(0 18px 24px rgba(8, 18, 32, 0.45))",
+        "purpose": "filter on the Big O cut-out in the hero."
+      },
+      {
+        "name": "stop-ring",
+        "value": "0 0 0 6px #ffffff",
+        "purpose": "White ring around route stop circles that cuts the route line."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero entrance: band sweep (900ms, blue +80ms) and mascot settle (800ms, 250ms delay). Off under reduced motion."
+      },
+      {
+        "name": "state-fast",
+        "value": "160ms ease-out",
+        "purpose": "Button background, lift and shadow changes."
+      },
+      {
+        "name": "chevron",
+        "value": "200ms ease-out",
+        "purpose": "FAQ chevron rotation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "520px"
+      },
+      {
+        "name": "footer-stack",
+        "value": "760px"
+      },
+      {
+        "name": "hero-route-stack",
+        "value": "860px"
+      },
+      {
+        "name": "grid-stack",
+        "value": "960px"
+      },
+      {
+        "name": "nav-hide",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Call Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red pill that always carries the phone icon and the real number. Every primary action.",
+      "html": "<a class=\"ds-btn ds-btn-red\" href=\"tel:+14409441202\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"/></svg><span>Call (440) 944-1202</span></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3.25rem;padding:0.8rem 1.6rem;border-radius:999px;font-family:var(--font-body,'Source Sans 3',system-ui,sans-serif);font-weight:700;font-size:1.1rem;line-height:1.1;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color 160ms ease-out,transform 160ms ease-out}.ds-btn svg{width:1.2em;height:1.2em;flex:none}.ds-btn-red{background:var(--red,#d42a27);color:#fff;box-shadow:0 8px 20px -10px rgba(212,42,39,0.8)}.ds-btn-red:hover{background:#b9221f;transform:translateY(-1px)}.ds-btn-red:focus-visible{outline:3px solid var(--blue,#0d72b9);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Button (on dark)",
+      "kind": "button",
+      "refersTo": "button-ghost-on-dark",
+      "description": "Secondary route on navy fields only.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-btn ds-btn-ghost\" href=\"#visit\">See how a visit works</a></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3.25rem;padding:0.8rem 1.6rem;border-radius:999px;font-family:var(--font-body,'Source Sans 3',system-ui,sans-serif);font-weight:700;font-size:1.1rem;line-height:1.1;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color 160ms ease-out,transform 160ms ease-out}.ds-btn svg{width:1.2em;height:1.2em;flex:none}.ds-dark{background:var(--navy,#192e45);padding:1.5rem}.ds-btn-ghost{color:#fff;border-color:rgba(255,255,255,0.75)}.ds-btn-ghost:hover{background:rgba(255,255,255,0.12)}.ds-btn-ghost:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "header-call",
+      "description": "Sticky white header: logo left, in-page links, red call pill right.",
+      "html": "<header class=\"ds-head\"><span class=\"ds-logo\">Overholt</span><nav><a href=\"#services\">Services</a><a href=\"#visit\">How a visit works</a><a href=\"#reviews\">Reviews</a></nav><a class=\"ds-btn ds-btn-red ds-head-call\" href=\"tel:+14409441202\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"/></svg><span>Call 24/7 (440) 944-1202</span></a></header>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3.25rem;padding:0.8rem 1.6rem;border-radius:999px;font-family:var(--font-body,'Source Sans 3',system-ui,sans-serif);font-weight:700;font-size:1.1rem;line-height:1.1;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color 160ms ease-out,transform 160ms ease-out}.ds-btn svg{width:1.2em;height:1.2em;flex:none}.ds-head{display:flex;align-items:center;gap:1.5rem;min-height:4.75rem;padding:0 1.25rem;background:rgba(255,255,255,0.97);border-bottom:1px solid var(--line,#d5e0eb)}.ds-logo{font-family:'Zilla Slab',Rockwell,Georgia,serif;font-weight:700;font-size:1.6rem;color:var(--navy,#192e45)}.ds-head nav{margin-left:auto;display:flex;gap:1.4rem}.ds-head nav a{color:var(--navy,#192e45);font-weight:600;font-size:1rem;text-decoration:none}.ds-head nav a:hover{color:var(--red,#d42a27);text-decoration:underline}.ds-head-call{min-height:2.9rem;padding:0.6rem 1.15rem;font-size:1rem;background:var(--red,#d42a27);color:#fff;box-shadow:0 8px 20px -10px rgba(212,42,39,0.8)}.ds-head-call:hover{background:#b9221f}"
+    },
+    {
+      "name": "City Pills",
+      "kind": "chip",
+      "refersTo": "city-pill",
+      "description": "Service-area cities; the home city is first and inverted to navy.",
+      "html": "<ul class=\"ds-cities\"><li>Willoughby</li><li>Mentor</li><li>Eastlake</li><li>Wickliffe</li></ul>",
+      "css": ".ds-cities{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:0.55rem}.ds-cities li{padding:0.45rem 1rem;border-radius:999px;background:var(--tint,#eef4fa);color:var(--navy,#192e45);font-weight:600;font-size:1rem;border:1px solid var(--line,#d5e0eb);font-family:'Source Sans 3',system-ui,sans-serif}.ds-cities li:first-child{background:var(--navy,#192e45);color:#fff;border-color:var(--navy,#192e45)}"
+    },
+    {
+      "name": "Review Card",
+      "kind": "card",
+      "refersTo": "review-card",
+      "description": "Verbatim Google review with gold stars and a slate attribution.",
+      "html": "<figure class=\"ds-review\"><span class=\"ds-stars\" aria-label=\"5 out of 5 stars\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z\"/></svg></span><blockquote><p>“Available. Affordable. Efficient. No BS or upselling like you get with others.”</p></blockquote><figcaption>B D, Google review, June 2026</figcaption></figure>",
+      "css": ".ds-review{margin:0;max-width:22rem;padding:1.4rem 1.4rem 1.2rem;border:1px solid var(--line,#d5e0eb);border-radius:14px;background:#fff;font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink,#14202e);font-size:1.125rem;line-height:1.6}.ds-stars{display:inline-flex;gap:2px;color:#f6b93b}.ds-stars svg{width:1rem;height:1rem}.ds-review blockquote{margin:0.5rem 0 0.75rem}.ds-review p{margin:0}.ds-review figcaption{font-size:0.95rem;color:var(--slate,#4f5b69);font-weight:600}"
+    },
+    {
+      "name": "Lead Review Card",
+      "kind": "card",
+      "refersTo": "review-card-lead",
+      "description": "The one red card that leads the review grid; slab quote, white attribution.",
+      "html": "<figure class=\"ds-review-lead\"><blockquote><p>“Always friendly, punctual and great service. Our family has been using their service for over 45 years.”</p></blockquote><figcaption>Jerry Garcia, Google review, April 2025</figcaption></figure>",
+      "css": ".ds-review-lead{margin:0;max-width:22rem;padding:1.4rem 1.4rem 1.2rem;border-radius:14px;background:var(--red,#d42a27)}.ds-review-lead blockquote{margin:0 0 0.75rem}.ds-review-lead p{margin:0;font-family:'Zilla Slab',Rockwell,Georgia,serif;font-weight:600;font-size:1.45rem;line-height:1.3;color:#fff}.ds-review-lead figcaption{font-family:'Source Sans 3',system-ui,sans-serif;font-size:0.95rem;font-weight:600;color:#fff}"
+    },
+    {
+      "name": "Visit Route",
+      "kind": "custom",
+      "refersTo": "route-proof",
+      "description": "Signature: numbered stops on a red-to-blue line, each backed by a customer's words.",
+      "html": "<ol class=\"ds-route\"><li class=\"ds-stop\"><span class=\"ds-num\" aria-hidden=\"true\">1</span><div><h3>A real person answers.</h3><p>Call any hour of any day. We set a day and a time window.</p></div><figure class=\"ds-proof\"><blockquote><p>“Reached out on a Sunday and got an appointment Monday.”</p></blockquote><figcaption>Theresa Sulek, Google review, November 2026</figcaption></figure></li><li class=\"ds-stop\"><span class=\"ds-num\" aria-hidden=\"true\">2</span><div><h3>You get a heads-up before we arrive.</h3><p>We call or text about 30 minutes before we pull up.</p></div><figure class=\"ds-proof\"><blockquote><p>“I got a text message and a picture of who to expect at my door.”</p></blockquote><figcaption>EM B, Google review, September 2026</figcaption></figure></li></ol>",
+      "css": ".ds-route{list-style:none;margin:0;padding:0;position:relative;font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink,#14202e);font-size:1.125rem;line-height:1.6}.ds-route::before{content:'';position:absolute;top:1.5rem;bottom:1.5rem;left:1.45rem;width:3px;background:linear-gradient(#d42a27,#0d72b9);border-radius:3px}.ds-stop{display:grid;grid-template-columns:3rem 1fr 1fr;gap:0.5rem 2.25rem;align-items:start;padding:1.4rem 0;border-bottom:1px solid var(--line,#d5e0eb);position:relative}.ds-stop:last-child{border-bottom:0}.ds-num{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;background:var(--red,#d42a27);color:#fff;font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:1.35rem;box-shadow:0 0 0 6px #fff;position:relative;z-index:1}.ds-stop h3{font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:1.35rem;line-height:1.2;color:var(--navy,#192e45);margin:0.45rem 0 0.5rem}.ds-stop p{margin:0}.ds-proof{margin:0.35rem 0 0;padding:1rem 1.2rem;background:var(--tint,#eef4fa);border-radius:14px}.ds-proof blockquote{margin:0}.ds-proof p{margin:0 0 0.4rem;font-size:1.05rem;color:var(--navy,#192e45);font-style:italic}.ds-proof figcaption{font-size:0.92rem;color:var(--slate,#4f5b69)}"
+    },
+    {
+      "name": "Wrap Hero",
+      "kind": "custom",
+      "description": "Signature: flat navy field, slab slogan, ray disc and the blue/red/white swoosh bands.",
+      "html": "<section class=\"ds-hero\"><div class=\"ds-hero-copy\"><h1>If your furnace won't go... call the Big O.<span>Your HVAC company in Willoughby, OH, since 1968.</span></h1></div><div class=\"ds-disc\" aria-hidden=\"true\"></div><svg class=\"ds-bands\" viewBox=\"0 0 1440 200\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path fill=\"#0d72b9\" d=\"M0 92 C 360 40, 760 30, 1440 70 L1440 200 L0 200 Z\"/><path fill=\"#ed3532\" d=\"M0 132 C 420 82, 860 76, 1440 112 L1440 200 L0 200 Z\"/><path fill=\"#fff\" d=\"M0 176 C 480 150, 940 148, 1440 166 L1440 200 L0 200 Z\"/></svg></section>",
+      "css": ".ds-hero{position:relative;overflow:hidden;isolation:isolate;background:var(--navy,#192e45);min-height:22rem;padding:2rem 1.5rem 0}.ds-hero-copy{position:relative;z-index:2;max-width:55%}.ds-hero h1{margin:0;font-family:'Zilla Slab',Rockwell,Georgia,serif;font-weight:700;font-size:2.6rem;line-height:1.02;letter-spacing:-0.015em;color:#fff}.ds-hero h1 span{display:block;margin-top:0.8rem;font-family:'Source Sans 3',system-ui,sans-serif;font-weight:600;font-size:1.2rem;line-height:1.3;letter-spacing:0;color:var(--on-dark-soft,#c9d6e4)}.ds-disc{position:absolute;z-index:0;right:-4rem;bottom:-8rem;width:22rem;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(13,114,185,0) 0 30%,#0d72b9 70%),repeating-conic-gradient(from 0deg at 50% 50%,#2a8fd6 0deg 7deg,#0d72b9 7deg 18deg)}.ds-bands{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:110px;z-index:1}@media (prefers-reduced-motion:no-preference){.ds-bands path:nth-child(2){animation:ds-sweep 900ms cubic-bezier(0.16,1,0.3,1) both}.ds-bands path:nth-child(1){animation:ds-sweep 900ms 80ms cubic-bezier(0.16,1,0.3,1) both}}@keyframes ds-sweep{from{transform:translateX(-35%);opacity:0.4}to{transform:none;opacity:1}}"
+    },
+    {
+      "name": "FAQ Accordion",
+      "kind": "custom",
+      "description": "Native details rows with hairlines and a rotating red chevron.",
+      "html": "<div class=\"ds-faq\"><details open><summary>Do you fix furnaces you didn't install?</summary><p>Yes. We repair all makes and models, even if we didn't do the original installation.</p></details><details><summary>Do you check for carbon monoxide?</summary><p>Yes. Every repair includes a carbon monoxide test.</p></details></div>",
+      "css": ".ds-faq{font-family:'Source Sans 3',system-ui,sans-serif;font-size:1.125rem;line-height:1.6;color:var(--ink,#14202e);max-width:36rem}.ds-faq details{border-top:1px solid var(--line,#d5e0eb)}.ds-faq details:last-of-type{border-bottom:1px solid var(--line,#d5e0eb)}.ds-faq summary{cursor:pointer;list-style:none;padding:1.1rem 2.5rem 1.1rem 0;position:relative;font-weight:700;font-size:1.15rem;color:var(--navy,#192e45)}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:'';position:absolute;right:0;top:50%;width:1.25rem;height:1.25rem;background:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d42a27' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E\") center/contain no-repeat;transform:translateY(-50%);transition:transform 200ms ease-out}.ds-faq details[open] summary::after{transform:translateY(-50%) rotate(180deg)}.ds-faq summary:focus-visible{outline:3px solid #0d72b9;outline-offset:3px;border-radius:4px}.ds-faq details p{margin:0 0 1.2rem}"
+    },
+    {
+      "name": "Red Closer",
+      "kind": "custom",
+      "description": "Full Call Red field: display headline, huge slab phone number, white text only.",
+      "html": "<section class=\"ds-closer\"><h2>Furnace out? AC down? Call the Big O.</h2><p>We answer 24 hours a day, 7 days a week.</p><a class=\"ds-closer-phone\" href=\"tel:+14409441202\">(440) 944-1202</a></section>",
+      "css": ".ds-closer{background:var(--red,#d42a27);padding:2.5rem 1.5rem;color:#fff;font-family:'Source Sans 3',system-ui,sans-serif}.ds-closer h2{margin:0 0 0.5em;font-family:'Zilla Slab',Rockwell,Georgia,serif;font-weight:700;font-size:2.6rem;line-height:1.04;max-width:13ch;color:#fff}.ds-closer p{font-size:1.2rem;margin:0 0 0.75rem}.ds-closer-phone{display:inline-block;font-family:'Zilla Slab',Georgia,serif;font-weight:700;font-size:2.4rem;line-height:1.15;color:#fff;text-decoration:none;border-bottom:4px solid rgba(255,255,255,0.6)}.ds-closer-phone:hover{border-bottom-color:#fff}.ds-closer-phone:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Van Wrap, Done Right",
+    "overview": "The system is the Overholt service van turned into a page. Its fields are the wrap's navy and brand blue, its signature is the red swoosh that sweeps across the bottom of the wrap, and its host is the Big O mascot, standing on that band and waving you in. Nothing in it is borrowed from a generic HVAC template: the colors, the slab type, the pill shapes and the mascot all come from the company's own logo and truck.\n\nDensity is calm and generous. Dark brand fields (navy hero, navy second-opinion story, red closer) alternate with white and pale wrap-blue reading grounds, so the page reads like panels on the side of a truck: a bold field, then a quiet one. Proof is carried by customers' verbatim Google reviews, set as real typographic objects (tinted quote panels, a red lead card, a large slab pull quote), never by icons or claims. The audience is often older and often on a phone, so body type starts at 18px, tap targets are at least 46px tall, and every text pair clears WCAG AA.\n\nThe world rejects the stock HVAC look: smiling stock technicians, blue gradient washes and a row of three icon cards. Real photos (two technicians, the van) and the mascot are the only imagery.",
+    "keyCharacteristics": [
+      "Navy and brand-blue fields with a red band, all lifted from the van wrap and logo.",
+      "Zilla Slab 700 for headings and big numbers, Source Sans 3 for everything you read.",
+      "Every action is a full pill, echoing the red \"HEATING & AIR\" lockup in the logo.",
+      "Customers' own words, verbatim and curly-quoted, are the main proof device.",
+      "Flat fields, with one soft shadow reserved for photos and raised panels.",
+      "The Big O appears once per section at most, as a welcome, never a gag."
+    ],
+    "rules": [
+      {
+        "name": "The Wrap Rule",
+        "body": "Every brand color is taken from the logo or the van wrap. New surfaces pick from navy, blue and red; there is no fourth brand hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Carries Text Rule",
+        "body": "Text set on red sits on Call Red and is white, including captions and attributions. Logo Red fails white body text (4.1:1) and stays graphic-only. Pale pink on red (#FFE3E2, 4.2:1) fails body text, so captions on red never go pink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Slab Speaks Rule",
+        "body": "Zilla Slab is for headings, phone numbers set large (the closer phone, the footer phone) and featured customer quotes. Running text, labels and buttons are always Source Sans 3.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fact Line Rule",
+        "body": "The SEO place line inside the H1 (\"Your HVAC company in Willoughby, OH, since 1968.\") drops to Source Sans 3 600 in On-Dark Soft, so the slogan stays the display voice.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Field Rule",
+        "body": "Sections and cards never take shadows. Only photos, the mascot, red call pills and a panel set on a colored field are lifted, and every shadow is soft and tinted (navy or red), never a hard offset.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Pill Rule",
+        "body": "If you can press it, it is a pill. If it holds content, it has 14px corners. No square buttons, no sharp cards.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do put the real phone number in every call button and in the header on every page.",
+      "Do quote customers verbatim inside curly quotation marks, with the name as shown on Google and \"Google review, Month Year\" as the attribution.",
+      "Do set text on red only on Call Red (#d42a27), in white, captions included.",
+      "Do alternate dark brand fields with white or Wrap Tint reading grounds.",
+      "Do use the mascot or slogan at most once per section.",
+      "Do keep body text at 1.125rem or larger and tap targets at 46px or taller.",
+      "Do serve the van-wrap image as a plain JPEG. Its WebP failed to paint in Chromium inside `<picture>`, so it ships without a WebP source until that is re-tested.",
+      "Do respect reduced motion: the hero entrance is the only animation and it switches off."
+    ],
+    "donts": [
+      "Don't use em dashes or semicolons in any copy a visitor reads.",
+      "Don't set copy in all caps. The logo's own \"HEATING & AIR\" lockup is the only all-caps text, and it stays inside the logo file.",
+      "Don't put white or pale-pink text on Logo Red (#ed3532), and don't use #FFE3E2 for captions on red.",
+      "Don't use stock technician photos, blue gradient background washes or a row of three icon cards.",
+      "Don't add shadows to section fields or cards, and never use a hard offset shadow.",
+      "Don't build square buttons or sharp-cornered containers.",
+      "Don't paraphrase a review or straighten its quotation marks."
+    ]
+  }
+}
