@@ -1,0 +1,11 @@
+# Built from ../research/url-map.csv. Kept paths (/about/, /repair/, /financing/ and the rest) need no line.
+# Homepage-only run: targets other than / are built in the full build.
+/sensipredictprice/ /sensipredict/ 301
+/winter21/ /repair/ 301
+/schedule/ /contact/ 301
+/schedule/thank-you/ /thank-you/ 301
+/schedule/landing-page-template/ / 301
+/slide-anything-popup-preview/ / 301
+/privacy_policy/ /privacy/ 301
+/sitemap/ /sitemap-index.xml 301
+/feed/ / 301

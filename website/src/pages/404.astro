@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { site } from '../data/site';
+---
+<Layout title="Page not found | Overholt Heating & Air" description="This page moved or no longer exists. Call Overholt Heating & Air Conditioning in Willoughby, OH at (440) 944-1202, 24/7.">
+  <section class="nf on-dark">
+    <div class="wrap nf-grid">
+      <div>
+        <h1>This page won't go.</h1>
+        <p>The page you were looking for moved or no longer exists. The phone still works, though. A real person answers 24/7.</p>
+        <div class="nf-actions">
+          <a class="btn btn-red" href={`tel:${site.phoneE164}`}>Call {site.phone}</a>
+          <a class="btn btn-ghost" href="/">Go to the homepage</a>
+        </div>
+        <p class="nf-links">Or jump to <a href="/#services">our services</a>, <a href="/#reviews">reviews</a> or <a href="/#area">the service area</a>.</p>
+      </div>
+      <picture>
+        <source srcset="/images/big-o-mascot-overholt-heating.webp" type="image/webp" />
+        <img src="/images/big-o-mascot-overholt-heating.png" alt="The Big O mascot giving a thumbs-up" width="700" height="680" />
+      </picture>
+    </div>
+  </section>
+</Layout>
+<style>
+  .nf { background: var(--navy); padding: var(--space-xl) 0; min-height: 70vh; display: grid; align-items: center; }
+  .nf-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 2rem; align-items: center; }
+  .nf h1 { color: var(--white); font-size: var(--step-4); }
+  .nf p { color: var(--on-dark-soft); font-size: 1.2rem; max-width: 34rem; }
+  .nf-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin: 1.5rem 0; }
+  .nf img { width: clamp(180px, 26vw, 340px); justify-self: center; }
+  @media (max-width: 760px) { .nf-grid { grid-template-columns: 1fr; } }
+</style>

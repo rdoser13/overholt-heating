@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://overholt-heating-staging.rdoser13.workers.dev/sitemap-index.xml
