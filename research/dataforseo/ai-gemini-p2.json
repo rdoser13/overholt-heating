@@ -1,0 +1,166 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "8.9201 sec.",
+ "cost": 0.031282,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181923-1481-0612-0000-66aecda49a30",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "8.8873 sec.",
+   "cost": 0.031282,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "gemini",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "gemini",
+    "user_prompt": "My furnace stopped working. Which heating and air conditioning company near Willoughby, OH can I trust to fix it?",
+    "model_name": "gemini-3.6-flash",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "gemini-3.6-flash",
+     "input_tokens": 31,
+     "output_tokens": 709,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.030682,
+     "datetime": "2026-12-18 19:23:34 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "If your furnace has stopped working in the cold, getting quick, reliable service is a priority. Several reputable, highly-rated HVAC companies directly serve **Willoughby and Lake County, OH**:\n\n### 1. Overholt Heating & Air Conditioning (Willoughby)\n* **Location:** Located right in Willoughby (SOM Center Rd).\n* **Why Trust Them:** They are local to the town, offering prompt diagnostics, repairs, and routine maintenance for all furnace makes and models. \n* **Contact:** (440) 944-1202\n\n### 2. DK Heating & Sons\n* **Why Trust Them:** Family-owned and operated serving Lake County for nearly 60 years. They offer **24-hour emergency furnace repair**, which is crucial if your heat goes out overnight or on a weekend.\n* **Contact:** (440) 259-4557\n\n### 3. Ozinga Systems\n* **Why Trust Them:** Serving Lake & Geauga Counties since 1987 with strong BBB ratings. They provide 24/7 emergency service, clear estimates, and keep their trucks stocked with common replacement parts to fix issues in a single visit.\n* **Contact:** (440) 352-0683 \n\n### 4. P.K. Wadsworth Heating & Cooling\n* **Why Trust Them:** A well-established Northeast Ohio company with deep experience handling Willoughby\u2019s diverse home architecture (from older historic homes to newer subdivisions).\n* **Contact:** (440) 588-3025\n\n### 5. Edwards Plumbing, Heating & Cooling\n* **Why Trust Them:** Licensed contractors offering rapid emergency HVAC repair and high customer review scores in Willoughby, Mentor, and Painesville.\n* **Contact:** (440) 357-6563\n\n---\n\n### Quick Troubleshooting Before You Call:\nBefore paying for a service call fee, take 2 minutes to check these common (and free) fixes:\n1. **Thermostat:** Ensure it\u2019s set to \"Heat\" and the target temperature is at least 3\u20135 degrees above the current room temperature. Replace the thermostat batteries if the display is dim or blank.\n2. **Emergency Shut-Off Switch:** Look for a light-switch-style toggle near your furnace (often labeled \"Furnace\" or on a nearby wall/joist). Make sure it hasn't been bumped off.\n3. **Air Filter:** A completely clogged filter can cause the furnace to overheat and trip its internal high-limit safety switch, shutting the system down.\n4. **Breaker Box:** Check your home's main electrical panel to see if the furnace breaker has tripped. Flip it fully off and back on once. \n5. **Gas Valve:** Ensure the gas supply valve leading to the furnace is in the \"On\" position (parallel to the pipe).",
+         "annotations": [
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNao1fSmD2PPg1vCxc1hnDTZdD2MUjxCGBVORgBYbmDgtZDb_9_r-a8T5qwlSgMeXFb95Z0fcUsu2Ay_bCohFKl08F8asEC_czASeGMpUaZN_NxqDXg==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 253,
+           "end_index": 310,
+           "text": "**Location:** Located right in Willoughby (SOM Center Rd)"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNao1fSmD2PPg1vCxc1hnDTZdD2MUjxCGBVORgBYbmDgtZDb_9_r-a8T5qwlSgMeXFb95Z0fcUsu2Ay_bCohFKl08F8asEC_czASeGMpUaZN_NxqDXg==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 314,
+           "end_index": 456,
+           "text": "**Why Trust Them:** They are local to the town, offering prompt diagnostics, repairs, and routine maintenance for all furnace makes and models"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyNao1fSmD2PPg1vCxc1hnDTZdD2MUjxCGBVORgBYbmDgtZDb_9_r-a8T5qwlSgMeXFb95Z0fcUsu2Ay_bCohFKl08F8asEC_czASeGMpUaZN_NxqDXg==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 461,
+           "end_index": 488,
+           "text": "**Contact:** (440) 944-1202"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLprP_dpP49wYgqnH-GQm40-OxQtYiTQs9RcduPY3TjemYNCydvD_2USY5vjfdyLGAqm4xfCA8VIXQ9n6u0n1ccIRpQT52y0p8KrBHuwLxXAd3HLjfUhfPfIP8Puw4hxk=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 517,
+           "end_index": 602,
+           "text": "**Why Trust Them:** Family-owned and operated serving Lake County for nearly 60 years"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLprP_dpP49wYgqnH-GQm40-OxQtYiTQs9RcduPY3TjemYNCydvD_2USY5vjfdyLGAqm4xfCA8VIXQ9n6u0n1ccIRpQT52y0p8KrBHuwLxXAd3HLjfUhfPfIP8Puw4hxk=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 604,
+           "end_index": 651,
+           "text": "They offer **24-hour emergency furnace repair**"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLprP_dpP49wYgqnH-GQm40-OxQtYiTQs9RcduPY3TjemYNCydvD_2USY5vjfdyLGAqm4xfCA8VIXQ9n6u0n1ccIRpQT52y0p8KrBHuwLxXAd3HLjfUhfPfIP8Puw4hxk=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 721,
+           "end_index": 748,
+           "text": "**Contact:** (440) 259-4557"
+          },
+          {
+           "title": "ozingasystems.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-z5sVUkSTvJ2RG1lR-Y0cPqKskMlLIQNOKCYDok1tK1y1DSc4917wQpU4tXWW7jXik0BqbxOGBpKcDq5mgXLs31bb3bTw08w0LdWhBLwOaHQUKkiHGB_iG1aUcQjSkB9790BrRc1LxRdjRcfR",
+           "direct_url": "https://www.ozingasystems.com/heating-willoughby-oh.php",
+           "start_index": 774,
+           "end_index": 859,
+           "text": "**Why Trust Them:** Serving Lake & Geauga Counties since 1987 with strong BBB ratings"
+          },
+          {
+           "title": "ozingasystems.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNlGkj5CM61-SG2kzTScedWdppYleUDcG2m1wWVuxLZwwdefjfWi-gdaFXHaSfN1OgabbVIRX6Yc-bkvu-LNTrvQxS7spdPKOAy34Mzllf2i1pMlaDxgcjmGIkG3kCsxlhb1ZtoEvt0HDQFQvjYuqfW6YVrjZZ",
+           "direct_url": "https://www.ozingasystems.com/air-conditioning-willoughby-oh.php",
+           "start_index": 774,
+           "end_index": 859,
+           "text": "**Why Trust Them:** Serving Lake & Geauga Counties since 1987 with strong BBB ratings"
+          },
+          {
+           "title": "ozingasystems.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-z5sVUkSTvJ2RG1lR-Y0cPqKskMlLIQNOKCYDok1tK1y1DSc4917wQpU4tXWW7jXik0BqbxOGBpKcDq5mgXLs31bb3bTw08w0LdWhBLwOaHQUKkiHGB_iG1aUcQjSkB9790BrRc1LxRdjRcfR",
+           "direct_url": "https://www.ozingasystems.com/heating-willoughby-oh.php",
+           "start_index": 861,
+           "end_index": 1006,
+           "text": "They provide 24/7 emergency service, clear estimates, and keep their trucks stocked with common replacement parts to fix issues in a single visit"
+          },
+          {
+           "title": "ozingasystems.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNlGkj5CM61-SG2kzTScedWdppYleUDcG2m1wWVuxLZwwdefjfWi-gdaFXHaSfN1OgabbVIRX6Yc-bkvu-LNTrvQxS7spdPKOAy34Mzllf2i1pMlaDxgcjmGIkG3kCsxlhb1ZtoEvt0HDQFQvjYuqfW6YVrjZZ",
+           "direct_url": "https://www.ozingasystems.com/air-conditioning-willoughby-oh.php",
+           "start_index": 861,
+           "end_index": 1006,
+           "text": "They provide 24/7 emergency service, clear estimates, and keep their trucks stocked with common replacement parts to fix issues in a single visit"
+          },
+          {
+           "title": "pkwadsworth.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBYwIkvuEifKJXRvd_DkFSbkOxLOypVHEfy3bbuJlf85bT7SvFjGAVMtfnjPgQf4D4zso6FNTotgaiLuQf9YSN2p8pdVZHp7AQiAHi_-Kp-BUzop-fxeuUEN9heoO2jPfhYOpQ6yz0hGZmOm32",
+           "direct_url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+           "start_index": 1082,
+           "end_index": 1264,
+           "text": "**Why Trust Them:** A well-established Northeast Ohio company with deep experience handling Willoughby\u2019s diverse home architecture (from older historic homes to newer subdivisions)"
+          },
+          {
+           "title": "pkwadsworth.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBYwIkvuEifKJXRvd_DkFSbkOxLOypVHEfy3bbuJlf85bT7SvFjGAVMtfnjPgQf4D4zso6FNTotgaiLuQf9YSN2p8pdVZHp7AQiAHi_-Kp-BUzop-fxeuUEN9heoO2jPfhYOpQ6yz0hGZmOm32",
+           "direct_url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+           "start_index": 1268,
+           "end_index": 1295,
+           "text": "**Contact:** (440) 588-3025"
+          },
+          {
+           "title": "call-edwards.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9bT2itfqfJz3Q5UqYAy02E-_aGdMpYmXXYu1ebSEZDR9vBs6dMQyy2jrpv5aIcrEAoQ9OAOgEgKU6ruvRc-1u6PO07M9W4-JHFQvNum3WiKXbrs5VYEt05O3uwyZpcB8=",
+           "direct_url": "https://call-edwards.com/services/heating/",
+           "start_index": 1342,
+           "end_index": 1490,
+           "text": "**Why Trust Them:** Licensed contractors offering rapid emergency HVAC repair and high customer review scores in Willoughby, Mentor, and Painesville"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": [
+      "top rated heating and air conditioning repair near Willoughby Ohio",
+      "highly rated HVAC furnace repair Willoughby OH"
+     ]
+    }
+   ]
+  }
+ ]
+}

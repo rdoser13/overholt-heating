@@ -1,0 +1,191 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "2.9884 sec.",
+ "cost": 0.005961,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181924-1481-0612-0000-d4ed325cb1ce",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "2.9351 sec.",
+   "cost": 0.005961,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "perplexity",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "perplexity",
+    "user_prompt": "I need to replace my furnace and air conditioner in Lake County, Ohio. Which HVAC contractor should I hire?",
+    "model_name": "sonar",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "sonar",
+     "input_tokens": 29,
+     "output_tokens": 332,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.005361,
+     "datetime": "2026-12-18 19:24:25 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "For a furnace-and-air-conditioner replacement in **Lake County, Ohio, Lakeshore Heating & Cooling** appears to be the strongest first choice. It is locally based, serves Lake County from locations in Eastlake, Mentor, and Madison, holds Ohio HVAC license **#49965**, and publishes replacement pricing and installation details.[1][2][5]\n\n- **Lakeshore Heating & Cooling** \u2014 Best initial bid. It advertises furnace-and-AC replacements at roughly **$10,000\u2013$18,000 before discounts**, with free estimates.[1] Call **440-944-0072**.[5]\n- **State Heating & Air Conditioning** \u2014 Worth comparing, particularly if you are in or near Mentor; it specializes in complete furnace/AC systems and serves Lake County.[6]\n- **Hearn Plumbing, Heating & Air** \u2014 A credible alternative near Madison; its contractor record shows an active HVAC license and documented furnace and AC replacement projects.[9]\n- **Bill Reynolds Heating & Air Conditioning** \u2014 Another established option serving communities throughout Lake County, including Mentor, Painesville, Willoughby, and Eastlake.[7]\n\n**Recommendation:** Get written, in-home quotes from Lakeshore plus two competitors\u2014preferably State Heating and Hearn or Bill Reynolds. Require each quote to specify equipment model numbers, AHRI-matched efficiency ratings, labor, permits, removal, warranty terms, refrigerant-line work, thermostat, condensate drainage, and startup/commissioning. Do not select solely on the lowest price; compare the exact system and installation scope.",
+         "annotations": [
+          {
+           "title": "Furnace Installation & Replacement in Mentor, OH | Lakeshore",
+           "url": "https://mylakeshorehvac.com/furnace/furnace-installation-replacement-mentor",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Lakeshore Heating & Cooling",
+           "url": "https://propertyvendors.com/contractors/lakeshore-heating-cooling-59705",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Lakeshore Heating & Cooling | Building Equipment Contractors",
+           "url": "https://www.linkedin.com/company/lakeshore-heating-cooling",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "(UTC)HVAC_avonlakeoh_2024-07-15 19_30_11 UTC",
+           "url": "https://www.avonlake.org/platform/cms/Building/Contractors/July%202024/HVAC.pdf",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Furnace & AC Repair and Installation in Eastlake, Mentor, Madison & Lake County",
+           "url": "https://mylakeshorehvac.com/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Winter With a New Heating System and",
+           "url": "https://stateheatingandairhvac.com/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Bill Reynolds Heating & Air Conditioning | BBB Business Profile",
+           "url": "https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/bill-reynolds-heating-air-conditioning-0312-6247",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Blind & Sons | Barberton OH | Read Reviews + Get a Free Bid | BuildZoom",
+           "url": "https://www.buildzoom.com/contractor/blind-sons",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Hearn Plumbing, Heating & Air",
+           "url": "https://www.buildzoom.com/contractor/hearn-plumbing-heating-air",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Lakes Heating & Air Conditioning",
+           "url": "https://www.buildzoom.com/contractor/lakes-heating-air-conditioning",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": null,
+     "search_results": [
+      {
+       "title": "Furnace Installation & Replacement in Mentor, OH | Lakeshore",
+       "url": "https://mylakeshorehvac.com/furnace/furnace-installation-replacement-mentor",
+       "date": "2026-12-17 00:00:00 +00:00",
+       "snippet": "Furnace Installation & Replacement in Mentor, OH | Lakeshore\n...\nLake County, OH \u00b7 18 towns\n...\nIf the air conditioner is also near the end of its life, a furnace and A/C combination is $10,000 to $18,000, includes sales tax, before discounts, and the A/C side includes the Never Sink A/C pad.\n...\nIf..."
+      },
+      {
+       "title": "Lakeshore Heating & Cooling",
+       "url": "https://propertyvendors.com/contractors/lakeshore-heating-cooling-59705",
+       "date": "2026-12-18 00:00:00 +00:00",
+       "snippet": "Lakeshore Heating & Cooling | Property Vendors\n1. Contractor Services\n...\n3. Lakeshore Heating & Cooling\nLH\n# Lakeshore Heating & Cooling\n## Headquarters: Eastlake, OH\n...\nLakeshore Heating & Cooling is a family-owned heating and air conditioning company serving Lake County, Ohio, from three shops: ..."
+      },
+      {
+       "title": "Lakeshore Heating & Cooling | Building Equipment Contractors",
+       "url": "https://www.linkedin.com/company/lakeshore-heating-cooling",
+       "date": "2026-12-15 00:00:00 +00:00",
+       "snippet": "**Lakeshore Heating & Cooling**\n**Building Equipment Contractors**\nSelf-Owned \u00b7 Founded 2015 \u00b7 1-10 employees \u00b7 40 followers\nEastlake, Ohio, United States\n...\n### About\nLakeshore Heating & Cooling is a family-owned HVAC company with three Lake County, Ohio locations: Eastlake, Mentor and Madison.\n....."
+      },
+      {
+       "title": "(UTC)HVAC_avonlakeoh_2024-07-15 19_30_11 UTC",
+       "url": "https://www.avonlake.org/platform/cms/Building/Contractors/July%202024/HVAC.pdf",
+       "date": "2025-03-14 00:00:00 +00:00",
+       "snippet": "DBA\nAddress\nCity\nState\nZip Code\nTelephone\nEmail Address\nAdvanced Comfort System Inc\n16253 Whitehead Rd\nLagrange\nOH\n44050\n440-213-0392\n...\nAire Tech Solutions \n...\nOH\n44253\n...\nAll Weather Enterprises\nAll Weather Heating & Cooling\n30641 Center Ridge Rd\nWestlake\nOH\n44145\n...\nH. Jack'S Plumbing & Heati..."
+      },
+      {
+       "title": "Furnace & AC Repair and Installation in Eastlake, Mentor, Madison & Lake County",
+       "url": "https://mylakeshorehvac.com/",
+       "date": "2026-11-28 00:00:00 +00:00",
+       "snippet": "Furnace & AC Repair & Installation in Lake County, OH | Lakeshore\nFamily Roots Since 1965 \u00b7 OH HVAC Lic #49965 **Call or Text 440-944-0072** \u00b7 Free estimates on new systems Family Roots Since 1965 \u00b7 OH Lic #49965\n...\n# Furnace & AC Repair and Installation in Eastlake, Mentor, Madison & Lake County\n...."
+      },
+      {
+       "title": "Winter With a New Heating System and",
+       "url": "https://stateheatingandairhvac.com/",
+       "date": "2026-12-04 00:00:00 +00:00",
+       "snippet": "Now booking winter heating installs in Lake & Geauga County\n...\nAt State Heating & Air Conditioning, we install and replace furnaces, boilers, heat pumps and complete HVAC systems across Lake & Geauga County.\n...\n# Furnace Installation & Replacement\n...\n# Complete System (Furnace + AC)\nReplace your ..."
+      },
+      {
+       "title": "Bill Reynolds Heating & Air Conditioning | BBB Business Profile",
+       "url": "https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/bill-reynolds-heating-air-conditioning-0312-6247",
+       "date": "2026-12-17 00:00:00 +00:00",
+       "snippet": "Bill Reynolds Heating & Air Conditioning | BBB Business Profile\n1. Home\n...\nBill Reynolds Heating & Air Conditioning is a family-owned HVAC contractor.\n...\nBill Reynolds Heating & Air Conditioning specializes in a full range of HVAC services and installations, with annual maintenance plans available..."
+      },
+      {
+       "title": "Blind & Sons | Barberton OH | Read Reviews + Get a Free Bid | BuildZoom",
+       "url": "https://www.buildzoom.com/contractor/blind-sons",
+       "date": "2026-12-16 00:00:00 +00:00",
+       "snippet": "## We'll help you find the right contractor.\n### Share your project details and we'll reach out to Blind & Sons so you don't have to.\n...\nBarberton, OH\n# Blind & Sons\n(844) 753-7711\n...\n## Blind & Sons Electrician\n...\n**From BuildZoom:** Blind & Sons, 344 4th St NW, Barberton, OH holds a Hvac, Mecha..."
+      },
+      {
+       "title": "Hearn Plumbing, Heating & Air",
+       "url": "https://www.buildzoom.com/contractor/hearn-plumbing-heating-air",
+       "date": "2026-12-17 00:00:00 +00:00",
+       "snippet": "Hearn Plumbing Heating & Air | Madison OH | Get a Bid | BuildZoom\n...\n# Hearn Plumbing, Heating & Air\n...\nBZ SCORE: **103**\n1. Best HVAC/Mechanical Contractors in Madison\n...\n**From BuildZoom:** Hearn Plumbing, Heating & Air, 319 N Lake St, Madison, OH (Employees: Dan T Hearn and Thomas R Hearn) hol..."
+      },
+      {
+       "title": "Lakes Heating & Air Conditioning",
+       "url": "https://www.buildzoom.com/contractor/lakes-heating-air-conditioning",
+       "date": "2026-12-16 00:00:00 +00:00",
+       "snippet": "Lakes Heating & Air Conditioning | Akron OH | Get a Bid | BuildZoom\n## We'll help you find the right contractor.\n### Share your project details and we'll reach out to Lakes Heating & Air Conditioning so you don't have to.\n...\n# Lakes Heating & Air Conditioning\n(330) 644-7811\n...\n1. Best HVAC/Mechani..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

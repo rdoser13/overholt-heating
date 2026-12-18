@@ -1,0 +1,21 @@
+old_url,new_url,action,evidence,notes
+/,/,keep,"Ranks #5 for 'heating and air conditioning willoughby oh' (dataforseo/serp-heating-and-air-conditioning-willoughby-oh.json); ranks for brand 'overholt heat and air' pos 4 (ranked-keywords.json); GBP website link",Built in this run
+/about/,/about/,keep (full build),In sitemap and footer nav on every page,Build at same path in full build
+/contact/,/contact/,keep (full build),In nav,Same path
+/repair/,/repair/,keep (full build),In nav,Same path (or service pages; never drop without a 301)
+/replacement/,/replacement/,keep (full build),In nav; Synchrony form,Same path
+/maintenance/,/maintenance/,keep (full build),In nav,Same path
+/financing/,/financing/,keep (full build),In nav; Synchrony form,Same path
+/sensipredict/,/sensipredict/,keep (full build),Ranks pos 17 for 'sensi predict' (40/mo) in ranked-keywords.json,Keep if still offered; else 301 to /maintenance/
+/sensipredictprice/,/sensipredict/,301 (full build),No ranking evidence,Fold pricing into /sensipredict/
+/water-heater-special/,/water-heater-special/,keep (full build),Likely ad landing page,Keep path until owner confirms ads are off
+/winter21/,/repair/,301 (full build),2021 promo; no ranking evidence,
+/schedule/hvac-services/,/schedule/hvac-services/,keep (full build),Live ad landing page with Gravity Form and service-area map,Ask owner which Ads campaigns point here
+/schedule/,/contact/,301 (full build),Empty WordPress stub page,
+/schedule/thank-you/,/thank-you/,301 (full build),Form confirmation,
+/thank-you/,/thank-you/,keep (full build),Form confirmation; possible Ads conversion URL,Keep path
+/schedule/landing-page-template/,/,301 (full build),Lorem ipsum template page indexed in sitemap,
+/slide-anything-popup-preview/,/,301 (full build),Plugin preview page,
+/privacy_policy/,/privacy/,301 (full build),Footer link,New legal page at /privacy/
+/sitemap/,/sitemap-index.xml,301 (full build),HTML sitemap stub,
+/feed/,/,301 (full build),Empty RSS,

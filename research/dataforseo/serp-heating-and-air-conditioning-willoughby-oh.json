@@ -1,0 +1,1242 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "134.5749 sec.",
+ "cost": 0.0055,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181919-1481-0139-0000-a31ec6bca8d0",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "134.4226 sec.",
+   "cost": 0.0055,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "serp",
+    "google",
+    "organic",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "serp",
+    "function": "live",
+    "se": "google",
+    "se_type": "organic",
+    "keyword": "heating and air conditioning willoughby oh",
+    "location_name": "Willoughby,Ohio,United States",
+    "language_code": "en",
+    "device": "desktop",
+    "depth": 20,
+    "load_async_ai_overview": true,
+    "resolve_goto_urls": true,
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "heating and air conditioning willoughby oh",
+     "type": "organic",
+     "se_domain": "google.com",
+     "location_code": 1024098,
+     "language_code": "en",
+     "check_url": "https://www.google.com/search?q=heating%20and%20air%20conditioning%20willoughby%20oh&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQH1m01qqTGIERaKI8xNmdbO",
+     "datetime": "2026-12-18 19:21:52 +00:00",
+     "spell": null,
+     "refinement_chips": {
+      "type": "refinement_chips",
+      "xpath": "/html[1]/body[1]/div[5]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+      "items": [
+       {
+        "type": "refinement_chips_element",
+        "title": "Online estimates",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDj_ObH2U6Xh-p91Bun0pb83bj83UQ:1797621582890&q=online+estimates+heating+and+air+conditioning+willoughby+oh&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXEUzeX1WvkkUBMrvivFuwFoO_vafMBRCBUO89kgfa2PCB-QTd1KOebYlvvuJ0e9ycnSh08bHhSnE8pDK90gGdasumQCNHiHKqGgcq8ZqXfrpTNoh2G5ILlrzAa3ktvAFlCEWw7te5iNhkwf2RxMbblnFJXQY4NSBJixVSv-wchfR5G1RawXrm4pwMng2_OTdOkcGJ_3IRCHsqPnk4pndqsSsR4kg1mViOdn0lKCMAcfAZjzkMQ8r32KZgQpVyp8g4AkW3XCfLqIM_aIvnVMWEQGAbYYI&sa=X&ved=2ahUKEwjvo42f1t2YAxXisVYBHXyMJVoQxKsJKAB6BAgaEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       },
+       {
+        "type": "refinement_chips_element",
+        "title": "Open now",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDj_ObH2U6Xh-p91Bun0pb83bj83UQ:1797621582890&q=heating+and+air+conditioning+willoughby+oh+open+now&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX0c5LpC8gpPhcXmxCa5kYVpwzsyZpLMZedQh3UlhIDeJNfdaI19CoXxaHrgIqSZreMV7Tg-ZX6KW7z7fOTr3-FXQWajXuJH0SQY5Nkyv_XORTyZ7EvvtsCY5uBThdTtVDx3--KIEY3eaDqcIdFMhgVGPSOIR7hr6Rsi0R6-w_Tp-N8EgC6NDiANTXKE34B59bmWPGk3ToG6L2uIMuh48KHdG4QRs&sa=X&ved=2ahUKEwjvo42f1t2YAxXisVYBHXyMJVoQxKsJKAF6BAgZEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       },
+       {
+        "type": "refinement_chips_element",
+        "title": "Top rated",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDj_ObH2U6Xh-p91Bun0pb83bj83UQ:1797621582890&q=top+rated+heating+and+air+conditioning+willoughby+oh&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXJ0guD_xyNzCasCswE7sRkGIkyJ4IlYmetGtrNBRmhZlfMcTXcfG0rBhtW-Y4FoGb_puA1XsDQLoaDIDFv3Fni0DwasS_iDO8QWVJlqeRLymTvSq4K5nwb4B3IZ9KFZVmgW1JMIbxoiNwq4AOXkhJEY8R-bZJhozUroUMmL7Jl5k-o7OuEjmzcxwma1jNczz7eSq5Q07fpj1x6sUoXjrTt80JAWc&sa=X&ved=2ahUKEwjvo42f1t2YAxXisVYBHXyMJVoQxKsJKAJ6BAgdEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       }
+      ]
+     },
+     "item_types": [
+      "local_pack",
+      "local_services",
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "related_searches"
+     ],
+     "se_results_count": 151,
+     "pages_count": 2,
+     "items_count": 26,
+     "items": [
+      {
+       "type": "local_services",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[1]/div[1]/div[2]",
+       "title": "Sponsored Heating & air conditioning | Willoughby",
+       "url": null,
+       "domain": null,
+       "items": [
+        {
+         "type": "local_services_element",
+         "title": "Anderson HVAC, Plumbing & Electrical",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgiA36-SAhCJxPm2KRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAGCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "44+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 4400,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://api.dataforseo.com/cdn/i/12181919-1481-0139-0000-a31ec6bca8d0:0"
+        },
+        {
+         "type": "local_services_element",
+         "title": "W.F. Hann and Sons",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgiJ_paOGBCJkcupKRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAKCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "119+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 3000,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://api.dataforseo.com/cdn/i/12181919-1481-0139-0000-a31ec6bca8d0:1"
+        },
+        {
+         "type": "local_services_element",
+         "title": "Tom Schaefer Plumbing, Heating & Cooling",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgjt66mWBhCHovyvKRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAOCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "24+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 419,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/2iMnv_RqSqfrWXufsbno6GFjolly2ePvxhhIMTUiGqHEIyj-PR2fKov-BFKjiQ=w150-h150-p-rj-sc0x00ffffff"
+        },
+        {
+         "type": "local_services_element",
+         "title": "Auburn Heating Plumbing & AC",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgiri-TQGBCppZ-0KRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUASCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "52+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.8,
+          "votes_count": 1500,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/dYUrJE3QAZm-b49_m7oUg56XSONGawZNwrOiQ3W-FXE86ytH8uhL6Zv-1RRBEg=w150-h150-p-rj-sc0x00ffffff"
+        },
+        {
+         "type": "local_services_element",
+         "title": "Kobella Plumbing Heating Cooling",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmYKEQiYq8R9ENXAoLQpGP_Hr6AlEiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTQhMIztuPn9bdmAMVhWwPAh3d9yDWSARQBYIBEGh2YWNfbWFpbnRlbmFuY2U%3D&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "10+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 2200,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/Crzg9PA2756dwc87AHVpg8P9boPL4szWyjc-c5sbYSYo7i8ue4b9V_bNNdQ0kg=w150-h150-p-rj-sc0x00ffffff"
+        },
+        {
+         "type": "local_services_element",
+         "title": "Two Seasons",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgi_mpzNARC4xbG3KRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAaCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "29+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 107,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqGwUeOegv_JCdl7zvBcmvy9D6LEeNY3jjY2LrKTngPCGTizOyMXIJkWLu1JGOVCFtVC9mKe3fWQ5fQSA4OzzbFr2roapC6M9bKELMPaFcrXk25VBIzXZy9lXtJNDqlGCa2fT92g=sc0x00ffffff-w150-h150-p-k-no-rj"
+        },
+        {
+         "type": "local_services_element",
+         "title": "H. Jack\u2019s Plumbing and Heating Cleveland",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgim8q-CARCIyqCtCRjt3ZCuCRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAeCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "45+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.5,
+          "votes_count": 770,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/6pLpaaLjxcM_uaEVYgrq3fAX8HJg8lPiR2uBaEkcM988vFagfcE6CkHVoFNlWQ=w150-h150-p-rj-sc0x00ffffff"
+        },
+        {
+         "type": "local_services_element",
+         "title": "Hearn Plumbing, Heating & Air",
+         "url": "https://www.google.com/localservices/prolist?hl=en-US&gl=us&ssta=1&src=1&gsas=1&slp=IhBodmFjX21haW50ZW5hbmNlMhYKFBoSChBodmFjX21haW50ZW5hbmNlOvcIQ2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FKQ3RnTVZBVmQyNEc4SXg4LVlqY1E2QjdjcjJ6ajU1ZWJ5Q2hNSXp0dVBuOWJkbUFNVmhXd1BBaDNkOXlEV0VpWUlCQkFCR2d3SWdOLXZrZ0lRaWNUNXRpa2d1LTd0UWpqeHRiSXNRTHZ1N1VKUXUtN3RRaEltQ0FRUUFob01DSW4tbG80WUVJbVJ5NmtwSUxHUHVFSTRsOTZPTEVDeGo3aENVTEdQdUVJU0pnZ0VFQU1hREFqdDY2bVdCaENIb3Z5dktTRGR0c2d6T01YWG5pSkEzYmJJTTFEZHRzZ3pFaVlJQkJBRUdnd0lxNHZrMEJnUXFhV2Z0Q2tnaFBQWlF6aUlsUG9zUUlUejJVTlFoUFBaUXhJbENBUVFCUm9MQ0ppcnhIMFExY0NndENrZ2lPQ0RRVGlhX0pZclFJamdnMEZRaU9DRFFSSW1DQVFRQmhvTUNMLWFuTTBCRUxqRnNiY3BJT2labGtRNHE1bWlMVURvbVpaRVVPaVpsa1FTSmdnRUVBY2FEQWltOHEtQ0FSQ0l5cUN0Q1NDTXNNWkNPT1dabUN4QWpMREdRbENNc01aQ0VpWUlCQkFJR2d3SXpaWEZ0d1VRazVhcnR5a2dvdmVhT0RqU3Q2a2xRS0wzbWpoUW92ZWFPQ0lHQ0FRUUFoZ0lLQXd5UU5uSXNRS3lxYkVDbDZ1eEF2blZzUUthemJFQ3hxQ3hBdmpWc1FMVnNyRUNvdGF4QXB1ZnNRTEhvTEVDdUp1eEF0YklzUUxJb0xFQ3hhQ3hBcURYc1FJWhBIVkFDIG1haW50ZW5hbmNl&spp=EmcKEgjNlcW3BRCTlqu3KRj_x6-gJRIleGNhdDpzZXJ2aWNlX2FyZWFfYnVzaW5lc3NfaHZhYzplbi1VU0ITCM7bj5_W3ZgDFYVsDwId3fcg1kgEUAiCARBodmFjX21haW50ZW5hbmNl&scp=CiV4Y2F0OnNlcnZpY2VfYXJlYV9idXNpbmVzc19odmFjOmVuLVVTEiAaEgkB9ZtNaqkxiBEWiiPMTZnWziIFNDQwOTQ4gaCmBCoESHZhY0oVChMIztuPn9bdmAMVhWwPAh3d9yDWWhBodmFjX21haW50ZW5hbmNl&q=heating+and+air+conditioning+willoughby+oh",
+         "domain": "www.google.com",
+         "description": "80+ years in business \u00b7 Serves Willoughby",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 1000,
+          "rating_max": 5
+         },
+         "profile_image_url": "https://lh3.googleusercontent.com/z70GuvkPspbleux7SHeJWYbZeLMBFT4dSg0BaqeJ7wJRSZV3FWWCr6lHXmAb3cA=w150-h150-p-rj-sc0x00ffffff"
+        }
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+       "title": "Lakeshore Heating & Cooling",
+       "description": "10+ years in business \u00b7 Eastlake, OH \nOpen 24 hours \n\"Lakeshore Heating and Cooling technicians are very knowledgeable and polite.\" \n",
+       "domain": "mylakeshorehvac.com",
+       "phone": "(440) 944-0072",
+       "booking_url": "https://book.housecallpro.com/book/Lakeshore-Heating--Cooling/f5664703b555405a9acce55cc9c85068?v2=true&lead_source=google&merchant_id=69f141ac-9e72-48b9-93fc-95f46f596d71&rwg_token=ALcMQYbM5Ewskm7RWCFplCRyL5ucQX__zTxJs7im8I6j1fGr4dYvYvcp_3tuo-4N9hqA8uxqTgEQjrHRyYcs8P8FjOfAznFiWA%3D%3D&source=cat",
+       "url": "https://mylakeshorehvac.com/service-areas/eastlake?utm_source=google&utm_medium=organic&utm_campaign=gbp-eastlake-oh",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": 533,
+        "rating_max": 5
+       },
+       "cid": "9147879142722511846",
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 2,
+       "rank_absolute": 3,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]",
+       "title": "Tom Schaefer Plumbing, Heating & Cooling",
+       "description": "95+ years in business \u00b7 Willoughby, OH \nOpen 24 hours \nOnsite services \n",
+       "domain": "www.tomschaeferplumbing.com",
+       "phone": "(440) 602-7300",
+       "booking_url": "https://book.servicetitan.com/mqeemppu5hj01a95jj8u95fr?rwg_token=ALcMQYYIgWqKNEqGHVtutAKZGW9BCQqRkHcEbRiEznynMVDFVqMoYn5a83s4IazV0uVR1R5mvAU6DcPivM9SS0BADghb55IRyw%3D%3D&source=cat",
+       "url": "https://www.tomschaeferplumbing.com/",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.9,
+        "votes_count": 418,
+        "rating_max": 5
+       },
+       "cid": "17570505543449100581",
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 3,
+       "rank_absolute": 4,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]",
+       "title": "A J Parker Plumbing Heating and Air Conditioning",
+       "description": "120+ years in business \u00b7 Willoughby, OH \nOpen 24 hours \n\"Austin was very knowledgeable about and was able to fix the problem quickly.\" \n",
+       "domain": "ajparkerplumbing.com",
+       "phone": "(440) 942-3800",
+       "booking_url": null,
+       "url": "http://ajparkerplumbing.com/",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.9,
+        "votes_count": 67,
+        "rating_max": 5
+       },
+       "cid": "17027975668598520621",
+       "rectangle": null
+      },
+      {
+       "type": "ai_overview",
+       "rank_group": 1,
+       "rank_absolute": 5,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]",
+       "asynchronous_ai_overview": true,
+       "markdown": "**Lakeshore Heating & Cooling** focuses on furnace and air conditioning repair, maintenance, and full system replacements with **online estimates**, **Tom Schaefer Plumbing, Heating & Cooling** pairs full-service HVAC and plumbing with **24-hour** emergency coverage, and **A J Parker Plumbing Heating and Air Conditioning** offers **free quotes** alongside after-hours winter furnace service and plumbing.\u2060Yelp +5[[1]](https://m.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[3]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[4]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWtxZDJweThsGAo)[[5]](https://ajparkerplumbing.com/)[[6]](https://ajparkerplumbing.com/heating/)Do you need **emergency repair**, **routine maintenance** , or a **new system quote** , and would you like phone numbers or **service details** for any of these providers?",
+       "items": [
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Lakeshore Heating & Cooling focuses on furnace and air conditioning repair, maintenance, and full system replacements with online estimates, Tom Schaefer Plumbing, Heating & Cooling pairs full-service HVAC and plumbing with 24-hour emergency coverage, and A J Parker Plumbing Heating and Air Conditioning offers free quotes alongside after-hours winter furnace service and plumbing. \u2060 Yelp +5",
+         "markdown": "**Lakeshore Heating & Cooling** focuses on furnace and air conditioning repair, maintenance, and full system replacements with **online estimates**, **Tom Schaefer Plumbing, Heating & Cooling** pairs full-service HVAC and plumbing with **24-hour** emergency coverage, and **A J Parker Plumbing Heating and Air Conditioning** offers **free quotes** alongside after-hours winter furnace service and plumbing.\u2060Yelp +5[[1]](https://m.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[3]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[4]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWtxZDJweThsGAo)[[5]](https://ajparkerplumbing.com/)[[6]](https://ajparkerplumbing.com/heating/)",
+         "links": null,
+         "images": null,
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Yelp",
+           "domain": "m.yelp.com",
+           "url": "https://m.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094",
+           "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR ...",
+           "text": "# The Best 10 Heating & Air Conditioning/HVAC near Willoughby, OH 44094 * Tom Schaefer Plumbing, Heating and Cooling 2.5 (10 revie..."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWtxZDJweThsGAo",
+           "title": "Tom Schaefer Plumbing, Heating & Cooling",
+           "text": "4350 Glenbrook Rd, Willoughby, OH 44094 \u00b7 Reliable plumbing, heating, and cooling company providing professional repairs and emerg..."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "ajparkerplumbing.com",
+           "domain": "ajparkerplumbing.com",
+           "url": "https://ajparkerplumbing.com/",
+           "title": "Free Quote for HVAC",
+           "text": "get a free quote for HVAC services"
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "ajparkerplumbing.com",
+           "domain": "ajparkerplumbing.com",
+           "url": "https://ajparkerplumbing.com/heating/",
+           "title": "Free Quote for Heating",
+           "text": "Free Quote for Heating services."
+          }
+         ]
+        }
+       ],
+       "references": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 1,
+       "rank_absolute": 6,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+       "domain": "www.yelp.com",
+       "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC ...",
+       "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.yelp.com \u203a search \u203a find_loc=Willoughby,...",
+       "website_name": "Yelp",
+       "is_image": true,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": [
+        "is_image"
+       ],
+       "description": "The Best 10 Heating & Air Conditioning/HVAC near Willoughby, OH 44094 \u00b7 Steadfast Plumbing & Heating \u00b7 Nextgen Visions \u00b7 Sal's Heating & Cooling, Plumbing & Sewer. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": [
+        {
+         "type": "images_element",
+         "alt": "heating and air conditioning willoughby oh from www.yelp.com",
+         "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094",
+         "image_url": "https://api.dataforseo.com/cdn/i/12181919-1481-0139-0000-a31ec6bca8d0:2"
+        }
+       ],
+       "amp_version": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.1,
+        "votes_count": 750,
+        "rating_max": 5
+       },
+       "price": null,
+       "highlighted": [
+        "Steadfast Plumbing & Heating"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby,+OH+44094#:~:text=The%20Best%2010%20Heating%20%26,Conditioning%2FHVAC%20near%20Willoughby%2C%20OH%2044094&text=Steadfast%20Plumbing%20%26%20Heating&text=Nextgen%20Visions&text=Sal's%20Heating%20%26%20Cooling%2C%20Plumbing,%26%20Sewer",
+         "domain": "www.yelp.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "people_also_ask",
+       "rank_group": 1,
+       "rank_absolute": 7,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]",
+       "items": [
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the $5000 rule for HVAC?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the average cost of replacing a furnace and air conditioner in Ohio?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "How much is a service call for HVAC near me?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the downside of having a heat pump?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        }
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 2,
+       "rank_absolute": 8,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+       "domain": "dkhtg.com",
+       "title": "Reputable Air Conditioning Contractor in Willoughby",
+       "url": "https://dkhtg.com/air-conditioning-contractor-willoughby/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://dkhtg.com \u203a air-conditioning-contractor-willoug...",
+       "website_name": "DK Heating",
+       "is_image": true,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": [
+        "is_image"
+       ],
+       "description": "DK Heating and Sons. in Willoughby; DK Heating and Sons. Call 440.259.4557 or schedule online.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": [
+        {
+         "type": "images_element",
+         "alt": "heating and air conditioning willoughby oh from dkhtg.com",
+         "url": "https://dkhtg.com/air-conditioning-contractor-willoughby/",
+         "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMuzItt0Qhhrop503ftkdSH3lVHglU6vIPjPPGhQqyORZ_MG9dUoQM&usqp=CAE&s"
+        }
+       ],
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "DK Heating and Sons"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 3,
+       "rank_absolute": 9,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[11]/div[1]/div[1]",
+       "domain": "www.bbb.org",
+       "title": "Heating and Air Conditioning near Willoughby, OH",
+       "url": "https://www.bbb.org/us/oh/willoughby/category/heating-and-air-conditioning",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.bbb.org \u203a oh \u203a willoughby \u203a category \u203a he...",
+       "website_name": "Better Business Bureau",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "BBB Directory of Heating and Air Conditioning near Willoughby, OH. Your guide to trusted BBB Ratings, customer reviews and BBB Accredited businesses.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "BBB Directory of Heating and Air Conditioning near Willoughby, OH"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 4,
+       "rank_absolute": 10,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[13]/div[1]/div[1]",
+       "domain": "call-edwards.com",
+       "title": "24/7 Heating Services in Willoughby Hills, OH",
+       "url": "https://call-edwards.com/about/service-area/heating-cooling-services-in-willoughby-hills-oh/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://call-edwards.com \u203a ABOUT \u203a SERVICE AREA",
+       "website_name": "Edwards Plumbing, Heating, and Cooling",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Call our Willoughby Hills service team today at (216) 531-1721 or visit our Euclid office at 1573 Chardon Road, Euclid, OH 44117 to schedule your heating\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.8,
+        "votes_count": 152,
+        "rating_max": 5
+       },
+       "price": null,
+       "highlighted": [
+        "216) 531-1721"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://call-edwards.com/about/service-area/heating-cooling-services-in-willoughby-hills-oh/#:~:text=Call%20our%20Willoughby%20Hills%20service,to%20schedule%20your%20heating%20consultation.",
+         "domain": "call-edwards.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 5,
+       "rank_absolute": 11,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[15]/div[1]/div[1]",
+       "domain": "www.overholtheating.com",
+       "title": "Overholt Heating & Air Conditioning",
+       "url": "https://www.overholtheating.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.overholtheating.com",
+       "website_name": "overholtheating.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "5900 Som Center Rd \u2022 Suite 12-157 \u2022 Willoughby, OH 44094 \u2022 440-944-1202 \u2022 Heating and Air Conditioning, Inc.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "5900 Som Center Rd \u2022 Suite 12-157 \u2022 Willoughby, OH 44094"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 6,
+       "rank_absolute": 12,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[17]/div[1]/div[1]",
+       "domain": "www.angi.com",
+       "title": "10 Best Heating and air conditioning pros in Willoughby, OH",
+       "url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.angi.com \u203a oh \u203a willoughby \u203a hvac",
+       "website_name": "Angie's List",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Willoughby, OH heating and air conditioning. We provide expert air conditioning repair, furnace repair, Our licensed team offers same-day service, 24/7\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.7,
+        "votes_count": 1232,
+        "rating_max": 5
+       },
+       "price": null,
+       "highlighted": [
+        "Willoughby, OH heating and air conditioning"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 7,
+       "rank_absolute": 13,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[19]/div[1]/div[1]",
+       "domain": "mylakeshorehvac.com",
+       "title": "HVAC Services in Willoughby, OH",
+       "url": "https://mylakeshorehvac.com/service-areas/willoughby",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://mylakeshorehvac.com \u203a Service Areas",
+       "website_name": "Lakeshore Heating & Cooling",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Call (440) 944-0072 or request service for HVAC help in Willoughby. Ask about Cool Friends priority scheduling and financing on qualifying installs.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Call (440) 944-0072"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 8,
+       "rank_absolute": 14,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[21]/div[1]/div[1]",
+       "domain": "www.laniganhvac.com",
+       "title": "Cooling & Air Conditioning",
+       "url": "https://www.laniganhvac.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.laniganhvac.com",
+       "website_name": "laniganhvac.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Monday thru Friday 9:00 a.m. - 5:00 p.m. We offer any air conditioning services for both residential and commercial properties in Northeast Ohio. We can\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "air conditioning services for both residential and commercial properties"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "related_searches",
+       "rank_group": 1,
+       "rank_absolute": 15,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+       "items": [
+        "Best heating and air conditioning willoughby ohio",
+        "Cheap heating and air conditioning willoughby ohio",
+        "Cheap heating and air conditioning willoughby oh",
+        "Best heating and air conditioning willoughby oh"
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 9,
+       "rank_absolute": 16,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+       "domain": "www.laniganhvac.com",
+       "title": "Cooling & Air Conditioning",
+       "url": "https://www.laniganhvac.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.laniganhvac.com",
+       "website_name": "laniganhvac.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "We offer any air conditioning services for both residential and commercial properties in Northeast Ohio. More Info. Heating & Furnace. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "air conditioning services for both residential and commercial properties"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.laniganhvac.com/#:~:text=We%20offer%20any%20air%20conditioning,Heating%20%26%20Furnace",
+         "domain": "www.laniganhvac.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 10,
+       "rank_absolute": 17,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]",
+       "domain": "www.thumbtack.com",
+       "title": "HVAC contractors near Willoughby, OH",
+       "url": "https://www.thumbtack.com/oh/willoughby/hvac-contractors",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.thumbtack.com \u203a OH \u203a Willoughby",
+       "website_name": "Thumbtack",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Here is the definitive list of Willoughby's HVAC contractors as rated by the Willoughby, OH community. Want to see who made the cut?",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Willoughby's HVAC contractors"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 11,
+       "rank_absolute": 18,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]",
+       "domain": "www.gorjanc.com",
+       "title": "Willoughby Air Conditioning Repair & Replacement",
+       "url": "https://www.gorjanc.com/ac-repair/willoughby-ohio",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.gorjanc.com \u203a ac-repair \u203a willoughby-ohio",
+       "website_name": "Gorjanc",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Best HVAC Contractors near Willoughby, Ohio. Top-Tier Air Conditioning Service in Willoughby, Ohio. Click to Schedule. Call or Text (216) 545-1776 \u00b7 Get Instant\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Best HVAC Contractors near Willoughby, Ohio"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.gorjanc.com/ac-repair/willoughby-ohio#:~:text=Best%20HVAC%20Contractors%20near%20Willoughby%2C,Get%20Instant%20Quote",
+         "domain": "www.gorjanc.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 12,
+       "rank_absolute": 19,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]",
+       "domain": "www.ozingasystems.com",
+       "title": "Professional Air Conditioning(AC) Services in Willoughby OH",
+       "url": "https://www.ozingasystems.com/air-conditioning-willoughby-oh.php",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.ozingasystems.com \u203a air-conditioning-willo...",
+       "website_name": "Ozinga Systems",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Fast, Reliable Air Conditioning Services for Willoughby OH Including AC Installation, Repair & Maintenance. Call Northeast Ohio's Trusted HVAC Contractors\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Fast, Reliable Air Conditioning Services for Willoughby OH"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 13,
+       "rank_absolute": 20,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+       "domain": "mylakeshorehvac.com",
+       "title": "Furnace & AC Repair & Installation in Lake County, OH ...",
+       "url": "https://mylakeshorehvac.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://mylakeshorehvac.com",
+       "website_name": "Lakeshore Heating & Cooling",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Furnace and AC repair, installs and tune-ups in Eastlake and Lake County, OH. Request service any hour and we call back to schedule. Call (440) 944-0072.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Furnace and AC repair, installs and tune-ups"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 14,
+       "rank_absolute": 21,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]",
+       "domain": "dkhtg.com",
+       "title": "Reputable Air Conditioning Contractor in Willoughby",
+       "url": "https://dkhtg.com/air-conditioning-contractor-willoughby/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://dkhtg.com \u203a air-conditioning-contractor-willoug...",
+       "website_name": "DK Heating",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "When you need air conditioner repair or replacement, call the most reputable air conditioning contractor in Willoughby; DK Heating and Sons. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "DK Heating and Sons"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://dkhtg.com/air-conditioning-contractor-willoughby/#:~:text=When%20you%20need%20air%20conditioner,Willoughby%3B%20DK%20Heating%20and%20Sons.",
+         "domain": "dkhtg.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 15,
+       "rank_absolute": 22,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+       "domain": "www.myandersonhvac.com",
+       "title": "HVAC, Plumber & Electrician in Willoughby, OH",
+       "url": "https://www.myandersonhvac.com/service-area/willoughby/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.myandersonhvac.com \u203a Service Area",
+       "website_name": "Anderson Heating, Cooling & Plumbing",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Our technicians are factory trained and NATE, EPA and carbon monoxide certified, and Anderson is a Carrier Factory Authorized Dealer. You get a flat-rate price\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "factory trained and NATE, EPA and carbon monoxide certified"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.myandersonhvac.com/service-area/willoughby/#:~:text=Our%20technicians%20are%20factory%20trained,You%20get%20a%20flat-rate%20price",
+         "domain": "www.myandersonhvac.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 16,
+       "rank_absolute": 23,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]",
+       "domain": "m.yelp.com",
+       "title": "Best Heating and Cooling near Willoughby, OH",
+       "url": "https://m.yelp.com/search?find_desc=Heating+and+Cooling&find_loc=Willoughby%2C+OH",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://m.yelp.com \u203a ... \u203a Heating And Cooling",
+       "website_name": "Yelp",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Best Heating and Cooling near Willoughby, OH ; Lakeshore Heating & Cooling \u00b7 2.2 mi \u00b7 1017 Woodstock Rd, Eastlake, OH 44095. (440) 944-0072 ; Black River Heating\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": 730,
+        "rating_max": 5
+       },
+       "price": null,
+       "highlighted": [
+        "Best Heating and Cooling near Willoughby, OH"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://m.yelp.com/search?find_desc=Heating+and+Cooling&find_loc=Willoughby,+OH#:~:text=Best%20Heating%20and%20Cooling%20near,Willoughby%2C%20OH&text=Lakeshore%20Heating%20%26%20Cooling&text=2.2%20mi&text=On%20their%20website%3A%20heating%20and&text=Black%20River%20Heating%20and%20Cooling",
+         "domain": "m.yelp.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 17,
+       "rank_absolute": 24,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+       "domain": "luxuryheatingco.com",
+       "title": "Luxury Heating & Air Conditioning | Professional HVAC ...",
+       "url": "https://luxuryheatingco.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://luxuryheatingco.com",
+       "website_name": "Luxury Heating Company",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "With over 70 years in business, Luxury Heating & Air Conditioning is the premier choice for reliable HVAC repair, replacement and new installation services.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Luxury Heating & Air Conditioning"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 18,
+       "rank_absolute": 25,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[10]/div[1]/div[1]",
+       "domain": "www.overholtheating.com",
+       "title": "Overholt Heating & Air Conditioning",
+       "url": "https://www.overholtheating.com/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.overholtheating.com",
+       "website_name": "overholtheating.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "AIR CONDITIONING. AC ... Willoughby, OH 44094 \u2022 440-944-1202 \u2022 OH LIC# 28580. Privacy Policy \u00b7 About. Copyright \u00a9 2026 Overholt Heating and Air Conditioning, Inc. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Willoughby, OH 44094"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.overholtheating.com/#:~:text=AIR%20CONDITIONING,wave%20or%20when%20guests%20arrive.&text=5900%20Som%20Center%20Rd%20%E2%80%A2,Heating%20and%20Air%20Conditioning%2C%20Inc.",
+         "domain": "www.overholtheating.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "related_searches",
+       "rank_group": 2,
+       "rank_absolute": 26,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+       "items": [
+        "Best heating and air conditioning willoughby ohio",
+        "Cheap heating and air conditioning willoughby ohio",
+        "Cheap heating and air conditioning willoughby oh",
+        "Best heating and air conditioning willoughby oh",
+        "Royal Heating and Air Conditioning"
+       ],
+       "rectangle": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1674 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1008 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181915-1481-0298-0000-be36ca1880e9",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0155 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "business_data",
+    "google",
+    "reviews",
+    "task_get",
+    "12181915-1481-0298-0000-be36ca1880e9"
+   ],
+   "data": {
+    "se_type": "reviews",
+    "se": "google",
+    "api": "business_data",
+    "function": "reviews",
+    "cid": "11751809069662698643",
+    "location_name": "Willoughby,Ohio,United States",
+    "language_code": "en",
+    "depth": 40,
+    "sort_by": "newest",
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "cid:11751809069662698643",
+     "type": "google_reviews",
+     "se_domain": "google.com",
+     "location_code": 1024098,
+     "language_code": "en",
+     "check_url": "https://www.google.com/search?q=Overholt+Heating+%26+Air+Conditioning+5900+SOM+Ctr+Rd+Suite+12-157%2C+Willoughby%2C+OH+44094%2C+United+States&sort=newestFirst&hl=en&gl=US&gws_rd=cr&ie=UTF-8&oe=UTF-8&uule=w+CAIQIFISCQH1m01qqTGIERaKI8xNmdbO",
+     "datetime": "2026-12-18 19:16:06 +00:00",
+     "title": "Overholt Heating & Air Conditioning",
+     "sub_title": "5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094, United States",
+     "rating": {
+      "rating_type": "Max5",
+      "value": 4.9,
+      "votes_count": 166,
+      "rating_max": 5
+     },
+     "feature_id": "0x0:0xa316d015c9757c93",
+     "place_id": null,
+     "cid": "11751809069662698643",
+     "reviews_count": 166,
+     "items_count": 40,
+     "items": [
+      {
+       "type": "google_reviews_search",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Overholt Heating & Air Conditioning is great at reaching out and scheduling semi-annual maintenance on my furnace and air conditioning. Great value with their Comfort Club program, and Devan (technician) is always prompt, friendly, and efficient getting the system tuned up. Highly recommend!!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "4 hours ago",
+       "timestamp": "2026-12-18 15:00:50 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 1,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Greg Sarver",
+       "profile_url": "https://www.google.com/maps/contrib/101577817385480277224/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwWGMwWTJVVkJsUldsRlRFeGhWbTVFT1ZSaWNHYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOlpXc0Y2UVBlRWlFTExhVm5EOVRicGc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocKvVhE1v0OkhIHFuOaEhE5WciT4NGYqTVIBur60WcP_hhQJDw=s64-c-rp-mo-br100",
+       "owner_answer": null,
+       "original_owner_answer": null,
+       "owner_time_ago": null,
+       "owner_timestamp": null,
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwWGMwWTJVVkJsUldsRlRFeGhWbTVFT1ZSaWNHYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Great price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        },
+        {
+         "feature": "Repair wait time",
+         "assessment": "1\u20132 hr"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 2,
+       "rank_absolute": 2,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Service and technician was great! I had the pleasure working with Devan and he came out quickly to help dissect the issue at hand and help fix the problem. He went over patiently what the issue was, informative, and let me know what to look out for moving forward. Highly recommend and very much appreciated the help",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a week ago",
+       "timestamp": "2026-12-09 21:23:03 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 4,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Jacob Siegel",
+       "profile_url": "https://www.google.com/maps/contrib/102368602814533289650/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20xYU1UTm9VVEZvT1VSdmRXWm1ZVU54VDJadVFXYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOm1aMTNoUTFoOURvdWZmYUNxT2ZuQWc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocI4TwDGrge6Mbi04W8h7yhQ56NlnCbYPI02klTX7WqWHWARZg=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for leaving us such a positive review!  We are so happy that Dev was able to fix the problem so quickly.  We appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "a week ago",
+       "owner_timestamp": "2026-12-11 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xYU1UTm9VVEZvT1VSdmRXWm1ZVU54VDJadVFXYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        },
+        {
+         "feature": "Response time",
+         "assessment": "0\u20131 hr"
+        },
+        {
+         "feature": "Repair wait time",
+         "assessment": "0\u20131 hr"
+        },
+        {
+         "feature": "Quote wait time",
+         "assessment": "A few business days"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 3,
+       "rank_absolute": 3,
+       "position": "left",
+       "xpath": null,
+       "review_text": null,
+       "original_review_text": null,
+       "original_language": null,
+       "time_ago": "a week ago",
+       "timestamp": "2026-12-07 23:40:09 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 19,
+       "photos_count": 14,
+       "local_guide": true,
+       "profile_name": "Nancy Goldsmith",
+       "profile_url": "https://www.google.com/maps/contrib/109994284109941787324/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214MFdXcEJRbTB3WDNCbmJFSmxUR0pHYVdadFRrRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOmx0WWpBQm0wX3BnbEJlTGJGaWZtTkE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjWsn4AX1MoK1XjbzxN4NBhz6OYV5ij75M25HHrAi8CvjYBaGZoH=s64-c-rp-mo-ba12-br100",
+       "owner_answer": "Thank you so much for the 5-star review! We appreciate your business.<br>",
+       "original_owner_answer": null,
+       "owner_time_ago": "a week ago",
+       "owner_timestamp": "2026-12-11 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214MFdXcEJRbTB3WDNCbmJFSmxUR0pHYVdadFRrRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        },
+        {
+         "feature": "Repair wait time",
+         "assessment": "0\u20131 hr"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 4,
+       "rank_absolute": 4,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Had the best experience with Overholt and their technician Devan. Very professional and punctual. Reached out on a Sunday and got an appointment Monday. Highly recommended to everyone!!!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "2 weeks ago",
+       "timestamp": "2026-11-30 22:39:32 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 9,
+       "photos_count": 3,
+       "local_guide": false,
+       "profile_name": "Theresa Sulek",
+       "profile_url": "https://www.google.com/maps/contrib/109186420501041903707/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOTGFtZGtMVzFTVmxsVU9EWjRSVkpIUWtsRWRFRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOkNLamdkLW1SVllUODZ4RVJHQklEdEE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjW0cyQ2TkyXd7XbfgcQEv4rli1hWJzUgC2t3JqTfopMbgrneFo3vA=s64-c-rp-mo-br100",
+       "owner_answer": "We appreciate your business! Thank you for leaving us such a positive review!",
+       "original_owner_answer": null,
+       "owner_time_ago": "2 weeks ago",
+       "owner_timestamp": "2026-12-04 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOTGFtZGtMVzFTVmxsVU9EWjRSVkpIUWtsRWRFRRAB",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 5,
+       "rank_absolute": 5,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Efficient, Courteous & Professional!!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a month ago",
+       "timestamp": "2026-10-27 01:26:01 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 10,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Donna Lumpkin",
+       "profile_url": "https://www.google.com/maps/contrib/107252341989964859035/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURpNHNfYmdnRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDi4s_bggE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocLwA_wiOIwRPgR5QulnQ3pX9z3MCpfUvXL3Kotp-tYDnpjXIA=s64-c-rp-mo-br100",
+       "owner_answer": "That's just what we are going for!  Thank you so much for your business!!",
+       "original_owner_answer": null,
+       "owner_time_ago": "Edited 3 years ago",
+       "owner_timestamp": "2023-12-18 19:16:00 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpNHNfYmdnRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 6,
+       "rank_absolute": 6,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devon does a great job and is always on time and professional.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "2 months ago",
+       "timestamp": "2026-09-25 16:58:58 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 9,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Eileen Kohn",
+       "profile_url": "https://www.google.com/maps/contrib/106271243701689740101/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxYVZXMVhkRFpyTFc4NE4ycGFlSE5zYWpGelpWRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOk1aVW1XdDZrLW84N2paeHNsajFzZVE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocJZrapYeZsMlgoTWJcN6XskHGLyzwlKCnqzO52MKqpHwwEv4w=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the review - we appreciate your business!<br>",
+       "original_owner_answer": null,
+       "owner_time_ago": "2 months ago",
+       "owner_timestamp": "2026-10-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxYVZXMVhkRFpyTFc4NE4ycGFlSE5zYWpGelpWRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Not sure"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 7,
+       "rank_absolute": 7,
+       "position": "left",
+       "xpath": null,
+       "review_text": null,
+       "original_review_text": null,
+       "original_language": null,
+       "time_ago": "Edited 2 months ago",
+       "timestamp": "2026-09-23 18:14:11 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": null,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Bruce Mittleman",
+       "profile_url": "https://www.google.com/maps/contrib/107162768372191686122/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pNMlVUbFZTbGhuTjFKeVZWWklXRkEyYjNSemFFRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOjM2UTlVSlhnN1JyVVZIWFA2b3RzaEE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocIeKEEo8Uy42nC_oK7PMUjQ6d6z7PY7aN78ZGfEMBkCB9BWKg=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for leaving us a 5-star review! We appreciate your business:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMlVUbFZTbGhuTjFKeVZWWklXRkEyYjNSemFFRRAB",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 8,
+       "rank_absolute": 8,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devan was very professional and courteous. I got a text message and a picture of who to expect at my door. He explained the problem before fixing it. And, got it done in a timely manner. I appreciate the fact that he wore shoe covers. It shows that the company has respect for homes.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "3 months ago",
+       "timestamp": "2026-09-01 17:09:06 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 1,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "EM B",
+       "profile_url": "https://www.google.com/maps/contrib/115543783334518007180/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tFNE9VbFFkMlp6V1cxTVRUTmlXRmhhVEZkS2NWRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOkE4OUlQd2ZzWW1MTTNiWFhaTFdKcVE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocL0RTIa2C_5CSam1cAaFmUT6d1FctsZhy00_l9lCBQnWl2nzQ=s64-c-rp-mo-br100",
+       "owner_answer": null,
+       "original_owner_answer": null,
+       "owner_time_ago": null,
+       "owner_timestamp": null,
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tFNE9VbFFkMlp6V1cxTVRUTmlXRmhhVEZkS2NWRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$1,800\u20132,000"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 9,
+       "rank_absolute": 9,
+       "position": "left",
+       "xpath": null,
+       "review_text": "We have used a lot of HVAC contractors over the last 20 years and Overholt has been the best. They are quick to respond, technicians (Devan) are knowledgeable and professional, and their prices are good too. Definitely recommend this group!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "4 months ago",
+       "timestamp": "2026-08-18 10:26:35 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 12,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Jill",
+       "profile_url": "https://www.google.com/maps/contrib/117673775479015505696/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ZMVNsaGhNMlp1WjFaNFQwNUZjWG8xUVRoR1UyYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOnY1SlhhM2ZuZ1Z4T05FcXo1QThGU2c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjX_fK-5s5fnSQi46INDsuaIL_w31KPHlk12WDs6CUyQ0WslGwY=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you! After 20 years of trying different contractors, being called the best is high praise and it truly made our day. Devan will be thrilled to hear this. We appreciate the recommendation and we are always here when you need us.",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 months ago",
+       "owner_timestamp": "2026-08-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZMVNsaGhNMlp1WjFaNFQwNUZjWG8xUVRoR1UyYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 10,
+       "rank_absolute": 10,
+       "position": "left",
+       "xpath": null,
+       "review_text": "on time, professional, friendly, reasonably pri!ced",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "4 months ago",
+       "timestamp": "2026-08-11 14:01:42 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 9,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Jen Hoyle",
+       "profile_url": "https://www.google.com/maps/contrib/101278540635152155709/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xscVkxRm5Ua1JYVjNBMU9WOXhOakZUZFVKQ2VIYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOllqY1FnTkRXV3A1OV9xNjFTdUJCeHc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjV1Ge9j9AgLZUGwM_50d1n5WWCBMtFaPcy87JKOZx0jRmdk_8GP=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for such a positive review!  We are happy we were able to \"check all the boxes!\"",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 months ago",
+       "owner_timestamp": "2026-08-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xscVkxRm5Ua1JYVjNBMU9WOXhOakZUZFVKQ2VIYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$200\u2013400"
+        },
+        {
+         "feature": "Services",
+         "assessment": "Repair HVAC"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 11,
+       "rank_absolute": 11,
+       "position": "left",
+       "xpath": null,
+       "review_text": null,
+       "original_review_text": null,
+       "original_language": null,
+       "time_ago": "4 months ago",
+       "timestamp": "2026-08-10 18:55:46 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": null,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Blue Yogini",
+       "profile_url": "https://www.google.com/maps/contrib/106582746994248117145/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20xUFZFSXROVmg0YmtKb1lrUllNalJhZHpCNE5FRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOm1PVEItNVh4bkJoYkRYMjRadzB4NEE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocK4aeQHXcBioQiKTR0X9XUIF8mbtKqto9RgFkhI8N9ogD1Xhw=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us a positive review!  We appreciate your business.",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 months ago",
+       "owner_timestamp": "2026-08-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xUFZFSXROVmg0YmtKb1lrUllNalJhZHpCNE5FRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$400\u2013600"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system repair"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 12,
+       "rank_absolute": 12,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Always on time, always pleasant. Most importantly- honest and knowledgeable",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 4 months ago",
+       "timestamp": "2026-08-04 22:52:16 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 16,
+       "photos_count": null,
+       "local_guide": true,
+       "profile_name": "Jennifer Wrubel",
+       "profile_url": "https://www.google.com/maps/contrib/113036093027467174801/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ3alBiMURREAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgID7jPb1DQ%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjW4shvTxABvxJZlKR5TyISGiAIuI2dGIQsJLEbxl7jghldQc0WWbQ=s64-c-rp-mo-ba12-br100",
+       "owner_answer": "That\u2019s great! We truly feel that our techs are the best because they help us give you the best customer service! Thank you so much for taking the time to leave us a positive review\u2026 We appreciate your business :-)",
+       "original_owner_answer": null,
+       "owner_time_ago": "2 years ago",
+       "owner_timestamp": "2024-12-18 19:16:00 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3alBiMURREAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Great price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 13,
+       "rank_absolute": 13,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Wonderful service! Quick and efficient. The price was fair and much appreciated. Arrived in a timely manner. Keep up the great job! I will call for any other service needs.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "4 months ago",
+       "timestamp": "2026-07-30 16:31:11 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 7,
+       "photos_count": 1,
+       "local_guide": false,
+       "profile_name": "Shirwanda Newton Odom",
+       "profile_url": "https://www.google.com/maps/contrib/106446939667362413421/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toU01uVTVOVjkyZW5KVVJreElNVXB2WkRCWlpVRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOkhSMnU5NV92enJURkxIMUpvZDBZZUE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjUW7oZstr3Cmz3mVYI-pfbT3yFPLtNYNPGv0zwtVlMct__G21Q=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a positive review!  We are so happy that we were able to help.  We appreciate your business :-)",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 months ago",
+       "owner_timestamp": "2026-08-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toU01uVTVOVjkyZW5KVVJreElNVXB2WkRCWlpVRRAB",
+       "images": [
+        {
+         "type": "images_element",
+         "alt": null,
+         "url": null,
+         "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtZ7GjW3ivXPiodfgpBwkWzeA0L0wNeoQgGmFhNgYQE9kxUB0fI9uOk31p2K7HCA_8rND5YOeSXa0R2YBSqtK1E6uq-RwTXsTexZeI-I1_9QnFV0KeLMuzP6osttDlAaetH8bEEJR2P_CJ=k-no"
+        }
+       ],
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Great price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$200\u2013400"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 14,
+       "rank_absolute": 14,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Always friendly, knowledgeable, and very polite, neat clean up when they are done been using them for over 20yrs",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "4 months ago",
+       "timestamp": "2026-07-20 19:48:02 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 4,
+       "photos_count": 2,
+       "local_guide": false,
+       "profile_name": "Tina Erich",
+       "profile_url": "https://www.google.com/maps/contrib/114746616161354897504/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wdWExOVFWMGhTUTI1bFgwOWtUVE5DU1RSUWFuYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOnpua19QV0hSQ25lX09kTTNCSTRQanc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjXDmjI60VvHFNXU0KWzDpkqkatx5Jg--3P1xMLbP72Iglail6o=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a wonderful review! We appreciate you being a loyal customer over the years:)<br>",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 months ago",
+       "owner_timestamp": "2026-08-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wdWExOVFWMGhTUTI1bFgwOWtUVE5DU1RSUWFuYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 15,
+       "rank_absolute": 15,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Nothing but good experience every time. My Tech Devon & Enzo are thorough, and let me know if anything is needed.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 5 months ago",
+       "timestamp": "2026-07-16 20:49:03 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 15,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Aaron Beck",
+       "profile_url": "https://www.google.com/maps/contrib/117764696442741227706/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURjb1pXa1l3EAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDcoZWkYw%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjVCe7Q87eNO6fcFwsgNzRfSKGwfvULRLedx5-wSPZWmJrnfSSA=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a positive review! We are quite proud of our techs - they always strive to give you the best customer experience possible. We appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "Edited 3 years ago",
+       "owner_timestamp": "2023-12-18 19:16:00 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSURjb1pXa1l3EAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 16,
+       "rank_absolute": 16,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devan was polite, friendly, professional and arrived at EXACTLY the time he said that he would. He gave options for the maintenance that stayed in my budget.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 5 months ago",
+       "timestamp": "2026-07-14 17:20:38 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 5,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Larissa Bailey",
+       "profile_url": "https://www.google.com/maps/contrib/109133978872505968363/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURxOVlyaXlRRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDq9YriyQE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjX2v93NVnddFAqPH4gU1b4TZbOH-6xmS0vIMSpVWNIiwOzm_f4=s64-c-rp-mo-br100",
+       "owner_answer": "We are so proud of our technicians!  They help us to deliver the best customer service possible.  Thank you so much for your comments.",
+       "original_owner_answer": null,
+       "owner_time_ago": "5 years ago",
+       "owner_timestamp": "2021-12-18 19:16:00 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxOVlyaXlRRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 17,
+       "rank_absolute": 17,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Overholt has serviced our AC and boiler for over 25 years, and has done a great job.  Enzo did a wonderful job of getting our boiler ready for winter.  He answered all of our questions, and checked out one area we were concerned about, making sure everything was working well.  He is knowledgeable, efficient, and very respectful of us and our home.  We would receommend them without reservation.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 5 months ago",
+       "timestamp": "2026-07-13 20:55:16 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 9,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Zev Ashenberg",
+       "profile_url": "https://www.google.com/maps/contrib/104317596764723575775/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURPeDktVG9BRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDOx9-ToAE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocIn_Oxf-bE4w2tzZAgCt65_7tTPg-ntP8D7_JMul1vXcDNtKA=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the excellent review!  We are so happy that we have had your loyalty for so many years - we hope for many more!  Thank you for your business:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:00 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPeDktVG9BRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 18,
+       "rank_absolute": 18,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Great service",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 5 months ago",
+       "timestamp": "2026-07-01 00:50:31 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 2,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "patty rancourt",
+       "profile_url": "https://www.google.com/maps/contrib/109001557129275023726/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNtdmRicnp3RRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICmvdbrzwE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjVNs1WaWqcIHjSussM38LybJtN5wm9-nnupJT9oamAO_pK7S4Fn=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to review our company.  We appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 years ago",
+       "owner_timestamp": "2022-12-18 19:16:00 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNtdmRicnp3RRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance\nThermostat repair"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 19,
+       "rank_absolute": 19,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devon was extremely knowledgeable and kind. He explained everything needed to make my unit run efficiently and he fixed it accordingly. I will certainly recommend Overholt Heating & Air Conditioning to anyone looking for a professional, people oriented company.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "5 months ago",
+       "timestamp": "2026-06-26 16:58:09 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 3,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Wanda Ruffin",
+       "profile_url": "https://www.google.com/maps/contrib/108450407160633436414/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kM09FUTVhRTR0YUhJNVFuWndValkyTlU5TFozYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOmd3OEQ5aE4taHI5QnZwUjY2NU9LZ3c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjWG76PDHwVIMatjaFayxfcCXmldEGz3I7z_wZ2J2hg07NQoa-AK=s64-c-rp-mo-br100",
+       "owner_answer": "We appreciate your business! Thank you for leaving us such a positive review!<br>",
+       "original_owner_answer": null,
+       "owner_time_ago": "5 months ago",
+       "owner_timestamp": "2026-07-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kM09FUTVhRTR0YUhJNVFuWndValkyTlU5TFozYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$200\u2013400"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 20,
+       "rank_absolute": 20,
+       "position": "left",
+       "xpath": null,
+       "review_text": "I had Overholt replace my furnace and a/c several years ago.  I use the annual service agreement that reduces my overall bill and provides assurance of priority response of I have any issues as well as a discount on parts, e.g. filters. Devan has been servicing my system for many years and is good, efficient, and personable.  He is a credit to you're company.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "6 months ago",
+       "timestamp": "2026-06-17 14:51:46 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 3,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Capie O'Donnell",
+       "profile_url": "https://www.google.com/maps/contrib/117580798085867162667/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ScFNGRlBaMnh4UkdkSmFrTmZTak4zWm1OS2JHYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOmRpSFFPZ2xxRGdJakNfSjN3ZmNKbGc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjUhWNotRGCV09fNf5UWyeP_5XMGXMCf3KTFFBgHb7O6_sxGbRKq=s64-c-rp-mo-br100",
+       "owner_answer": "We appreciate you taking the time to share your positive experience with us!  We are so proud of our techs, like Devan, who help us to give our customers consistent levels of top-notch service:)  Thank you so much for your continued business.",
+       "original_owner_answer": null,
+       "owner_time_ago": "6 months ago",
+       "owner_timestamp": "2026-06-18 19:16:00 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ScFNGRlBaMnh4UkdkSmFrTmZTak4zWm1OS2JHYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 21,
+       "rank_absolute": 21,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Available. Affordable. Efficient.\n\nNo BS or upselling like you get with others.\n\nThey came out and fixed my AC quickly. Devon was great.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "6 months ago",
+       "timestamp": "2026-06-15 21:35:35 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 3,
+       "photos_count": 1,
+       "local_guide": false,
+       "profile_name": "B D",
+       "profile_url": "https://www.google.com/maps/contrib/111309350918556004496/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxTVNXVk9jMDQ0VjNkYVh6aENiVEpYV1ZacGEzYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOi1MSWVOc044V3daXzhCbTJXWVZpa3c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocKRSH6JmZLX5WYJ1pTw0rrO81AVNfiZzfAqaTNDmOqpGSW1uVU=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the kind words! We really appreciate you taking the time to share your experience. Devon is a great example of what Overholt is all about: honest, straightforward service with no pressure and no games. We are glad we could get your AC back up and running quickly and will make sure to pass along your compliment to him. Do not hesitate to reach out if you ever need us. We are always happy to help!",
+       "original_owner_answer": null,
+       "owner_time_ago": "6 months ago",
+       "owner_timestamp": "2026-06-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxTVNXVk9jMDQ0VjNkYVh6aENiVEpYV1ZacGEzYxAB",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 22,
+       "rank_absolute": 22,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Our AC suddenly stopped working on the hottest day this week!  We were able to get a same day service call and the Devon (who is awesome) came out on time and quickly assessed and fixed the problem.  I highly recommend this company and they will now be my annual service provider for our HVAC system.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "6 months ago",
+       "timestamp": "2026-06-10 15:38:22 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 6,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Mary Alexander",
+       "profile_url": "https://www.google.com/maps/contrib/105491096587412511991/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OaWNEUnhWV00yWDJWR1FUQTBZV1pMYlZsSWQwRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOnNicDRxVWM2X2VGQTA0YWZLbVlId0E%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocLqJMEk4ZUvJRA_IzR5eSIApmTrVkl_j8Uz_IWmHQp_FCwJng=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to give us such a positive review of your experience with Overholt Heating & Air!  We are so proud to have techs like Devan:)  We appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "6 months ago",
+       "owner_timestamp": "2026-06-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OaWNEUnhWV00yWDJWR1FUQTBZV1pMYlZsSWQwRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 23,
+       "rank_absolute": 23,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Furnace decided to stop working. Overholt heating came out, Devan helped so much in explaining the blower went out. Living in Stow he needed to go back north to hopefully get part. At distributors, which they had. Came back down, installed late afternoon into the evening. Devan was beyond helpful, very professional, humble, encouraging. Also suggested how to help prevent adding to life of furnace. Thank you. Highly recommend their service.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 7 months ago",
+       "timestamp": "2026-05-15 18:25:09 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 6,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Tina Malotte",
+       "profile_url": "https://www.google.com/maps/contrib/103644919701920513677/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xVdGJXdHJTRnBOUjIxNk5DMVFWa3BPVGpoQ2JIYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOlUtbWtrSFpNR216NC1QVkpOTjhCbHc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjUK9_QvFM0UqwFbhhCNXDVUbcA1RD4VpV6vSDj211cDrulFzTGc=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the kind words and the recommendation! A furnace going out is never fun, especially when it means tracking down parts and putting in a long day to get your heat back on. We are really glad Devan was able to get everything sorted out for you, even with the extra legwork involved in sourcing the part.<br><br>We love hearing that he took the time to walk you through what happened and share some tips to help extend the life of your system. That is exactly the kind of service we want every customer to experience. Devan is a great asset to our team, and we will make sure he knows how much you appreciated his effort.<br><br>Stay warm, and do not hesitate to reach out if you ever need us again. We are always just a call away!",
+       "original_owner_answer": null,
+       "owner_time_ago": "8 months ago",
+       "owner_timestamp": "2026-04-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVdGJXdHJTRnBOUjIxNk5DMVFWa3BPVGpoQ2JIYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$100\u2013200"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 24,
+       "rank_absolute": 24,
+       "position": "left",
+       "xpath": null,
+       "review_text": "I have used Overholt Heating & Air Conditioning for many years and have nothing but praise for the work they have done. Technician Devan is a knowledgeable, helpful, and a great guy to work with. Highly recommended.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited 7 months ago",
+       "timestamp": "2026-04-24 18:53:28 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 4,
+       "photos_count": 1,
+       "local_guide": false,
+       "profile_name": "Steve Sucato",
+       "profile_url": "https://www.google.com/maps/contrib/114938921795073891523/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNpX2ZMQWdBRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICi_fLAgAE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjUNrE8vOAZbjjk2PK1NlaTdNoRhofhVAbSWjuY10Qcb2qcx9WfI0Q=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much!  We are so proud of our technicians - they really do help us to give the best customer service possible.",
+       "original_owner_answer": null,
+       "owner_time_ago": "5 years ago",
+       "owner_timestamp": "2021-12-18 19:16:05 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNpX2ZMQWdBRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$100\u2013200"
+        },
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        },
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance\nHVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 25,
+       "rank_absolute": 25,
+       "position": "left",
+       "xpath": null,
+       "review_text": "After another company tried to put me on a payment plan for a new furnace and AC unit, and told me there were high levels of carbon monoxide in my furnace, Devan came to my rescue! He did an analysis and determined that the furnace needed a good cleaning, that it's possible that some motor bearings could be starting to wear out, and that the carbon monoxide levels were well within range. He advised me to call back if there are any more problems. Whew! I can breathe now. I almost fell for the Okie Doke! \ud83d\ude12\ud83d\ude11 Devan was on time. He is very professional, fair, efficient, and personable. I can't say enough about him. FINALLY! Someone I can trust. I also love that when I called, the company they responded right away and Devan was here early the next morning. I will recommend this company and Devan to all of my family and friends.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "8 months ago",
+       "timestamp": "2026-04-14 15:10:36 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 8,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Sheila Wiley",
+       "profile_url": "https://www.google.com/maps/contrib/113156556743882615983/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OaVpGQkllR1ZpVms4NFZWWmpkR05oUlZKSU0yYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOmNiZFBIeGViVk84VVZjdGNhRVJIM2c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocJ9F5gHGCaCe8OixVnPGT5F5z88ThaGQ35RIWq1V8UvGUeLIw=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to share your experience! We are so glad Devan was able to give you an honest assessment and real peace of mind. Stories like yours are exactly why we built this company around one simple principle: tell people the truth.<br><br>Unfortunately, it has become increasingly common in our industry for homeowners to be told they need costly repairs or replacements when a cleaning or minor service is all that is actually required. We understand that a furnace or AC system is a major investment, and our technicians are trained to recommend only what your equipment genuinely needs, nothing more. That commitment to honesty is something we hold every member of our team to, and we are proud that Devan reflects that standard so well.<br><br>Devan is a wonderful example of the kind of professional we are fortunate to have on our team, and we know our customers are in great hands whenever he is on the job. We will absolutely pass your kind words along to him!<br><br>We look forward to being your go-to comfort team for years to come, and we are truly grateful for your referrals to family and friends. Welcome to the Overholt family!",
+       "original_owner_answer": null,
+       "owner_time_ago": "8 months ago",
+       "owner_timestamp": "2026-04-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OaVpGQkllR1ZpVms4NFZWWmpkR05oUlZKSU0yYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 26,
+       "rank_absolute": 26,
+       "position": "left",
+       "xpath": null,
+       "review_text": null,
+       "original_review_text": null,
+       "original_language": null,
+       "time_ago": "Edited 11 months ago",
+       "timestamp": "2026-01-05 19:20:36 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 5,
+       "photos_count": 4,
+       "local_guide": false,
+       "profile_name": "James Schnepf",
+       "profile_url": "https://www.google.com/maps/contrib/103462473269041292709/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OYWVXOHhWVEpvV21JMmJGaDFOM2hXWTB4RWVXYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOmNaeW8xVTJoWmI2bFh1N3hWY0xEeWc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocLSZ92I3B0zuJ6K-5HKgFS-iYA1Cv2wV5SYBVwPXKSmY_PxTg=s64-c-rp-mo-br100",
+       "owner_answer": "We appreciate your business! Thank you for leaving us such a positive review!",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OYWVXOHhWVEpvV21JMmJGaDFOM2hXWTB4RWVXYxAB",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 27,
+       "rank_absolute": 27,
+       "position": "left",
+       "xpath": null,
+       "review_text": "These guys are always top-notch and I look forward to seeing Devan each season. Thanks again!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-12-15 18:56:38 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 4,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Marina Corleto",
+       "profile_url": "https://www.google.com/maps/contrib/103759514928249135786/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURaa2RPbWFnEAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDZkdOmag%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjXqFFqDOMZeSr-UekxJjy0jHIXxhapp9l1tpoGBT03IaxzaACo=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the kind words and for recognizing Devan's efforts!  We are very happy to have him on our team.  We appreciate your business:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "3 years ago",
+       "owner_timestamp": "2023-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSURaa2RPbWFnEAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Positive",
+         "assessment": "Responsiveness"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 28,
+       "rank_absolute": 28,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devan, the maintenance person was very professional polite. He made sure he cleaned the space that he was using after his job. He put on shoe coverings, which I really like that. He was very thorough. I was very satisfied with his work. Job well done I would give him my A+.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-12-11 01:36:08 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 1,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "shirley lawson",
+       "profile_url": "https://www.google.com/maps/contrib/104391295057286947160/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0dVowRkNXWGxKVG5sS2FIUXpTVGwwTUdkUGVIYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOktuZ0FCWXlJTnlKaHQzSTl0MGdPeHc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocL6ES7wSQtxgDlkKbKS9egw7MZTsWaq2tYxDmrvmbSxswpYyQ=s64-c-rp-mo-br100",
+       "owner_answer": "We are so happy that you are so happy!  We are very proud of our technicians - they really do help us to give the best customer service.  Thank you so much for taking the time to leave us such a positive review - we really appreciate your business.",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0dVowRkNXWGxKVG5sS2FIUXpTVGwwTUdkUGVIYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Great price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$200\u2013300"
+        },
+        {
+         "feature": "Services",
+         "assessment": "Heating system repair"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 29,
+       "rank_absolute": 29,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Very good service. Devan was excellent. Thank you!!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-10-29 20:57:49 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 27,
+       "photos_count": null,
+       "local_guide": true,
+       "profile_name": "Douglas Miller",
+       "profile_url": "https://www.google.com/maps/contrib/102559267537500700385/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNNN3FubmZ3EAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICM7qnnfw%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjXz2XurJ2GFK_uT5RRw3ippbk8PxpnB1RC--CMVgv6I0TgZY5yO=s64-c-rp-mo-ba12-br100",
+       "owner_answer": "We are so happy that we were able to help you! At Overholt we try very hard to give the customer service that we would expect ourselves. We appreciate your new business so much and would like to thank you for taking your time to give us such a nice review!!",
+       "original_owner_answer": null,
+       "owner_time_ago": "7 years ago",
+       "owner_timestamp": "2019-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNN3FubmZ3EAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 30,
+       "rank_absolute": 30,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Enzo and Devan are the best.  You can always count on OverHolt.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-10-27 17:50:28 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 5,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Joe Rosa",
+       "profile_url": "https://www.google.com/maps/contrib/112036920897565648250/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNKaWVlTzVBRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICJieeO5AE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocJin0XexG2qHVK0CDqTHm1mmEPadzbHfEYMX6XrP8NM7BnVokQ=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking your time to leave us such a positive review!  We appreciate your business:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "3 years ago",
+       "owner_timestamp": "2023-12-18 19:16:05 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKaWVlTzVBRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system repair"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 31,
+       "rank_absolute": 31,
+       "position": "left",
+       "xpath": null,
+       "review_text": "After failed service with other companies we gave Overholt an opportunity to service my dad\u2019s furnace after recommendation from friends. Received a text about 1/2 hour in advance notifying me the tech was on the way. Devon arrived and was extremely pleasant and professional. He completed the service in a timely manner and clearly described the work and state of the furnace. I highly recommend Overholt.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-10-23 21:34:58 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 7,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Bob Gould",
+       "profile_url": "https://www.google.com/maps/contrib/103382737010087672822/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGc1h6bGlNVmx6ZEdVd2FUbE1ZemN0UVZsWWQyYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOjFsXzliMVlzdGUwaTlMYzctQVlYd2c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocL22VMa_hZiIoyGVMIoFs0k39tXOvWI6ophOCAEy88MJCWpag=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a positive review!  We are so happy that we were able to help - we are so proud of our techs and we appreciate the feedback:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGc1h6bGlNVmx6ZEdVd2FUbE1ZemN0UVZsWWQyYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$100\u2013200"
+        },
+        {
+         "feature": "Services",
+         "assessment": "HVAC system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 32,
+       "rank_absolute": 32,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Had maintenance work done on my boiler. Everything went smooth and quick. Tech was pleasant.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-10-16 15:54:48 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 78,
+       "photos_count": 52,
+       "local_guide": true,
+       "profile_name": "Seven",
+       "profile_url": "https://www.google.com/maps/contrib/116619660701910971708/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kSWFtbFBSa1EwYTNScVFXaGllV0ZhTFZKM2VuYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOndIamlPRkQ0a3RqQWhieWFaLVJ3enc%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjUf0Z0EsCaALU6PJRAFJpHBvXpIDVhDGYQ_8X1bIzPoPN5RiFg=s64-c-rp-mo-ba12-br100",
+       "owner_answer": "Thank you so much for your positive review! We are so happy that we were able to help and that you had such a nice experience.",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kSWFtbFBSa1EwYTNScVFXaGllV0ZhTFZKM2VuYxAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Price",
+         "assessment": "$100\u2013200"
+        },
+        {
+         "feature": "Services",
+         "assessment": "Heating system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 33,
+       "rank_absolute": 33,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Happy with Overholt's service!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-09-25 14:44:22 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 6,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Lynne Altomari",
+       "profile_url": "https://www.google.com/maps/contrib/104561996862603429999/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURtM0wzMVpnEAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgIDm3L31Zg%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocIxhNe2floe6YiaWmBc6UmJzQS4HM17DI6Ia53zmP4AwATTcA=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the 5-star review!  We do appreciate your business.",
+       "original_owner_answer": null,
+       "owner_time_ago": "4 years ago",
+       "owner_timestamp": "2022-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtM0wzMVpnEAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "Service not listed"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 34,
+       "rank_absolute": 34,
+       "position": "left",
+       "xpath": null,
+       "review_text": "All good!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-08-01 15:29:57 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 1,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Louis Arata",
+       "profile_url": "https://www.google.com/maps/contrib/106049875781434980694/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCbVNrOXplR3RVYkc5VlJWY3RTVzVoY2t0VFYzYxAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOjBmSk9zeGtUbG9VRVctSW5hcktTV3c%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocIst4ikVoxRBdbfKSt2Y3_TSyRlr4NJ6kWwxmyeDvVHlr-Wxw=s64-c-rp-mo-br100",
+       "owner_answer": "Great!  Thank you so much for the review - we appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCbVNrOXplR3RVYkc5VlJWY3RTVzVoY2t0VFYzYxAB",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 35,
+       "rank_absolute": 35,
+       "position": "left",
+       "xpath": null,
+       "review_text": ".We are always pleased with the service and attention provided by Overholt Heating and Air Conditioning.  This visit again exceeded our expectations.  The technician was professional, attended to our maintenance and replaced worn parts on the same visit.\nHigh Marks once again.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-07-15 17:50:57 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 2,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Tom Keys",
+       "profile_url": "https://www.google.com/maps/contrib/118106101736193404361/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNBaTVieW1nRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICAi5bymgE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjVXZ5vBv8vKS0lrewPezeaGUlC_L81TQBlxnPr25oLWUA-4xr7Tvg=s64-c-rp-mo-br100",
+       "owner_answer": "We are so happy that we were able to help you!  At Overholt we try very hard to give the customer service that we would expect ourselves.  We appreciate your new business so much and would like to thank you for taking your time to give us such a nice review - 5 stars!!",
+       "original_owner_answer": null,
+       "owner_time_ago": "8 years ago",
+       "owner_timestamp": "2018-12-18 19:16:05 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNBaTVieW1nRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "A/C system maintenance"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 36,
+       "rank_absolute": 36,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Prompt, Reliable, explained what to do next time this happens.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-06-20 19:10:21 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 1,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "Robert Salomon",
+       "profile_url": "https://www.google.com/maps/contrib/104206807409130004576/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201S1VESXdOMHM1Y0Znd1VYazFhblJ6TjJobmRGRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CAIQACodChtycF9oOm5KUDIwN0s5cFgwUXk1anRzN2hndFE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjWjkUBa7nM9Kqc5-Yc7rAuMOcOVexodZ9R4XVzyatQDwRO-4zA=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a nice review! We appreciate your business!",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201S1VESXdOMHM1Y0Znd1VYazFhblJ6TjJobmRGRRAB",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Price assessment",
+         "assessment": "Reasonable price"
+        },
+        {
+         "feature": "Services",
+         "assessment": "Heating system repair"
+        }
+       ]
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 37,
+       "rank_absolute": 37,
+       "position": "left",
+       "xpath": null,
+       "review_text": "The man who performed the services was friendly and efficient.   He made it a comfortable process.  I have had nothing but stellar visits over the years of utilizing Overholt.  Highly recommend!",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-06-02 16:29:34 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 2,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "chris berg",
+       "profile_url": "https://www.google.com/maps/contrib/116816807506154040053/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJNnduS1RGeC1tZGJnEAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEI6wnKTFx-mdbg%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocJ-frNLA3WkgsLCL75_QLXy2uiMqch2Va90YqyWKa4G2yJ3Vg=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for taking the time to leave us such a wonderful review!  We appreciate you being a loyal customer over the years:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJNnduS1RGeC1tZGJnEAE",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 38,
+       "rank_absolute": 38,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Devin and Enso work good together. They knew their \"stuff!\" I'm sure I'll be shooting questions to Ruthie. I'm practicing with it today figuring out the louvers and the heat. It is heating really warm. Next the A/C! Everyone cleaned up.I have a dog that likes to run and they were very conscious about gates and doors being closed.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-04-17 21:34:32 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 6,
+       "photos_count": 4,
+       "local_guide": false,
+       "profile_name": "T Laing",
+       "profile_url": "https://www.google.com/maps/contrib/104127252156070295602/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNveHItSTRBRRAB!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgMCoxr-I4AE%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a/ACg8ocJXiViUkntC_TtFnjZzeUPGv-BC-jN1unxglrHEE6dpDesktQ=s64-c-rp-mo-br100",
+       "owner_answer": "Thank you so much for the kind words!  We are so proud of our techs - so happy that we were able to help!",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNveHItSTRBRRAB",
+       "images": [
+        {
+         "type": "images_element",
+         "alt": null,
+         "url": null,
+         "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6LUPVMnuduwf-B4ja07bDHuMDLYuRXpOgRtHjoaCYKmRQ_lJU3588qxYIoab6kt90LoPrILBRWNlNPjN0_G5Xywob_P4gUlqqUrB-3t9sYaDZQn_JDXk-KW-Z_XcnNKx_bejn=k-no"
+        },
+        {
+         "type": "images_element",
+         "alt": null,
+         "url": null,
+         "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4qU226SnzS0rr4ePPeP5MHFxhRkDqefF_DaOSzXHoVcOUrwO8jEdKfmdINKWBKfKBx8Kt7aTQqJ6CCz4VM2Cw6KM8Se0YRInWXm8Q0B0KP5oE8_bR_NzC0DQQALj4lUipTrQKeQ=k-no"
+        }
+       ],
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 39,
+       "rank_absolute": 39,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Solid company. Good communication, punctual, effective and efficient. Most of the time it\u2019s hard to find any place that can offer one or two of those qualities. They service my AC/Furnace for a residential property. Annual maintenance service 4 years and going.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "a year ago",
+       "timestamp": "2025-04-11 18:49:44 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 5,
+       "photos_count": null,
+       "local_guide": false,
+       "profile_name": "dan bednar",
+       "profile_url": "https://www.google.com/maps/contrib/112262096270585194080/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURJNVpIWE9BEAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgMDI5ZHXOA%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjVt4aG_fXhDjnGTte46F1u2o1tUvhtdja7EurAn1O8NIjK7CB-X=s64-c-rp-mo-br100",
+       "owner_answer": "Mr. Bednar thank you so much for taking the time to leave us such a detailed and positive review!  We are so appreciative of our repeat customers.  Thank you so much for your business:)",
+       "original_owner_answer": null,
+       "owner_time_ago": "a year ago",
+       "owner_timestamp": "2025-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnTURJNVpIWE9BEAE",
+       "images": null,
+       "review_highlights": null
+      },
+      {
+       "type": "google_reviews_search",
+       "rank_group": 40,
+       "rank_absolute": 40,
+       "position": "left",
+       "xpath": null,
+       "review_text": "Always friendly, punctual and great service. Our family has been using their service for over 45 years. Thanks for the many years of excellence.",
+       "original_review_text": null,
+       "original_language": "en",
+       "time_ago": "Edited a year ago",
+       "timestamp": "2025-04-11 18:09:49 +00:00",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "reviews_count": 5,
+       "photos_count": 2,
+       "local_guide": false,
+       "profile_name": "Jerry Garcia",
+       "profile_url": "https://www.google.com/maps/contrib/103777996614765961873/reviews?hl=en-US",
+       "review_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN3Nk5UR1RBEAE!2m1!1s0x0:0xa316d015c9757c93!3m1!1s2@1:CIHM0ogKEICAgICw6NTGTA%7C%7C?hl=en-US",
+       "profile_image_url": "https://lh3.googleusercontent.com/a-/ALV-UjVsVpMyfHMLJrb3GUGLHULfFyvHkETbqCqDHHzY9I1MitLhut7k=s64-c-rp-mo-br100",
+       "owner_answer": "Thanks so much for the 5 star review!  We really appreciate your customer loyalty!",
+       "original_owner_answer": null,
+       "owner_time_ago": "Edited 3 years ago",
+       "owner_timestamp": "2023-12-18 19:16:05 +00:00",
+       "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN3Nk5UR1RBEAE",
+       "images": null,
+       "review_highlights": [
+        {
+         "feature": "Services",
+         "assessment": "HVAC system repair"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

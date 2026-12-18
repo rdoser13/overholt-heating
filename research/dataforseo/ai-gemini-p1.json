@@ -1,0 +1,286 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "7.4550 sec.",
+ "cost": 0.031593,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181922-1481-0612-0000-fc400eef30d1",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "7.4483 sec.",
+   "cost": 0.031593,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "gemini",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "gemini",
+    "user_prompt": "Who is the best HVAC company in Willoughby, Ohio?",
+    "model_name": "gemini-3.6-flash",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "gemini-3.6-flash",
+     "input_tokens": 20,
+     "output_tokens": 794,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.0309925,
+     "datetime": "2026-12-18 19:22:51 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "While the single \"best\" HVAC company depends on your specific needs (such as emergency repairs, new system installation, or specialized brand servicing), several highly rated HVAC contractors actively serve **Willoughby, Ohio**, and surrounding Lake County:\n\n---\n\n### Top Local & Long-Standing HVAC Companies\n\n1. **DK Heating and Sons**\n   * **Highlights:** Family-owned and operated for nearly 60 years. \n   * **Specialties:** Residential and commercial furnace, boiler, and air conditioning repair/installation. \n   * **Best For:** Homeowners looking for a deeply rooted, local family business with extensive experience.\n\n2. **Overholt Heating & Air Conditioning**\n   * **Highlights:** Based right in Willoughby, OH, known for honest pricing and reliable emergency service.\n   * **Specialties:** Heating, air conditioning, indoor air quality, and plumbing services. \n   * **Best For:** Comprehensive maintenance plans (Comfort Club) and quick local dispatch.\n\n3. **W.F. Hann & Sons**\n   * **Highlights:** Serving Northeast Ohio since 1907. A Carrier Factory Authorized Dealer and multi-year winner of the Carrier President's Award.\n   * **Specialties:** High-efficiency heating and cooling, 24/7 emergency repair, and full-service plumbing.\n   * **Best For:** Premium equipment upgrades, warranty-backed installations, and combined HVAC/plumbing needs.\n\n4. **P.K. Wadsworth Heating & Cooling**\n   * **Highlights:** High-rated contractor with decades of experience serving Lake and Cuyahoga counties.\n   * **Specialties:** AC and furnace repairs, heat pumps, boilers, and home comfort evaluations.\n   * **Best For:** Precise diagnostics and customized home energy efficiency.\n\n5. **Sal\u2019s Heating & Cooling**\n   * **Highlights:** One of the larger, most recognized HVAC brands in Northeast Ohio, serving Willoughby with 24/7 service.\n   * **Specialties:** Fast response emergency HVAC, air duct cleaning, water heaters, and major system replacements.\n   * **Best For:** Immediate, same-day or late-night emergency repairs.\n\n---\n\n### How to Choose the Right One for You\n\n* **For Emergency Repairs:** Contact **Overholt**, **Sal's**, or **W.F. Hann** for quick dispatch.\n* **For Boiler/Hydronic Heating:** **DK Heating and Sons** and **E. Dake Ltd.** specialize in older Lake County home heating systems (boilers & radiant heat) alongside standard forced-air systems.\n* **For New System Installations:** Get quotes from at least 2\u20133 contractors to compare equipment brands (Carrier, Trane, Lennox), warranties, and labor costs.\n\n### Verification Tip:\nBefore hiring, ensure the contractor holds an active license with the **Ohio Construction Industry Licensing Board (OCILB)** and carries appropriate liability insurance.",
+         "annotations": [
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGmNx4QnxzueXuM9rtPa-ReiBJXv3m0SlOoB4qzGc4rdEgOIdkuOb9sfoMVrba5ODCrFrO8E2_fvE2NLrBEucGEpEfyqPw8wPIUrVLvg9PbZGdy5DB59ip3OSc-wyxSpWiycJHTXqGXSQyTkBn5Vm4WuyifyXI9jcB8gaElyobbQ==",
+           "direct_url": "https://www.bbb.org/us/oh/willoughby/category/heating-and-air-conditioning",
+           "start_index": 0,
+           "end_index": 256,
+           "text": "While the single \"best\" HVAC company depends on your specific needs (such as emergency repairs, new system installation, or specialized brand servicing), several highly rated HVAC contractors actively serve **Willoughby, Ohio**, and surrounding Lake County"
+          },
+          {
+           "title": "call-edwards.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzlw0Eom2ChK9vrQ5fQAjqHkiEcWPRZ-zTrTV3tYHlc-2nxufjmL-3mZTaqjXs614LSknFelmVkYmA6GgZ23X9e0lrzxR2eBQu3iCe7VEkg0Kt1pOQzi9ORjw6OgVsz38=",
+           "direct_url": "https://call-edwards.com/services/heating/",
+           "start_index": 0,
+           "end_index": 256,
+           "text": "While the single \"best\" HVAC company depends on your specific needs (such as emergency repairs, new system installation, or specialized brand servicing), several highly rated HVAC contractors actively serve **Willoughby, Ohio**, and surrounding Lake County"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0raVyz2T3BmdP7Y3ElY6c5iAE2kwwdafGjOdb5618tsrOsKWwwGS2rHNvWUIR4ejFUwE7itYSBl9csXT-uDgwOUTl8Tcs0zGfnPtlsKWsvbFiR0_LyhVWldCgk7Md868=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 313,
+           "end_index": 336,
+           "text": "**DK Heating and Sons**"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0raVyz2T3BmdP7Y3ElY6c5iAE2kwwdafGjOdb5618tsrOsKWwwGS2rHNvWUIR4ejFUwE7itYSBl9csXT-uDgwOUTl8Tcs0zGfnPtlsKWsvbFiR0_LyhVWldCgk7Md868=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 342,
+           "end_index": 403,
+           "text": "**Highlights:** Family-owned and operated for nearly 60 years"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0raVyz2T3BmdP7Y3ElY6c5iAE2kwwdafGjOdb5618tsrOsKWwwGS2rHNvWUIR4ejFUwE7itYSBl9csXT-uDgwOUTl8Tcs0zGfnPtlsKWsvbFiR0_LyhVWldCgk7Md868=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 411,
+           "end_index": 512,
+           "text": "**Specialties:** Residential and commercial furnace, boiler, and air conditioning repair/installation"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB8zOUCxXUcoJlKfrQZQa7q2aGb5IGvZIBFr_Gf_1Ky6Hk2-dujC59nEE1gMtl1SKZ3E3ZoRoMylCY15V3aqsBmTH6GoaP7NQhpYWDD0eXXstd1BGw==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 627,
+           "end_index": 666,
+           "text": "**Overholt Heating & Air Conditioning**"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB8zOUCxXUcoJlKfrQZQa7q2aGb5IGvZIBFr_Gf_1Ky6Hk2-dujC59nEE1gMtl1SKZ3E3ZoRoMylCY15V3aqsBmTH6GoaP7NQhpYWDD0eXXstd1BGw==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 672,
+           "end_index": 717,
+           "text": "**Highlights:** Based right in Willoughby, OH"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB8zOUCxXUcoJlKfrQZQa7q2aGb5IGvZIBFr_Gf_1Ky6Hk2-dujC59nEE1gMtl1SKZ3E3ZoRoMylCY15V3aqsBmTH6GoaP7NQhpYWDD0eXXstd1BGw==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 781,
+           "end_index": 866,
+           "text": "**Specialties:** Heating, air conditioning, indoor air quality, and plumbing services"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB8zOUCxXUcoJlKfrQZQa7q2aGb5IGvZIBFr_Gf_1Ky6Hk2-dujC59nEE1gMtl1SKZ3E3ZoRoMylCY15V3aqsBmTH6GoaP7NQhpYWDD0eXXstd1BGw==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 874,
+           "end_index": 959,
+           "text": "**Best For:** Comprehensive maintenance plans (Comfort Club) and quick local dispatch"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 965,
+           "end_index": 985,
+           "text": "**W.F. Hann & Sons**"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 965,
+           "end_index": 985,
+           "text": "**W.F. Hann & Sons**"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 991,
+           "end_index": 1040,
+           "text": "**Highlights:** Serving Northeast Ohio since 1907"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 1042,
+           "end_index": 1132,
+           "text": "A Carrier Factory Authorized Dealer and multi-year winner of the Carrier President's Award"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 1139,
+           "end_index": 1241,
+           "text": "**Specialties:** High-efficiency heating and cooling, 24/7 emergency repair, and full-service plumbing"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 1248,
+           "end_index": 1353,
+           "text": "**Best For:** Premium equipment upgrades, warranty-backed installations, and combined HVAC/plumbing needs"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 1248,
+           "end_index": 1353,
+           "text": "**Best For:** Premium equipment upgrades, warranty-backed installations, and combined HVAC/plumbing needs"
+          },
+          {
+           "title": "pkwadsworth.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNf0tvAShf3BR0Cphbjo3Jy27tbFTe_6HzWT8czQgoy-U7Ht7yBYSxFXNzFrEJrHNyGeR0RTJR0ni-VaEu2nWQBLZN8PVh1wE1nBCl_u1XC39PEmw5d2DzSK-JYoqlOrnsaf0KlboZc0QO1lb",
+           "direct_url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+           "start_index": 1359,
+           "end_index": 1395,
+           "text": "**P.K. Wadsworth Heating & Cooling**"
+          },
+          {
+           "title": "pkwadsworth.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjNf0tvAShf3BR0Cphbjo3Jy27tbFTe_6HzWT8czQgoy-U7Ht7yBYSxFXNzFrEJrHNyGeR0RTJR0ni-VaEu2nWQBLZN8PVh1wE1nBCl_u1XC39PEmw5d2DzSK-JYoqlOrnsaf0KlboZc0QO1lb",
+           "direct_url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+           "start_index": 1507,
+           "end_index": 1597,
+           "text": "**Specialties:** AC and furnace repairs, heat pumps, boilers, and home comfort evaluations"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZs8YdIxEuwxI9pGSyf92K2-8_OmfOaELLYjkmwupxcJ4jOLKjBF3XZiQv3GeMf9ih6f2UddzbNAyubogZQpBCiA1ClPc5PJNXzBwfz23LV3XFzAMB6HoFWh-ZVYTPn1KTjm6CJyDR0h31duoTbZDh",
+           "direct_url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": 1681,
+           "end_index": 1710,
+           "text": "**Sal\u2019s Heating & Cooling**"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZs8YdIxEuwxI9pGSyf92K2-8_OmfOaELLYjkmwupxcJ4jOLKjBF3XZiQv3GeMf9ih6f2UddzbNAyubogZQpBCiA1ClPc5PJNXzBwfz23LV3XFzAMB6HoFWh-ZVYTPn1KTjm6CJyDR0h31duoTbZDh",
+           "direct_url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": 1716,
+           "end_index": 1834,
+           "text": "**Highlights:** One of the larger, most recognized HVAC brands in Northeast Ohio, serving Willoughby with 24/7 service"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZs8YdIxEuwxI9pGSyf92K2-8_OmfOaELLYjkmwupxcJ4jOLKjBF3XZiQv3GeMf9ih6f2UddzbNAyubogZQpBCiA1ClPc5PJNXzBwfz23LV3XFzAMB6HoFWh-ZVYTPn1KTjm6CJyDR0h31duoTbZDh",
+           "direct_url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": 1841,
+           "end_index": 1951,
+           "text": "**Specialties:** Fast response emergency HVAC, air duct cleaning, water heaters, and major system replacements"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZs8YdIxEuwxI9pGSyf92K2-8_OmfOaELLYjkmwupxcJ4jOLKjBF3XZiQv3GeMf9ih6f2UddzbNAyubogZQpBCiA1ClPc5PJNXzBwfz23LV3XFzAMB6HoFWh-ZVYTPn1KTjm6CJyDR0h31duoTbZDh",
+           "direct_url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": 1958,
+           "end_index": 2023,
+           "text": "**Best For:** Immediate, same-day or late-night emergency repairs"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZs8YdIxEuwxI9pGSyf92K2-8_OmfOaELLYjkmwupxcJ4jOLKjBF3XZiQv3GeMf9ih6f2UddzbNAyubogZQpBCiA1ClPc5PJNXzBwfz23LV3XFzAMB6HoFWh-ZVYTPn1KTjm6CJyDR0h31duoTbZDh",
+           "direct_url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": 2074,
+           "end_index": 2169,
+           "text": "**For Emergency Repairs:** Contact **Overholt**, **Sal's**, or **W.F. Hann** for quick dispatch"
+          },
+          {
+           "title": "wfhann.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpsQvajhwzyTBbqOdjgvM-ZV7Wj6KXKJJr8oZXlwcNYymUcBY-cFKAInk-Hg4JyzTatE6eH8k7fsBi3Ln-wkbys-MJezDFpe0ZkKtfXKs7xK1g7rwlum_E7bPtShD13igC2va0",
+           "direct_url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": 2074,
+           "end_index": 2169,
+           "text": "**For Emergency Repairs:** Contact **Overholt**, **Sal's**, or **W.F. Hann** for quick dispatch"
+          },
+          {
+           "title": "overholtheating.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPqB8zOUCxXUcoJlKfrQZQa7q2aGb5IGvZIBFr_Gf_1Ky6Hk2-dujC59nEE1gMtl1SKZ3E3ZoRoMylCY15V3aqsBmTH6GoaP7NQhpYWDD0eXXstd1BGw==",
+           "direct_url": "https://www.overholtheating.com/",
+           "start_index": 2074,
+           "end_index": 2169,
+           "text": "**For Emergency Repairs:** Contact **Overholt**, **Sal's**, or **W.F. Hann** for quick dispatch"
+          },
+          {
+           "title": "dkhtg.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0raVyz2T3BmdP7Y3ElY6c5iAE2kwwdafGjOdb5618tsrOsKWwwGS2rHNvWUIR4ejFUwE7itYSBl9csXT-uDgwOUTl8Tcs0zGfnPtlsKWsvbFiR0_LyhVWldCgk7Md868=",
+           "direct_url": "https://dkhtg.com/hvac-company-willoughby/",
+           "start_index": 2173,
+           "end_index": 2366,
+           "text": "**For Boiler/Hydronic Heating:** **DK Heating and Sons** and **E. Dake Ltd.** specialize in older Lake County home heating systems (boilers & radiant heat) alongside standard forced-air systems"
+          },
+          {
+           "title": "edakephd.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHp45qGKS2nbQlcXewUAspPoBT5ri2xnof8zU-tCqJGz_gi0w2cALXpTT1thIenq6METYNFiBTRcKJUgU6mJzNoa4wI5U9qkMjhCuBko8OUPL9qNDBIhzql--8JFcKCIjREg8EBD1b1yn5-Yshd75HtyEOkhUh_OuK_kpcyFS4NL8=",
+           "direct_url": "https://www.edakephd.com/willoughby-oh-heating-air-conditioning-contractor/",
+           "start_index": 2173,
+           "end_index": 2366,
+           "text": "**For Boiler/Hydronic Heating:** **DK Heating and Sons** and **E. Dake Ltd.** specialize in older Lake County home heating systems (boilers & radiant heat) alongside standard forced-air systems"
+          },
+          {
+           "title": "todayshomeowner.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-xVFoWUfRFEjmOcmXPnT0n7ykAmrIJ0J9L_lL78MWCDobrXHqrd6uhEYtBMRx-0j15wQVU54XjT7Mb58XyjABN3iI9b8iPq2BOgU7jc3eUOWSwPH0P6QGVrOAHM8UJu1TQP4TmZcS-UfhEanjOe921ZEnabs=",
+           "direct_url": "https://todayshomeowner.com/near-me/ohio/willoughby-hills/hvac/",
+           "start_index": 2553,
+           "end_index": 2721,
+           "text": "Before hiring, ensure the contractor holds an active license with the **Ohio Construction Industry Licensing Board (OCILB)** and carries appropriate liability insurance"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": [
+      "best HVAC repair contractors Willoughby OH",
+      "top rated HVAC companies Willoughby Ohio"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1390 sec.",
+ "cost": 0.01236,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181915-1481-0544-0000-420c132a7902",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.1134 sec.",
+   "cost": 0.01236,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "business_data",
+    "business_listings",
+    "search",
+    "live"
+   ],
+   "data": {
+    "api": "business_data",
+    "function": "search",
+    "title": "Overholt",
+    "location_coordinate": "41.6398,-81.4065,40",
+    "limit": 10
+   },
+   "result": [
+    {
+     "total_count": 1,
+     "count": 1,
+     "offset": 0,
+     "offset_token": "eyJDdXJyZW50T2Zmc2V0IjoxLCJSZXF1ZXN0RGF0YSI6eyJuYW1lIjoiT3ZlcmhvbHQiLCJkZXNjcmlwdGlvbiI6bnVsbCwiY2F0ZWdvcmllcyI6bnVsbCwiY291bnRyeV9jb2RlIjpudWxsLCJjaXR5IjpudWxsLCJpc19jbGFpbWVkIjpudWxsLCJvbmx5X2dvb2dsZV9idXNpbmVzcyI6ZmFsc2UsImdlbyI6eyJsb25naXR1ZGUiOi04MS40MDY1LCJsYXRpdHVkZSI6NDEuNjM5OCwicmFkaXVzIjo0MC4wfSwic2VhcmNoX2FmdGVyX3Rva2VuIjpudWxsLCJvcmRlcl9ieSI6bnVsbCwibGltaXQiOjEwLCJvZmZzZXQiOm51bGx9LCJSYXdRdWVyeSI6bnVsbCwiU2VhcmNoQWZ0ZXJEYXRhIjpbIjExNzUxODA5MDY5NjYyNjk4NjQzIl19",
+     "items": [
+      {
+       "type": "business_listing",
+       "title": "Overholt Heating & Air Conditioning",
+       "original_title": null,
+       "description": "Since 1968, Overholt Heating & Air Conditioning has had one goal: To provide Clevelanders with honest and reliable heating, air conditioning and plumbing services. At Overholt Heating, we pride ourselves on meeting this goal, every time!\n\nOwner and native Clevelander Robert Overholt opened Overholt Heating after working as a professional in the HVAC business for several years. In 1999, Robert retired and his son, Brad Overholt, took the helm.\n\nBacked by over 100 years of combined experience in the industry and a consistently high level of quality service, Overholt Heating has built the reputation of the company you call when you need the experts.",
+       "category": "HVAC contractor",
+       "category_ids": [
+        "hvac_contractor",
+        "air_conditioning_contractor",
+        "air_conditioning_repair_service",
+        "furnace_repair_service",
+        "heating_contractor",
+        "plumber"
+       ],
+       "additional_categories": [
+        "Air conditioning contractor",
+        "Air conditioning repair service",
+        "Furnace repair service",
+        "Heating contractor",
+        "Plumber"
+       ],
+       "cid": "11751809069662698643",
+       "feature_id": "0x8831aa6c50a586cd:0xa316d015c9757c93",
+       "address": "5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094",
+       "address_info": {
+        "borough": "Halle Estates",
+        "address": "5900 SOM Ctr Rd Suite 12-157",
+        "city": "Willoughby",
+        "zip": "44094",
+        "region": "Ohio",
+        "country_code": "US"
+       },
+       "place_id": "ChIJzYalUGyqMYgRk3x1yRXQFqM",
+       "phone": "+1440-944-1202",
+       "url": "https://www.overholtheating.com/",
+       "domain": "www.overholtheating.com",
+       "logo": "https://lh6.googleusercontent.com/-cQGacjSv2X8/AAAAAAAAAAI/AAAAAAAAAAA/0O_hlL4VcA8/s44-p-k-no-ns-nd/photo.jpg",
+       "main_image": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhlwgkzDTasHK8jTL0n_lYXX7ZpD7d_hz4503pvwM0S5CNjy9ofZHBENOAq_WmXJQThCvU8smmjO2106sJ5aNd22maCDEwN3YMGrqd6wSlWGl0ipuhwQJBIl_fTZ4bMzbVYPFoz=w517-h240-k-no",
+       "total_photos": 6,
+       "snippet": "5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094",
+       "latitude": 41.6073723,
+       "longitude": -81.4411755,
+       "is_claimed": true,
+       "attributes": {
+        "available_attributes": {
+         "service_options": [
+          "offers_online_estimates",
+          "has_onsite_services"
+         ],
+         "offerings": [
+          "has_service_installation",
+          "has_service_repair"
+         ]
+        },
+        "unavailable_attributes": null
+       },
+       "place_topics": {
+        "control board replacement": 2,
+        "swift repair": 2,
+        "hot water tank": 2,
+        "knowledgeable staff": 41,
+        "punctual staff": 3,
+        "polite staff": 13,
+        "explanation of issues": 2,
+        "furnace repair": 7,
+        "trustworthy staff": 3,
+        "on-site repair": 2
+       },
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.9,
+        "votes_count": 165,
+        "rating_max": null
+       },
+       "hotel_rating": null,
+       "price_level": null,
+       "rating_distribution": {
+        "1": 4,
+        "2": 0,
+        "3": 1,
+        "4": 5,
+        "5": 155
+       },
+       "people_also_search": [
+        {
+         "cid": "9147879142722511846",
+         "feature_id": "0x0:0x7ef3cb9cde2e23e6",
+         "title": "Lakeshore Heating & Cooling",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 441,
+          "rating_max": null
+         }
+        },
+        {
+         "cid": "5058486909059548526",
+         "feature_id": "0x0:0x46335b0af375456e",
+         "title": "Olmsted Inc.",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.3,
+          "votes_count": 41,
+          "rating_max": null
+         }
+        },
+        {
+         "cid": "15722159378222883508",
+         "feature_id": "0x0:0xda3054a7a90d22b4",
+         "title": "Regal Heating & Cooling, LLC",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 3.7,
+          "votes_count": 3,
+          "rating_max": null
+         }
+        },
+        {
+         "cid": "8398072599715797632",
+         "feature_id": "0x0:0x748bf288d8005a80",
+         "title": "Costello Heating & Air Conditioning",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 3.6,
+          "votes_count": 25,
+          "rating_max": null
+         }
+        },
+        {
+         "cid": "9076769754295704928",
+         "feature_id": "0x0:0x7df72a0030ce1d60",
+         "title": "Bill Reynolds Heating & Air Conditioning",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.7,
+          "votes_count": 158,
+          "rating_max": null
+         }
+        }
+       ],
+       "work_time": {
+        "work_hours": {
+         "timetable": {
+          "sunday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "monday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "tuesday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "wednesday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "thursday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "friday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ],
+          "saturday": [
+           {
+            "open": {
+             "hour": 0,
+             "minute": 0
+            },
+            "close": {
+             "hour": 24,
+             "minute": 0
+            }
+           }
+          ]
+         },
+         "current_status": "open"
+        }
+       },
+       "popular_times": null,
+       "local_business_links": null,
+       "contact_info": [
+        {
+         "type": "telephone",
+         "value": "+14409441202",
+         "source": "google_business"
+        }
+       ],
+       "check_url": "https://www.google.com/maps?cid=11751809069662698643&hl=en&gl=US",
+       "last_updated_time": "2026-12-16 19:46:46 +00:00",
+       "first_seen": "2024-07-27 14:02:16 +00:00",
+       "services": [
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "A/C system maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "A/C system repair",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Cleaning",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Ductless heating & A/C services",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "HVAC duct & vent installation",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "HVAC duct & vent repair",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "HVAC system maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating system installation",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating system maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating system repair",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Install AC",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Install thermostat",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Installation",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Portable A/C services",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Repair HVAC",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Thermostat repair",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Air Conditioner",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Air Conditioning Ac",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Air Conditioning Unit",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Carbon Monoxide Testing",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Drain Clearing",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Furnace Installation",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating & Air Conditioning Maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating & Air Conditioning Repair",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Heating And Cooling System",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Home Maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Hvac Service",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Install Systems",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Maintenance Of Existing Units",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Plumbing Issue",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Repair All Makes And Models",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Repair Options",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "Air Conditioning Contractor",
+         "title": "Replacement Maintenance",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "Home Design",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "Installation Of New Units",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "Priority Scheduling",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "Service Call",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "Water Heater",
+         "snippet": null,
+         "price": null
+        },
+        {
+         "category": "HVAC Contractor",
+         "title": "We Repair All Makes And Models",
+         "snippet": null,
+         "price": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

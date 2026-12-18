@@ -1,0 +1,1425 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "96.3731 sec.",
+ "cost": 0.0055,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181921-1481-0139-0000-5eea045fcc3a",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "96.1790 sec.",
+   "cost": 0.0055,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "serp",
+    "google",
+    "organic",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "serp",
+    "function": "live",
+    "se": "google",
+    "se_type": "organic",
+    "keyword": "ac repair near me",
+    "location_name": "Willoughby,Ohio,United States",
+    "language_code": "en",
+    "device": "desktop",
+    "depth": 20,
+    "load_async_ai_overview": true,
+    "resolve_goto_urls": true,
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "ac repair near me",
+     "type": "organic",
+     "se_domain": "google.com",
+     "location_code": 1024098,
+     "language_code": "en",
+     "check_url": "https://www.google.com/search?q=ac%20repair%20near%20me&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQH1m01qqTGIERaKI8xNmdbO",
+     "datetime": "2026-12-18 19:23:30 +00:00",
+     "spell": null,
+     "refinement_chips": {
+      "type": "refinement_chips",
+      "xpath": "/html[1]/body[1]/div[5]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+      "items": [
+       {
+        "type": "refinement_chips_element",
+        "title": "Online estimates",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDi068Zx1gR-68ZbzQj3cefiD_3-Mg:1797621725980&q=online+estimates+ac+repair+near+me&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXsVyjeF6V-xwKV5BuZPZIRLnyNhAV4ivAVwrc7mkVFCHQl-SA5fOI-eYtN8wBOiFy_gVm--q2-sUul3kgA2qcSr-iVXnMotLBFOgCHnwpOIyxeQr3lfrPflN6g8vnXkmbI4sTtu0J2aTnSL3fOMsLlF6MuYavyu8nmqhj0Zu53hXkw7v2mIU5ulemRUfZluWqOsfFrzjK0PjDx8WHAm3SpToyYG02iFoPdOGvhRgbHDEPuTrW&sa=X&ved=2ahUKEwjh-6rj1t2YAxX9s1YBHTuhAO8QxKsJKAB6BAgeEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       },
+       {
+        "type": "refinement_chips_element",
+        "title": "Open now",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDi068Zx1gR-68ZbzQj3cefiD_3-Mg:1797621725980&q=ac+repair+near+me+open+now&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXQ6gwAr36EhJIVzZngqdV4ESIBPbUY4kc8uQLO21kZu_y2YT-e1J2r_gLnImqoCC1azpwatMjCKWn5dg1-T-B8gtXk9EYPMZiMaMgET25DlK9GKTlwFUKLckZ4QJjqlOXBfsc0cRYqG79ab8RNFGI3rQPRnz0ukMmUsxqAyvUFvSnSC1g&sa=X&ved=2ahUKEwjh-6rj1t2YAxX9s1YBHTuhAO8QxKsJKAF6BAgfEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       },
+       {
+        "type": "refinement_chips_element",
+        "title": "Top rated",
+        "url": "https://www.google.com/search?sca_esv=79f10ccfe5aa6574&hl=en&gl=US&sxsrf=AKL5yDi068Zx1gR-68ZbzQj3cefiD_3-Mg:1797621725980&q=top+rated+ac+repair+near+me&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXHMGk-8KUOxTQfUdSKZznsaoOPC2OujWHf0TYR1Tvbht49mTIA4ps8dFxs8UzfEkrLgRR6DU4pxA1EZMOw6LXzeWJCEH9Ztr46p3esFNUrbJ6-zz3sZnNuW0xdZxHeqG7e_OIe6PluzdYyQxnjrdWr_eK6ayDZkn21DUZxSrrH2YtO-WA&sa=X&ved=2ahUKEwjh-6rj1t2YAxX9s1YBHTuhAO8QxKsJKAJ6BAggEAE&ictx=0",
+        "domain": "www.google.com",
+        "options": null
+       }
+      ]
+     },
+     "item_types": [
+      "ai_overview",
+      "local_pack",
+      "people_also_ask",
+      "organic",
+      "related_searches"
+     ],
+     "se_results_count": 93,
+     "pages_count": 2,
+     "items_count": 26,
+     "items": [
+      {
+       "type": "ai_overview",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+       "asynchronous_ai_overview": true,
+       "markdown": "Top-rated AC repair options around Willoughby, OH include  [Highlight start] Lakeshore Heating & Cooling[Lakeshore Heating & Cooling](https://mylakeshorehvac.com/) (Eastlake/Mentor), Overholt Heating & Air Conditioning[Overholt Heating & Air Conditioning](https://www.overholtheating.com/) (Willoughby), Lanigan (Eastlake), and Bill Reynolds Heating & Air Conditioning[Bill Reynolds Heating & Air Conditioning](https://m.yelp.com/biz/bill-reynolds-heating-and-air-conditioning-eastlake-2) (Eastlake) [Highlight end].[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK)[[3]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[4]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo)\n\n### Home & Commercial HVAC Repair\n\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:24)\nLakeshore Heating & Cooling 5.0 (533)  \nAir conditioning repair service  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1017+Woodstock+Rd,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x884f20f542953669:0x7ef3cb9cde2e23e6?entry=s&ved=1t:269504&ictx=111) [Website](https://mylakeshorehvac.com/service-areas/eastlake?utm_source=google&utm_medium=organic&utm_campaign=gbp-eastlake-oh) 5/5 (533 reviews at Eastlake location; 101 at Mentor)\n\n- **Locations:** 1017 Woodstock Rd, Eastlake, OH 44095 & 8734 Tyler Blvd, Mentor, OH 44060\n- **Hours:** Open 24/7 (closed Dec 25 and Jan 1)\n- **Phone:** (440) 944-0072 | Lakeshore Heating & Cooling Eastlake page\n- **Notes:** Family-run in Lake County since 1965; reviewers frequently highlight quick diagnostics and tech Matt.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)\n\n\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:25)\nOverholt Heating & Air Conditioning 4.9 (166)  \nHVAC contractor  \nOpen 5900 SOM Ctr Rd Suite 12-157  \nCall[Directions](https://www.google.com/maps/dir//5900+SOM+Ctr+Rd+Suite+12-157,+Willoughby,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831aa6c50a586cd:0xa316d015c9757c93?entry=s&ved=1t:269504&ictx=111) [Website](https://www.overholtheating.com/) 4.9/5 (166 reviews)\n\n- **Location:** 5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094\n- **Hours:** Open 24/7\n- **Notes:** Reviewers call out straightforward troubleshooting without hard upsells (Devon mentioned in recent feedback).[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)\n\n\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:26)\nLanigan 5.0 (506)  \nHVAC contractor  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1869+E+337th+St,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831a530119d57f5:0xae0fa9450aba326e?entry=s&ved=1t:269504&ictx=111) [Website](https://www.laniganhvac.com/) 5/5 (506 reviews)\n\n- **Location:** 1869 E 337th St, Eastlake, OH 44095\n- **Hours:** Mon\u2013Fri, 9:00 AM\u20135:00 PM (closed Dec 24\u201325 & Dec 31\u2013Jan 1)\n- **Phone:** (440) 606-2035 | Lanigan HVAC website[Lanigan HVAC website](https://www.laniganhvac.com/) \n- **Notes:** Small business handling AC, furnace, and boiler repairs; reviewers praise fair pricing and tech Zack.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo)\n\n\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:27)\nBill Reynolds Heating & Air Conditioning 4.7 (163)  \nAir conditioning contractor  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1374+E+345th+St,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831abcc6033ca67:0x7df72a0030ce1d60?entry=s&ved=1t:269504&ictx=111) [Website](https://billreynoldsheating.com/) 4.7/5 (163 reviews)\n\n- **Location:** 1374 E 345th St, Eastlake, OH 44095\n- **Hours:** Mon\u2013Fri, 8:00 AM\u20134:00 PM (24/7 online service)\n- **Phone:** (440) 946-7863 | Bill Reynolds Heating & Air Conditioning website[Bill Reynolds Heating & Air Conditioning website](https://billreynoldsheating.com/) \n- **Notes:** Family-owned since 1958; also notes veteran-owned and women-owned attributes.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK)\n\n### Quick Comparison\n| Provider | Rating | City | Hours |\n|---|---|---|---|\n| Lakeshore Heating & Cooling[Lakeshore Heating & Cooling](https://mylakeshorehvac.com/) | 5/5 (533) | Eastlake / Mentor | 24/7 (holiday exceptions) |\n| Overholt Heating & Air Conditioning[Overholt Heating & Air Conditioning](https://www.overholtheating.com/) | 4.9/5 (166) | Willoughby | 24/7 |\n| Lanigan[Lanigan](https://www.facebook.com/laniganhvac/) | 5/5 (506) | Eastlake | Mon\u2013Fri 9 AM\u20135 PM |\n| Bill Reynolds Heating & Air Conditioning | 4.7/5 (163) | Eastlake | Mon\u2013Fri 8 AM\u20134 PM |\n\n### Car A/C Repair (If You Meant Auto)\n\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:28)\nWilloughby Hills Auto Repair 4.9 (1.1K)  \nAuto repair shop  \nOpen Willoughby Hills, OH  \nCall[Directions](https://www.google.com/maps/dir//34801+Chardon+Rd,+Willoughby+Hills,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x883100ba78e3e3fd:0xa985ae4d25fd77e6?entry=s&ved=1t:269504&ictx=111) [Website](https://whautorepair.com/) 4.9/5 (1,072 reviews), 34801 Chardon Rd, Willoughby Hills, OH; phone (440) 585-1691; booking link.[[1]](https://booking.tekmetric.com/?shop=18f75d40-d743-42ba-9971-55c2d5ad2c69)\n\n---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:29)\nMoney Shift Racing LLC 5.0 (291)  \nCar repair and maintenance service  \nOpen 38273 Airport Pkwy Unit 1  \nCall[Directions](https://www.google.com/maps/dir//38273+Airport+Pkwy+Unit+1,+Willoughby,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831a9ad9ca76d7f:0x67ca457e6c72319f?entry=s&ved=1t:269504&ictx=111) [Website](https://moneyshiftracing.com/) 5.0/5 (291 reviews), 38273 Airport Pkwy Unit 1, Willoughby, OH; phone (440) 290-9597; booking link.[[1]](https://booking.tekmetric.com/?shop=3ba5f177-a812-4177-9a30-e0817bf60cc0)**** **** **** **** Expand map![Map](//www.google.com/maps/vt/data=AMbzyDbSFokn37DhgBQlX57ytQpCyqj60YqHNLrxL4PeMWgA4hVu4eqq98ddFToB5FyMw2_xHdvXB3hrl_Uu3HWU-7vowoMHf42jmCRJI-HuoJ_3QTStRXIYv8UE87s6aQIFR_mAVw7jL_4Yh-Jp_r2Cq8bglR9_BjUOcmFtap0sK7BEDSVkA71Vo_2POlg0O2cQjKL5xedYikQbx1b1PzNLwTC34ebdSWL62IVvwxxhqJAlbuL-eh5pf5XjkJecOJXZ2lMVRf0kZYSXkIvaLM_6JlGSf4utSwwd-5jF7O0vRow6ECE4kD2RtL0dX2r3fNvYXK8LoqcIEaHcizJYChLYRO7u7fnOcmqxz8Dp75GivF4sCWr4XblySOd9x8MULtoFiUSglJG36KIbByWVkxL4P31NOzerh0APgio5RQbXLZQdgPZqTOEGK13nALPmUhxXrHvWLRo2WXFGFB0GmfEyx8_zZLV-GbyK713-w_g4WXtI3bzr3fvMc-vAZCk_lKvHusOdEGoCvr_F6qiPYd3psUm5MSw93nclAxTQ_nU-9d81cQ6R132w6cq1Kgswatm346QJZ9ohLTVt3Fa2iDTG_Fgu0Y8CNBWuQVNqPhIyV_0P-V84VArpaA)\nZoom in Zoom out Yellow Home & Commercial HVAC Repair Red Car A/C Repair To narrow down the best fit, share:\n\n- **Home or vehicle** system (and central AC vs. mini-split)\n- **Urgency** (same-day/24-hour vs. standard scheduling)\n- **Budget or diagnostic-fee** preference\n\nThat way I can help you pick who to call first and what questions to ask about dispatch fees.",
+       "items": [
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Top-rated AC repair options around Willoughby, OH include  [Highlight start] Lakeshore Heating & Cooling Lakeshore Heating & Cooling (Eastlake/Mentor), Overholt Heating & Air Conditioning Overholt Heating & Air Conditioning (Willoughby), Lanigan (Eastlake), and Bill Reynolds Heating & Air Conditioning Bill Reynolds Heating & Air Conditioning (Eastlake) [Highlight end] .",
+         "markdown": "Top-rated AC repair options around Willoughby, OH include  [Highlight start] Lakeshore Heating & Cooling[Lakeshore Heating & Cooling](https://mylakeshorehvac.com/) (Eastlake/Mentor), Overholt Heating & Air Conditioning[Overholt Heating & Air Conditioning](https://www.overholtheating.com/) (Willoughby), Lanigan (Eastlake), and Bill Reynolds Heating & Air Conditioning[Bill Reynolds Heating & Air Conditioning](https://m.yelp.com/biz/bill-reynolds-heating-and-air-conditioning-eastlake-2) (Eastlake) [Highlight end].[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK)[[3]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[4]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo)",
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Lakeshore Heating & Cooling",
+           "description": null,
+           "url": "https://mylakeshorehvac.com/",
+           "domain": "mylakeshorehvac.com"
+          },
+          {
+           "type": "link_element",
+           "title": "Overholt Heating & Air Conditioning",
+           "description": null,
+           "url": "https://www.overholtheating.com/",
+           "domain": "www.overholtheating.com"
+          },
+          {
+           "type": "link_element",
+           "title": "Bill Reynolds Heating & Air Conditioning",
+           "description": null,
+           "url": "https://m.yelp.com/biz/bill-reynolds-heating-and-air-conditioning-eastlake-2",
+           "domain": "m.yelp.com"
+          }
+         ],
+         "images": null,
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK",
+           "title": "Bill Reynolds Heating & Air Conditioning",
+           "text": "1374 E 345th St, Eastlake, OH 44095 \u00b7 Reliable air conditioning and heating contractor providing professional HVAC repairs, instal..."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo",
+           "title": "Lanigan",
+           "text": "1869 E 337th St, Eastlake, OH 44095 \u00b7 Professional HVAC contractor specializing in furnace, boiler, and air conditioning repair an..."
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": "Home & Commercial HVAC Repair",
+         "text": "Lakeshore Heating & Cooling 5.0 (533) Air conditioning repair service Open Eastlake, OH Call Directions Website 5/5 (533 reviews at Eastlake location; 101 at Mentor)Locations: 1017 Woodstock Rd, Eastlake, OH 44095 & 8734 Tyler Blvd, Mentor, OH 44060\nHours: Open 24/7 (closed Dec 25 and Jan 1)\nPhone: (440) 944-0072 | Lakeshore Heating & Cooling Eastlake page\nNotes: Family-run in Lake County since 1965; reviewers frequently highlight quick diagnostics and tech Matt.",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:12)\nLakeshore Heating & Cooling 5.0 (533)  \nAir conditioning repair service  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1017+Woodstock+Rd,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x884f20f542953669:0x7ef3cb9cde2e23e6?entry=s&ved=1t:269504&ictx=111) [Website](https://mylakeshorehvac.com/service-areas/eastlake?utm_source=google&utm_medium=organic&utm_campaign=gbp-eastlake-oh) 5/5 (533 reviews at Eastlake location; 101 at Mentor)\n\n- **Locations:** 1017 Woodstock Rd, Eastlake, OH 44095 & 8734 Tyler Blvd, Mentor, OH 44060\n- **Hours:** Open 24/7 (closed Dec 25 and Jan 1)\n- **Phone:** (440) 944-0072 | Lakeshore Heating & Cooling Eastlake page\n- **Notes:** Family-run in Lake County since 1965; reviewers frequently highlight quick diagnostics and tech Matt.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)",
+         "links": null,
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:13"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Overholt Heating & Air Conditioning 4.9 (166) HVAC contractor Open 5900 SOM Ctr Rd Suite 12-157 Call Directions Website 4.9/5 (166 reviews)Location: 5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094\nHours: Open 24/7\nNotes: Reviewers call out straightforward troubleshooting without hard upsells (Devon mentioned in recent feedback).",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:14)\nOverholt Heating & Air Conditioning 4.9 (166)  \nHVAC contractor  \nOpen 5900 SOM Ctr Rd Suite 12-157  \nCall[Directions](https://www.google.com/maps/dir//5900+SOM+Ctr+Rd+Suite+12-157,+Willoughby,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831aa6c50a586cd:0xa316d015c9757c93?entry=s&ved=1t:269504&ictx=111) [Website](https://www.overholtheating.com/) 4.9/5 (166 reviews)\n\n- **Location:** 5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094\n- **Hours:** Open 24/7\n- **Notes:** Reviewers call out straightforward troubleshooting without hard upsells (Devon mentioned in recent feedback).[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)",
+         "links": null,
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:15"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Lanigan 5.0 (506) HVAC contractor Open Eastlake, OH Call Directions Website 5/5 (506 reviews)Location: 1869 E 337th St, Eastlake, OH 44095\nHours: Mon\u2013Fri, 9:00 AM\u20135:00 PM (closed Dec 24\u201325 & Dec 31\u2013Jan 1)\nPhone: (440) 606-2035 | Lanigan HVAC website Lanigan HVAC website\nNotes: Small business handling AC, furnace, and boiler repairs; reviewers praise fair pricing and tech Zack.",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:16)\nLanigan 5.0 (506)  \nHVAC contractor  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1869+E+337th+St,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831a530119d57f5:0xae0fa9450aba326e?entry=s&ved=1t:269504&ictx=111) [Website](https://www.laniganhvac.com/) 5/5 (506 reviews)\n\n- **Location:** 1869 E 337th St, Eastlake, OH 44095\n- **Hours:** Mon\u2013Fri, 9:00 AM\u20135:00 PM (closed Dec 24\u201325 & Dec 31\u2013Jan 1)\n- **Phone:** (440) 606-2035 | Lanigan HVAC website[Lanigan HVAC website](https://www.laniganhvac.com/) \n- **Notes:** Small business handling AC, furnace, and boiler repairs; reviewers praise fair pricing and tech Zack.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo)",
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Lanigan HVAC website",
+           "description": null,
+           "url": "https://www.laniganhvac.com/",
+           "domain": "www.laniganhvac.com"
+          }
+         ],
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:17"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo",
+           "title": "Lanigan",
+           "text": "1869 E 337th St, Eastlake, OH 44095 \u00b7 Professional HVAC contractor specializing in furnace, boiler, and air conditioning repair an..."
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Bill Reynolds Heating & Air Conditioning 4.7 (163) Air conditioning contractor Open Eastlake, OH Call Directions Website 4.7/5 (163 reviews)Location: 1374 E 345th St, Eastlake, OH 44095\nHours: Mon\u2013Fri, 8:00 AM\u20134:00 PM (24/7 online service)\nPhone: (440) 946-7863 | Bill Reynolds Heating & Air Conditioning website Bill Reynolds Heating & Air Conditioning website\nNotes: Family-owned since 1958; also notes veteran-owned and women-owned attributes.",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:18)\nBill Reynolds Heating & Air Conditioning 4.7 (163)  \nAir conditioning contractor  \nOpen Eastlake, OH  \nCall[Directions](https://www.google.com/maps/dir//1374+E+345th+St,+Eastlake,+OH+44095/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831abcc6033ca67:0x7df72a0030ce1d60?entry=s&ved=1t:269504&ictx=111) [Website](https://billreynoldsheating.com/) 4.7/5 (163 reviews)\n\n- **Location:** 1374 E 345th St, Eastlake, OH 44095\n- **Hours:** Mon\u2013Fri, 8:00 AM\u20134:00 PM (24/7 online service)\n- **Phone:** (440) 946-7863 | Bill Reynolds Heating & Air Conditioning website[Bill Reynolds Heating & Air Conditioning website](https://billreynoldsheating.com/) \n- **Notes:** Family-owned since 1958; also notes veteran-owned and women-owned attributes.[[1]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo)[[2]](https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK)",
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Bill Reynolds Heating & Air Conditioning website",
+           "description": null,
+           "url": "https://billreynoldsheating.com/",
+           "domain": "billreynoldsheating.com"
+          }
+         ],
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:19"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+           "title": "Lakeshore Heating & Cooling",
+           "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+          },
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "Google",
+           "domain": "www.google.com",
+           "url": "https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK",
+           "title": "Bill Reynolds Heating & Air Conditioning",
+           "text": "1374 E 345th St, Eastlake, OH 44095 \u00b7 Reliable air conditioning and heating contractor providing professional HVAC repairs, instal..."
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": "Quick Comparison",
+         "text": "Provider Rating City Hours\nLakeshore Heating & Cooling Lakeshore Heating & Cooling 5/5 (533) Eastlake / Mentor 24/7 (holiday exceptions)\nOverholt Heating & Air Conditioning Overholt Heating & Air Conditioning 4.9/5 (166) Willoughby 24/7\nLanigan Lanigan 5/5 (506) Eastlake Mon\u2013Fri 9 AM\u20135 PM\nBill Reynolds Heating & Air Conditioning 4.7/5 (163) Eastlake Mon\u2013Fri 8 AM\u20134 PM",
+         "markdown": "| Provider | Rating | City | Hours |\n|---|---|---|---|\n| Lakeshore Heating & Cooling[Lakeshore Heating & Cooling](https://mylakeshorehvac.com/) | 5/5 (533) | Eastlake / Mentor | 24/7 (holiday exceptions) |\n| Overholt Heating & Air Conditioning[Overholt Heating & Air Conditioning](https://www.overholtheating.com/) | 4.9/5 (166) | Willoughby | 24/7 |\n| Lanigan[Lanigan](https://www.facebook.com/laniganhvac/) | 5/5 (506) | Eastlake | Mon\u2013Fri 9 AM\u20135 PM |\n| Bill Reynolds Heating & Air Conditioning | 4.7/5 (163) | Eastlake | Mon\u2013Fri 8 AM\u20134 PM |",
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Lakeshore Heating & Cooling",
+           "description": null,
+           "url": "https://mylakeshorehvac.com/",
+           "domain": "mylakeshorehvac.com"
+          },
+          {
+           "type": "link_element",
+           "title": "Overholt Heating & Air Conditioning",
+           "description": null,
+           "url": "https://www.overholtheating.com/",
+           "domain": "www.overholtheating.com"
+          },
+          {
+           "type": "link_element",
+           "title": "Lanigan",
+           "description": null,
+           "url": "https://www.facebook.com/laniganhvac/",
+           "domain": "www.facebook.com"
+          }
+         ],
+         "images": null,
+         "references": null
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": "Car A/C Repair (If You Meant Auto)",
+         "text": "Willoughby Hills Auto Repair 4.9 (1.1K) Auto repair shop Open Willoughby Hills, OH Call Directions Website 4.9/5 (1,072 reviews), 34801 Chardon Rd, Willoughby Hills, OH; phone (440) 585-1691; booking link.",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:20)\nWilloughby Hills Auto Repair 4.9 (1.1K)  \nAuto repair shop  \nOpen Willoughby Hills, OH  \nCall[Directions](https://www.google.com/maps/dir//34801+Chardon+Rd,+Willoughby+Hills,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x883100ba78e3e3fd:0xa985ae4d25fd77e6?entry=s&ved=1t:269504&ictx=111) [Website](https://whautorepair.com/) 4.9/5 (1,072 reviews), 34801 Chardon Rd, Willoughby Hills, OH; phone (440) 585-1691; booking link.[[1]](https://booking.tekmetric.com/?shop=18f75d40-d743-42ba-9971-55c2d5ad2c69)",
+         "links": null,
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:21"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "tekmetric.com",
+           "domain": "booking.tekmetric.com",
+           "url": "https://booking.tekmetric.com/?shop=18f75d40-d743-42ba-9971-55c2d5ad2c69",
+           "title": "Heat Or A/C",
+           "text": "Service \"Heat Or A/C\" at \"Willoughby Hills Auto Repair\""
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Money Shift Racing LLC 5.0 (291) Car repair and maintenance service Open 38273 Airport Pkwy Unit 1 Call Directions Website 5.0/5 (291 reviews), 38273 Airport Pkwy Unit 1, Willoughby, OH; phone (440) 290-9597; booking link.",
+         "markdown": "---\n\n![](https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:22)\nMoney Shift Racing LLC 5.0 (291)  \nCar repair and maintenance service  \nOpen 38273 Airport Pkwy Unit 1  \nCall[Directions](https://www.google.com/maps/dir//38273+Airport+Pkwy+Unit+1,+Willoughby,+OH+44094/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x8831a9ad9ca76d7f:0x67ca457e6c72319f?entry=s&ved=1t:269504&ictx=111) [Website](https://moneyshiftracing.com/) 5.0/5 (291 reviews), 38273 Airport Pkwy Unit 1, Willoughby, OH; phone (440) 290-9597; booking link.[[1]](https://booking.tekmetric.com/?shop=3ba5f177-a812-4177-9a30-e0817bf60cc0)",
+         "links": null,
+         "images": [
+          {
+           "type": "images_element",
+           "alt": null,
+           "url": null,
+           "image_url": "https://api.dataforseo.com/cdn/i/12181921-1481-0139-0000-5eea045fcc3a:23"
+          }
+         ],
+         "references": [
+          {
+           "type": "ai_overview_reference",
+           "position": "left",
+           "source": "tekmetric.com",
+           "domain": "booking.tekmetric.com",
+           "url": "https://booking.tekmetric.com/?shop=3ba5f177-a812-4177-9a30-e0817bf60cc0",
+           "title": "Heat Or A/C",
+           "text": "Service \"Heat Or A/C\" at \"Money Shift Racing LLC\""
+          }
+         ]
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "Expand map Zoom in Zoom out Yellow Home & Commercial HVAC Repair Red Car A/C Repair",
+         "markdown": "**** **** **** **** Expand map![Map](//www.google.com/maps/vt/data=AMbzyDbSFokn37DhgBQlX57ytQpCyqj60YqHNLrxL4PeMWgA4hVu4eqq98ddFToB5FyMw2_xHdvXB3hrl_Uu3HWU-7vowoMHf42jmCRJI-HuoJ_3QTStRXIYv8UE87s6aQIFR_mAVw7jL_4Yh-Jp_r2Cq8bglR9_BjUOcmFtap0sK7BEDSVkA71Vo_2POlg0O2cQjKL5xedYikQbx1b1PzNLwTC34ebdSWL62IVvwxxhqJAlbuL-eh5pf5XjkJecOJXZ2lMVRf0kZYSXkIvaLM_6JlGSf4utSwwd-5jF7O0vRow6ECE4kD2RtL0dX2r3fNvYXK8LoqcIEaHcizJYChLYRO7u7fnOcmqxz8Dp75GivF4sCWr4XblySOd9x8MULtoFiUSglJG36KIbByWVkxL4P31NOzerh0APgio5RQbXLZQdgPZqTOEGK13nALPmUhxXrHvWLRo2WXFGFB0GmfEyx8_zZLV-GbyK713-w_g4WXtI3bzr3fvMc-vAZCk_lKvHusOdEGoCvr_F6qiPYd3psUm5MSw93nclAxTQ_nU-9d81cQ6R132w6cq1Kgswatm346QJZ9ohLTVt3Fa2iDTG_Fgu0Y8CNBWuQVNqPhIyV_0P-V84VArpaA)\nZoom in Zoom out Yellow Home & Commercial HVAC Repair Red Car A/C Repair",
+         "links": null,
+         "images": null,
+         "references": null
+        },
+        {
+         "type": "ai_overview_element",
+         "position": "left",
+         "title": null,
+         "text": "To narrow down the best fit, share:Home or vehicle system (and central AC vs. mini-split)\nUrgency (same-day/24-hour vs. standard scheduling)\nBudget or diagnostic-fee preference\nThat way I can help you pick who to call first and what questions to ask about dispatch fees.",
+         "markdown": "To narrow down the best fit, share:\n\n- **Home or vehicle** system (and central AC vs. mini-split)\n- **Urgency** (same-day/24-hour vs. standard scheduling)\n- **Budget or diagnostic-fee** preference\n\nThat way I can help you pick who to call first and what questions to ask about dispatch fees.",
+         "links": null,
+         "images": null,
+         "references": null
+        }
+       ],
+       "references": [
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "Home Advisor",
+         "domain": "www.homeadvisor.com",
+         "url": "https://www.homeadvisor.com/c.Air-Conditioning.Nacogdoches.TX.-12002.html",
+         "title": "Top-Rated Air conditioning pros in Nacogdoches - HomeAdvisor",
+         "text": "\"Jessie Cashion was very professional, courtesy, and efficient! He diagnosed the problem with my air conditioner and corrected it. I was very pleased with his work..."
+        },
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "Google",
+         "domain": "www.google.com",
+         "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWs0d3oyYzBfGAo",
+         "title": "Lakeshore Heating & Cooling",
+         "text": "Professional HVAC service provider specializing in expert furnace and air conditioning repair and installation."
+        },
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "tekmetric.com",
+         "domain": "booking.tekmetric.com",
+         "url": "https://booking.tekmetric.com/?shop=18f75d40-d743-42ba-9971-55c2d5ad2c69",
+         "title": "Heat Or A/C",
+         "text": "Service \"Heat Or A/C\" at \"Willoughby Hills Auto Repair\""
+        },
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "Google",
+         "domain": "www.google.com",
+         "url": "https://www.google.com/searchviewer/10?svid=CCYSDyoNCgsvZy8xdjhqMTJjZhgK",
+         "title": "Bill Reynolds Heating & Air Conditioning",
+         "text": "1374 E 345th St, Eastlake, OH 44095 \u00b7 Reliable air conditioning and heating contractor providing professional HVAC repairs, instal..."
+        },
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "Google",
+         "domain": "www.google.com",
+         "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWd0ejcyaGJwGAo",
+         "title": "Lanigan",
+         "text": "1869 E 337th St, Eastlake, OH 44095 \u00b7 Professional HVAC contractor specializing in furnace, boiler, and air conditioning repair an..."
+        },
+        {
+         "type": "ai_overview_reference",
+         "position": "right",
+         "source": "tekmetric.com",
+         "domain": "booking.tekmetric.com",
+         "url": "https://booking.tekmetric.com/?shop=3ba5f177-a812-4177-9a30-e0817bf60cc0",
+         "title": "Heat Or A/C",
+         "text": "Service \"Heat Or A/C\" at \"Money Shift Racing LLC\""
+        }
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]",
+       "title": "Lakeshore Heating & Cooling",
+       "description": "10+ years in business \u00b7 Eastlake, OH \nOpen 24 hours \n\"Tech came out that same day and fixed my A/C unit.\" \n",
+       "domain": "mylakeshorehvac.com",
+       "phone": "(440) 944-0072",
+       "booking_url": "https://book.housecallpro.com/book/Lakeshore-Heating--Cooling/f5664703b555405a9acce55cc9c85068?v2=true&lead_source=google&merchant_id=69f141ac-9e72-48b9-93fc-95f46f596d71&rwg_token=ALcMQYZtZ4T6OF9zWh-_rC9IqHTA8PJvaWzyFkZtMjyZI4kkVDXhRok0WG09bknKZZwk5Q0kaFv4BvgGO1ZCFPLt8S7iIirMeA%3D%3D&source=cat",
+       "url": "https://mylakeshorehvac.com/service-areas/eastlake?utm_source=google&utm_medium=organic&utm_campaign=gbp-eastlake-oh",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": 533,
+        "rating_max": 5
+       },
+       "cid": "9147879142722511846",
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 2,
+       "rank_absolute": 3,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[3]/div[1]/div[1]",
+       "title": "Lanigan",
+       "description": "10+ years in business \u00b7 Eastlake, OH \nOpen \u00b7 Closes 5\u202fPM \n\"Was able to out and fix our AC , clean our filters and tolerate our dog :).\" \n",
+       "domain": "www.laniganhvac.com",
+       "phone": "(440) 606-2035",
+       "booking_url": "https://clienthub.getjobber.com/hubs/261b1c2b-317b-484d-aa6e-1b79c72c3236/public/requests/182017/new?rwg_token=ALcMQYamMYpfMfSpP7T4bOYSphr3oTJIMORjgyVYYL41JAW67cNS0lF5ZpSwPcYdfzsuMnYyNX8FXLhHiq6RHl8xMLWs6yzsOA%3D%3D&source=cat",
+       "url": "https://www.laniganhvac.com/",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": 506,
+        "rating_max": 5
+       },
+       "cid": "12542429601247933038",
+       "rectangle": null
+      },
+      {
+       "type": "local_pack",
+       "rank_group": 3,
+       "rank_absolute": 4,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[5]/div[1]/div[1]",
+       "title": "Bill Reynolds Heating & Air Conditioning",
+       "description": "65+ years in business \u00b7 Eastlake, OH \nOpen \u00b7 Closes 4\u202fPM \n\"In and out and fixed the problem in no time at a great price!\" \n",
+       "domain": "billreynoldsheating.com",
+       "phone": "(440) 946-7863",
+       "booking_url": null,
+       "url": "https://billreynoldsheating.com/",
+       "is_paid": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.7,
+        "votes_count": 163,
+        "rating_max": 5
+       },
+       "cid": "9076769754295704928",
+       "rectangle": null
+      },
+      {
+       "type": "people_also_ask",
+       "rank_group": 1,
+       "rank_absolute": 5,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]",
+       "items": [
+        {
+         "type": "people_also_ask_element",
+         "title": "How much should I expect to pay for AC repair?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the $5000 AC rule?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the most common AC repair?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[3]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "What is the 3-minute rule for air conditioners?",
+         "seed_question": null,
+         "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]",
+         "expanded_element": [
+          {
+           "type": "people_also_ask_ai_overview_expanded_element",
+           "items": null,
+           "references": null,
+           "asynchronous_ai_overview": true
+          }
+         ]
+        }
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 1,
+       "rank_absolute": 6,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+       "domain": "www.homeadvisor.com",
+       "title": "Top-Rated Air conditioning pros in Nacogdoches",
+       "url": "https://www.homeadvisor.com/c.Air-Conditioning.Nacogdoches.TX.-12002.html",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.homeadvisor.com \u203a TX \u203a Nacogdoches",
+       "website_name": "Home Advisor",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "\"Jessie Cashion was very professional, courtesy, and efficient! He diagnosed the problem with my air conditioner and corrected it. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "air conditioner"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.homeadvisor.com/c.Air-Conditioning.Nacogdoches.TX.-12002.html#:~:text=%22Jessie%20Cashion%20was%20very%20professional%2C,air%20conditioner%20and%20corrected%20it.",
+         "domain": "www.homeadvisor.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 2,
+       "rank_absolute": 7,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+       "domain": "boisevalleyheatingandair.com",
+       "title": "HVAC Contractor in Boise, ID",
+       "url": "https://boisevalleyheatingandair.com/service-areas/boise-id/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://boisevalleyheatingandair.com \u203a Service Areas",
+       "website_name": "Boise Valley Heating & Air",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "HVAC repair, installation, and 24/7 emergency service in Boise, ID. Free estimates from Boise Valley Heating & Air. Call (208) 629-2271.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "HVAC repair, installation, and 24/7 emergency service"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 3,
+       "rank_absolute": 8,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[11]/div[1]/div[1]",
+       "domain": "wenatcheehvacco.com",
+       "title": "HVAC in Olympia, WA | Wenatchee HVAC Company",
+       "url": "https://wenatcheehvacco.com/olympia/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://wenatcheehvacco.com \u203a olympia",
+       "website_name": "wenatcheehvacco.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Wenatchee HVAC handles AC repair, heating installation, heat pumps (425) 969-3346. Call us at (425) 969-3346 and we'll send a technician your way right away.\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "425) 969-3346"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 4,
+       "rank_absolute": 9,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[13]/div[1]/div[1]",
+       "domain": "www.angi.com",
+       "title": "10 Best Heating and air conditioning pros in Clarksville, MO",
+       "url": "https://www.angi.com/companylist/us/mo/clarksville/hvac.htm",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.angi.com \u203a companylist \u203a clarksville \u203a hvac",
+       "website_name": "Angie's List",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Read verified reviews and see ratings for Clarksville, MO heating and air conditioning pros for free! This list will help you pick the right heating and air\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.5,
+        "votes_count": 10,
+        "rating_max": 5
+       },
+       "price": null,
+       "highlighted": [
+        "Clarksville, MO heating and air conditioning pros"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 5,
+       "rank_absolute": 10,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[15]/div[1]/div[1]",
+       "domain": "todayshomeowner.com",
+       "title": "10 Best HVAC Companies in Council Bluffs, IA",
+       "url": "https://todayshomeowner.com/near-me/iowa/council-bluffs/hvac/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://todayshomeowner.com \u203a near-me \u203a iowa \u203a hvac",
+       "website_name": "Today's Homeowner",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Feb 25, 2025 \u2014 Get ratings and reviews for the top 10 HVAC Companies in Council Bluffs, IA. Ac repair Maintenance Ac installation (402) 608-9343. Reach out to\u00a0...",
+       "pre_snippet": "02/25/2025 00:00:00",
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "HVAC",
+        "Ac repair Maintenance Ac"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": "2025-02-25 00:00:00 +00:00",
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 6,
+       "rank_absolute": 11,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[17]/div[1]/div[1]",
+       "domain": "rapidcityhvacco.com",
+       "title": "HVAC in Sioux Falls, SD | Rapid City HVAC Company",
+       "url": "https://rapidcityhvacco.com/hvac-sioux-falls/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://rapidcityhvacco.com \u203a hvac-sioux-falls",
+       "website_name": "rapidcityhvacco.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Rapid City HVAC handles AC repair, heating installation, heat pumps (605) 205-1307. Call (605) 205-1307 Open now. Serviced Same-DayAppointments (605) 205-1307\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "605) 205-1307"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 7,
+       "rank_absolute": 12,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[19]/div[1]/div[1]",
+       "domain": "idahofallshvacco.com",
+       "title": "HVAC in Meridian, ID | Idaho Falls HVAC Company",
+       "url": "https://idahofallshvacco.com/hvac-meridian/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://idahofallshvacco.com \u203a hvac-meridian",
+       "website_name": "idahofallshvacco.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Idaho Falls HVAC handles AC repair, heating installation, heat pumps. Taking calls now. Wait time: 0\u20132 minutes (208) 208-1911 Serving Idaho Falls, ID &\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "208) 208-1911"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 8,
+       "rank_absolute": 13,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[21]/div[1]/div[1]",
+       "domain": "www.localprobook.com",
+       "title": "HVAC companies near me - Macon, MS",
+       "url": "https://www.localprobook.com/nearme/heating-cooling/macon.ms.html",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.localprobook.com \u203a nearme \u203a macon.ms.html",
+       "website_name": "LocalProBook",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "400 Jefferson St, Macon MS , 39341 Get Quotes (662) 726-2224. We can provide services for air purification, A/C, and heating repair (205) 364-1044 \u2026 in air\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "400 Jefferson St, Macon MS , 39341"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 9,
+       "rank_absolute": 14,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[23]/div[1]/div[1]",
+       "domain": "www.callairsolutions.com",
+       "title": "Air Conditioning Services in Tulsa, OK | Five-Star Service",
+       "url": "https://www.callairsolutions.com/tulsa-air-conditioning-services/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.callairsolutions.com \u203a tulsa-air-conditioning-...",
+       "website_name": "Air Solutions Heating, Cooling, Plumbing & Electrical",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Enjoy reliable Air Conditioning Services in Tulsa, OK with Air Solutions. Certified technicians deliver efficient, dependable results. Call today!",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Air Conditioning Services in Tulsa, OK"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "related_searches",
+       "rank_group": 1,
+       "rank_absolute": 15,
+       "page": 1,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[14]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+       "items": [
+        "ac repair near mentor, oh",
+        "ac repair near willoughby, oh"
+       ],
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 10,
+       "rank_absolute": 16,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+       "domain": "www.srpnet.com",
+       "title": "Air duct test, seal and repair rebate",
+       "url": "https://www.srpnet.com/energy-savings-rebates/home/rebates/duct-test-repair",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.srpnet.com \u203a home \u203a rebates \u203a duct-test-re...",
+       "website_name": "SRP",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "The SRP Duct Test and Repair Rebate\u2122 can help you save up to $400 of duct testing and qualified repairs.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "save up to $400 of duct testing and qualified repairs"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 11,
+       "rank_absolute": 17,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]",
+       "domain": "www.urban.org",
+       "title": "Institutional Investors Have a Comparative Advantage in ...",
+       "url": "https://www.urban.org/urban-wire/institutional-investors-have-comparative-advantage-purchasing-homes-need-repair",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.urban.org \u203a urban-wire \u203a institutional-inve...",
+       "website_name": "Urban Institute",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Oct 20, 2021 \u2014 Institutional buyers have two significant comparative advantages over owner-occupants in purchasing homes that need significant repair. First,\u00a0... Read more",
+       "pre_snippet": "10/20/2021 00:00:00",
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "repair"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.urban.org/urban-wire/institutional-investors-have-comparative-advantage-purchasing-homes-need-repair#:~:text=Institutional%20buyers%20have%20two%20significant,when%20doing%20major%20renovation%20work.",
+         "domain": "www.urban.org"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": "2021-10-20 00:00:00 +00:00",
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 12,
+       "rank_absolute": 18,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]",
+       "domain": "www.sciencedirect.com",
+       "title": "DNA Repair | Journal | ScienceDirect.com by Elsevier",
+       "url": "https://www.sciencedirect.com/journal/dna-repair",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.sciencedirect.com \u203a journal \u203a dna-repair",
+       "website_name": "ScienceDirect.com",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "DNA Repair (DNAREP) is a journal focusing on DNA repair and cellular responses to DNA damage. DNA Repair publishes articles on genetic, cellular, biochemical,\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "DNA Repair"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.sciencedirect.com/journal/dna-repair#:~:text=DNA%20Repair%20(DNAREP)%20is%20a",
+         "domain": "www.sciencedirect.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 13,
+       "rank_absolute": 19,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]",
+       "domain": "www.youtube.com",
+       "title": "I EXPOSED BUGATTI'S SERVICE & REPAIR COST'S",
+       "url": "https://www.youtube.com/watch?v=W4Ai-H8w3jE",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "12.4M+ views  \u00b7  6 months ago",
+       "website_name": "YouTube\u00a0\u00b7\u00a0Mat Armstrong",
+       "is_image": false,
+       "is_video": true,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": [
+        "is_video"
+       ],
+       "description": "https://www.carvertica... Bugatti charge \u00a320,000 for an oil service & after doing a small bit of research i realised i could find the parts i\u00a0...",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "service"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": "2026-05-31 00:00:00 +00:00",
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 14,
+       "rank_absolute": 20,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+       "domain": "www.massschoolbuildings.org",
+       "title": "Accelerated Repair Program",
+       "url": "https://www.massschoolbuildings.org/programs-initiatives/accelerated-repair/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.massschoolbuildings.org \u203a accelerated-repair",
+       "website_name": "Massachusetts School Building Authority",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Accelerated Repair Program ... The SOI System will typically open in mid-January and for ARP close in mid-March; however, this timeline is subject to change. Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Repair",
+        "close"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.massschoolbuildings.org/programs-initiatives/accelerated-repair/#:~:text=Accelerated%20Repair%20Program&text=Frequently%20Asked%20Questions",
+         "domain": "www.massschoolbuildings.org"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 15,
+       "rank_absolute": 21,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]",
+       "domain": "www.wired.com",
+       "title": "I Fixed a Tractor Using John Deere's Self-Repair Service. ...",
+       "url": "https://www.wired.com/story/i-fixed-a-tractor-john-deere-self-repair-service/",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.wired.com \u203a Gear \u203a farming",
+       "website_name": "WIRED",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Sep 11, 2026 \u2014 The agricultural machine manufacturer has a subscription service that lets owners repair their own equipment. Why is barely anybody using\u00a0...",
+       "pre_snippet": "09/11/2026 00:00:00",
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "service",
+        "repair"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": "2026-09-11 00:00:00 +00:00",
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 16,
+       "rank_absolute": 22,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+       "domain": "greatergood.berkeley.edu",
+       "title": "Family Conflict Is Normal; It's the Repair That Matters",
+       "url": "https://greatergood.berkeley.edu/article/item/family_conflict_is_normal_its_the_repair_that_matters",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://greatergood.berkeley.edu \u203a article \u203a item \u203a famil...",
+       "website_name": "Greater Good: The Science of a Meaningful Life",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Oct 27, 2020 \u2014 You can also model healthy repairs with people around you, so they are normalized and children see their usefulness in real time. Children\u00a0... Read more",
+       "pre_snippet": "10/27/2020 00:00:00",
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "repairs",
+        "around"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://greatergood.berkeley.edu/article/item/family_conflict_is_normal_its_the_repair_that_matters#:~:text=You%20can%20also%20model%20healthy,watch%20adults%20resolve%20conflict%20constructively.",
+         "domain": "greatergood.berkeley.edu"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": "2020-10-27 00:00:00 +00:00",
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 17,
+       "rank_absolute": 23,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]",
+       "domain": "www.cookcountyil.gov",
+       "title": "Cook County Leak Repair",
+       "url": "https://www.cookcountyil.gov/service/cook-county-leak-repair",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "https://www.cookcountyil.gov \u203a service \u203a cook-county-l...",
+       "website_name": "Cook County (.gov)",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Cook County Leak Repair provided free plumbing repairs and fixture upgrades to help suburban Cook County residents stop leaks and save money on water bills.",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Cook County Leak Repair"
+       ],
+       "links": null,
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 18,
+       "rank_absolute": 24,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+       "domain": "www.youtube.com",
+       "title": "Everyday Home Repairs",
+       "url": "https://www.youtube.com/c/EverydayHomeRepairs",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "1.3M+ followers",
+       "website_name": "YouTube\u00a0\u00b7\u00a0Everyday Home Repairs",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "Hey there, I'm Scott! I'm not a professional carpenter, electrician, or plumber\u2014just a hands-on guy who loves learning and tackling home improvement\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": null,
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "https://www.youtube.com/c/EverydayHomeRepairs#:~:text=Hey%20there%2C%20I'm%20Scott!%20I'm,and%20tackling%20home%20improvement%20projects.",
+         "domain": "www.youtube.com"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "organic",
+       "rank_group": 19,
+       "rank_absolute": 25,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[10]/div[1]/div[1]",
+       "domain": "www.dhcd.virginia.gov",
+       "title": "Weatherization Deferral Repair (WDR) | DHCD",
+       "url": "http://www.dhcd.virginia.gov/wdr",
+       "cache_url": null,
+       "related_search_url": null,
+       "breadcrumb": "http://www.dhcd.virginia.gov \u203a wdr",
+       "website_name": "DHCD (virginia.gov)",
+       "is_image": false,
+       "is_video": false,
+       "is_featured_snippet": false,
+       "is_malicious": false,
+       "is_web_story": false,
+       "checks": null,
+       "description": "The Weatherization Deferral Repair (WDR) program funds repairs that have caused homes (or units in multifamily buildings) to be deferred from the\u00a0... Read more",
+       "pre_snippet": null,
+       "extended_snippet": null,
+       "images": null,
+       "amp_version": false,
+       "rating": null,
+       "price": null,
+       "highlighted": [
+        "Repair",
+        "repairs"
+       ],
+       "links": [
+        {
+         "type": "link_element",
+         "title": "Read more",
+         "description": null,
+         "url": "http://www.dhcd.virginia.gov/wdr#:~:text=The%20Weatherization%20Deferral%20Repair%20(WDR),the%20Weatherization%20Assistance%20Program%20(WAP).",
+         "domain": "www.dhcd.virginia.gov"
+        }
+       ],
+       "faq": null,
+       "extended_people_also_search": null,
+       "about_this_result": null,
+       "related_result": null,
+       "timestamp": null,
+       "rectangle": null
+      },
+      {
+       "type": "related_searches",
+       "rank_group": 2,
+       "rank_absolute": 26,
+       "page": 2,
+       "position": "left",
+       "xpath": "/html[1]/body[1]/div[5]/div[1]/div[13]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+       "items": [
+        "ac repair near mentor, oh",
+        "ac repair near willoughby, oh",
+        "Car ac repair near me",
+        "Mobile ac repair near me",
+        "Repair medicine",
+        "For repair meaning",
+        "Repair noun",
+        "Learn to repair electronics near me"
+       ],
+       "rectangle": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

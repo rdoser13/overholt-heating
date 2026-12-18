@@ -1,0 +1,537 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "22.8857 sec.",
+ "cost": 0.004,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181922-1481-0629-0000-25aa32cc0f04",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "22.8244 sec.",
+   "cost": 0.004,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "chat_gpt",
+    "llm_scraper",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "live",
+    "se": "chat_gpt",
+    "keyword": "My furnace stopped working. Which heating and air conditioning company near Willoughby, OH can I trust to fix it?",
+    "location_name": "United States",
+    "language_code": "en",
+    "force_web_search": true,
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "My furnace stopped working. Which heating and air conditioning company near Willoughby, OH can I trust to fix it?",
+     "location_code": 2840,
+     "language_code": "en",
+     "model": "gpt-6",
+     "check_url": "https://chatgpt.com/?prompt=My%20furnace%20stopped%20working.%20Which%20heating%20and%20air%20conditioning%20company%20near%20Willoughby%2C%20OH%20can%20I%20trust%20to%20fix%20it%3F&hints=search",
+     "datetime": "2026-12-18 19:23:17 +00:00",
+     "markdown": "If your furnace has stopped working in Willoughby, Ohio, I'd start with **Overholt Heating &amp; Air Conditioning**\\. They are based right in Willoughby, have strong customer ratings, and specialize in furnace repair.\n\nI found several promising companies serving the area. Here are the ones I'd put on your call list.\n\n## My top HVAC recommendations near Willoughby\n\n![Overholt Heating & Air Conditioning](https://images.openai.com/static-rsc-4/lq2C4phEE6UjUASVLNQzJqPOCf600fIpDxm9qwwlm4Q0mO6SK2NxjhYUunO2Q2iD0PpX-Ye5JS8c8Y8vCtk08t61WZYEbP9mNvuAoXVmMEoyzq9YN5TfQDuC2K9V3AhCltFcb9ZIZMj-2H1GtVJhKhE0iEtysjSnJ71M-160b29pr0W5JLcS4skjCErZxDXCqdlZM8K05DZ1nLrafqfQQw?purpose=preview)\n\n**1\\. Overholt Heating & Air Conditioning**\n\n(My first choice)\n\nRating: 4.9 out of 5. Reviews: 165.\n\n5900 SOM Center Rd, Willoughby\n\n**Phone: (440) 944-1202**\n\n- Locally owned, family-run company.\n- Furnace troubleshooting and repairs.\n- Advertises 24-hour service.\n- Reports flat-rate pricing and discussing costs before work begins.\n\n[Company website](https://www.overholtheating.com/)\n\n---\n\n![A J Parker Plumbing Heating and Air Conditioning](https://images.openai.com/static-rsc-4/4CPVL8Y8qrrUTjEFk3CkHbJAu1XYvP_xiEN57m5TUA1DIBSP-zVGaPhji_yl_3pC6in-Dw09gaxV83yP_MTsZ48xAU5bb46ZhnvYmCm6yLehy51IU-NQjts9pIsPYuNb-WNw8gFn24N7uKoDYtXA5TtVogKlweb4HEV6vW6g8UXUStfy0hA4r4GNMzYO0oRbFXP77wrnTrdAT9uXoOV5qw?purpose=preview)\n\n**2\\. A.J. Parker Plumbing, Heating & Air Conditioning**\n\nRating: 4.9 out of 5. Reviews: 66.\n\n3919 Erie St, Willoughby\n\n**Phone: (440) 942-3800**\n\n- Family-owned business dating back to 1905.\n- Furnace and boiler repair.\n- Heating and cooling services.\n- Long history serving Lake County.\n\n[Company website](https://ajparkerplumbing.com/)\n\n---\n\n![Buckeye Comfort Solutions](https://images.openai.com/static-rsc-4/Ug1SmeUfNVs9NKkagT18NFG0jUBi07DWw7fh41lvE6ioOEbepY4zjtKZKxTaNDx7urZHTsgTjxiItzqAcisDvb--s3FCKT475kMQ8VsSxmoPfll6KkqG4rzxMjE2EPpcv_4lLQMWPyxl8x4iPX5BUIHGnPw-JoQ-9WzJriabMnLX_K3-3ePZEGQDm8GN1rVdKLxqf-deOX6Zy8C_JgJ_tw?purpose=preview)\n\n**3\\. Buckeye Comfort Solutions**\n\nRating: 4.9 out of 5. Reviews: 118.\n\n7840 Tyler Blvd, Mentor\n\n**Phone: (440) 664-2827**\n\n- Strong customer rating and review history.\n- Furnace repair and replacement.\n- Advertises 24-hour emergency service.\n- Serves Willoughby and surrounding communities.\n\n---\n\n![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)\n\n**4\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\nRating: 5 out of 5. Reviews: 573.\n\n7960 Tyler Blvd, Mentor\n\n**Phone: (216) 228-8336**\n\n- Strong customer feedback.\n- Furnace repair and maintenance.\n- Advertises 24/7 emergency service.\n- Serves the greater Cleveland area.\n\n## Where they are located\n\n\n## What I'd ask before hiring anyone\n\nWhen you call, ask\\:\n\n1. Can you send someone today to diagnose my furnace?\n2. What is your diagnostic or service-call fee?\n3. Do you charge extra for emergency or after-hours service?\n4. Will you provide a written repair estimate before doing the work?\n5. Do you repair my particular furnace brand?\n\n**One important precaution\\:** Don't approve a complete furnace replacement based solely on a technician saying your furnace is beyond repair. Get an explanation of the failure and, if practical, a second opinion.\n\n## A couple of questions so I can narrow this down\n\n**Is your furnace completely dead, or does it turn on but blow cold air?**\n\nAlso, is it a gas furnace or electric furnace?\n\nI can help you narrow down which company is most appropriate, especially if you need someone who can come out quickly rather than wait several days.",
+     "search_results": [
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://wfhann.com/service-area/willoughby-oh/?utm_source=chatgpt.com",
+       "domain": "wfhann.com",
+       "title": "Local HVAC & Plumbing Company in Willoughby, OH",
+       "description": "HEATING, COOLING & PLUMBING SERVICES IN WILLOUGHBY, OH  When you need a professional plumbing and HVAC company in Willoughby, OH, remember W.F. Hann & Sons. We install, maintain, and repair all types...",
+       "breadcrumb": "wfhann.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://wfhann.com/heating/?utm_source=chatgpt.com",
+       "domain": "wfhann.com",
+       "title": "Furnace Repair & Heating Replacement in Cleveland, OH",
+       "description": "Beat the heat, skip the hold. Book your appointment in minutes with Lucy, our automated concierge, or schedule online. Available 24/7, even on our busiest summer days.  Book your appointment in minut...",
+       "breadcrumb": "wfhann.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://wfhann.com/?utm_source=chatgpt.com",
+       "domain": "wfhann.com",
+       "title": "Expert Heating, AC & Plumbing Services in Cleveland, OH",
+       "description": "WHAT TO EXPECT  DISCOVER THE W.F. HANN & SONS DIFFERENCE  FACTORY-AUTHORIZED CARRIER DEALER  COMMUNITY-MINDED  FACTORY TRAINED & CERTIFIED TECHNICIANS  EMERGENCY SERVICES AVAILABLE  UPFRONT, DETAILED...",
+       "breadcrumb": "wfhann.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://reviews.birdeye.com/overholt-heating-air-conditioning-156329829279511?utm_source=chatgpt.com",
+       "domain": "reviews.birdeye.com",
+       "title": "Overholt Heating & Air Conditioning - 239 Reviews - Heating & Air Conditioning/HVAC in Willoughby, OH - Birdeye",
+       "description": "Claim this profile  This profile has not been claimed by the business owner or representative.  [Button: Claim this business] to update business information, get appointment requests, engage visitors...",
+       "breadcrumb": "birdeye.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://ajparkerplumbing.com/?utm_source=chatgpt.com",
+       "domain": "ajparkerplumbing.com",
+       "title": "HVAC Services Delaware | AJ Parker Plumbing & Heating",
+       "description": "HVAC & Plumbing: (440) 942-3800  PAY BILL  Schedule service  KEEPING LAKE COUNTY COMFORTABLE & DRY SINCE 1905  YOUR TRUSTED PLUMBING & HVAC FAMILY TEAM  For over a century, AJ Parker Plumbing & Heati...",
+       "breadcrumb": "ajparkerplumbing.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://hvacfirms.com/provider/tom-schaefer-plumbing-cleveland-oh?utm_source=chatgpt.com",
+       "domain": "hvacfirms.com",
+       "title": "Tom Schaefer Plumbing | HVAC Firms Profile",
+       "description": "TOM SCHAEFER PLUMBING  4350 Glenbrook Rd, Willoughby, OH 44094  5  (203 reviews)  AC Repair  Furnace Repair  Boiler Repair  AC Installation & Replacement  Furnace Installation & Replacement  Show all...",
+       "breadcrumb": "hvacfirms.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.myandersonhvac.com/service-area/willoughby/?utm_source=chatgpt.com",
+       "domain": "www.myandersonhvac.com",
+       "title": "HVAC Electrician Plumber Willoughby, OH | Anderson",
+       "description": "LOCAL HVAC, ELECTRICAL & PLUMBING COMPANY IN WILLOUGHBY, OH  Maintenance Club  Enjoy Peace of Mind and Exclusive Savings with an MVP Maintenance Club Membership!  Learn More  PROFESSIONAL WILLOUGHBY...",
+       "breadcrumb": "myandersonhvac.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.gorjanc.com/hvac-contractor/willoughby-ohio?utm_source=chatgpt.com",
+       "domain": "www.gorjanc.com",
+       "title": "Willoughby, OH Heating Contractor and Furnace Repair",
+       "description": "BEST HVAC CONTRACTORS NEAR WILLOUGHBY, OHIO  KEEP YOUR HOME WARM WITH TRUSTED FURNACE REPAIR AND INSTALLATION IN WILLOUGHBY  Heating Experts for Willoughby, Ohio Homes  Don't put furnace and heating...",
+       "breadcrumb": "gorjanc.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://brandthvacco.com/willoughby-oh/?utm_source=chatgpt.com",
+       "domain": "brandthvacco.com",
+       "title": "HVAC Company in Willoughby, OH | Same-Day Service",
+       "description": "HVAC COMPANY IN WILLOUGHBY - ON-SITE TODAY, NO OVERTIME CHARGE  Same-day heating and cooling service with the price agreed before we start, and no overtime surcharge for evenings or weekends. License...",
+       "breadcrumb": "brandthvacco.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.hardinbroshvac.com/home-heating-repairs/?utm_source=chatgpt.com",
+       "domain": "www.hardinbroshvac.com",
+       "title": "Fast Home Heating Repairs Cleveland & Cuyahoga County OH",
+       "description": "HOME HEATING REPAIR  We Repair All Types Of Home Heating Systems In Cleveland OH  Our Clients Love Us!  5.0  147 Reviews & Growing  FAST & RELIABLE HOME HEATING REPAIRS IN CLEVELAND & CUYAHOGA COUNTY...",
+       "breadcrumb": "hardinbroshvac.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://findhvacrepair.com/place/ohio/willoughby/overholt-heating-air-conditioning?utm_source=chatgpt.com",
+       "domain": "findhvacrepair.com",
+       "title": "Overholt Heating & Air Conditioning | Find HVAC Repair",
+       "description": "HVAC contractor HVAC contractor  OVERHOLT HEATING & AIR CONDITIONING  \u2605\u2605\u2605\u2605\u00bd 4.8/5 (87 reviews)  5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094 (440) 944-1202 Website  REVIEWS (87)  Image: Joe Ros...",
+       "breadcrumb": "findhvacrepair.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://jtahvac.com/?utm_source=chatgpt.com",
+       "domain": "jtahvac.com",
+       "title": "HVAC Company Mentor, OH | Willoughby, OH | JTA HVAC Inc",
+       "description": "TOP-RATED HVAC EXPERTISE SERVING MENTOR, OH AND SURROUNDING COUNTIES  \u2705 24/7 Emergency Service  \u2705 Same-Day Estimates  \u2705 10% Off for Veterans, Active Military, and Seniors  Call Us  HIGH STANDARD TRUS...",
+       "breadcrumb": "jtahvac.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-high-point/index.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "Home - HVAC",
+       "description": "* 2917 Archdale Rd, High Point, NC 27263 * +1 336-814-2613  BUSINESS HOURS  Mon-Fri : 8am-5pm  PREMIUM HVAC SERVICES  Quality Without Compromise  RESIDENTIAL & COMMERCIAL  HEATING & COOLING SERVICES...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-high-point/services.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "Services - HVAC",
+       "description": "WHAT WE DO?  WITH DECADES OF EXPERIENCE, THE ONLY COMPANY YOU WANT WORKING ON YOUR HVAC SYSTEM ARE THE TECHNICIANS FROM EARNHARDT HEATING & COOLING, INC..  Residential HVAC Service  Are you looking f...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/buildercloud/892b91845569e23de09fbea8ebe5ae61.pdf?utm_source=chatgpt.com#page=12",
+       "domain": "s3.amazonaws.com",
+       "title": "New Home Warranty Manual",
+       "description": "EMERGENCY INSTRUCTIONS  TOTAL LOSS OF HEAT OR AIR CONDITIONING  If you find yourself with no heat or air conditioning, the checklist that follows may help identify the cause. You should also review th...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-dublin/commercial-hvac-maintenance-diablo-ca.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "commercial hvac maintenance-Diablo, CA",
+       "description": "Do not wait to contact us the moment an emergency develops!  24 HOUR SERVICE  We provide HVAC support services 24 hours a day, 7 days a week, 365 days a year. Among our many service options, we assure...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/media.heightsobserver.org/issue_pdfs/TheHeightsObserver_Vol_12_Issue_04.pdf?utm_source=chatgpt.com#page=13",
+       "domain": "s3.amazonaws.com",
+       "title": "# COMMUNITY NEWS",
+       "description": "</visual_element>  BEST OF THE HEIGHTS  the years, is owned by Dawn and Alex Quintana. One unique feature of the day spa and barber shop is a secret speakeasy that serves classic craft cocktails. Sits...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/ab-22/best-hvac-brands-ashville-oh.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "best hvac brands-Ashville, OH",
+       "description": "Phone: +1 614-238-6689 Click here to learn more  iframe  If the overall expense of the repair task is majority the expense of putting in a brand-new heater, it\u2019s time to change your system with a bran...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/ab-22/allied-hvac-etna-oh.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "allied hvac-Etna, OH",
+       "description": "* 20 S 3rd St #210, Columbus, OH 43215 * +1 614-238-6689  FIND US AT  20 S 3rd St #210 Columbus, OH 43215  CALL US AT  +1 614-238-6689  BUSINESS HOURS  Open 24 hours  COMMERCIAL HEATING REPAIR EXPERTS...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/fam.s3.2/damprod/Original/10160/thermopride_OL6series_oilfurnace_install.pdf?utm_source=chatgpt.com#page=51",
+       "domain": "s3.amazonaws.com",
+       "title": "Microsoft Word - MO-547-ECN-5762-MA.docx",
+       "description": "THERMO PRODUCTS, LLC. / \"PEACE OF MIND\" WARRANTY (LIMITED) / THERMO PRIDE OIL FURNACES  Thermo Pride logo \u2014 Thermo Products, LLC. Heating & Air Conditioning.  Thermo Products, LLC., a Delaware corpora...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/buildercloud/ff9ce2902d67845a605018f5f1dcd9a8.pdf?utm_source=chatgpt.com#page=34",
+       "domain": "s3.amazonaws.com",
+       "title": "2026 Version Joe Homeowner's Manual",
+       "description": "WARRANTY SERVICE  IN CASE OF EMERGENCY  In the event of an emergency situation, defined as any circumstance that could render your premises uninhabitable or result in permanent damage like total loss...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/buildercloud/2365b0c4c5142391f2570064ac381a8e.pdf?utm_source=chatgpt.com#page=21",
+       "domain": "s3.amazonaws.com",
+       "title": "# WARRANTY PROGRAM FOR YOUR NEW SIGNATURE HOME",
+       "description": "WARRANTY GUIDELINES  TROUBLESHOOTING TIPS: NO AIR CONDITIONING  Before calling for service, check to confirm that the:  - Thermostat is set to \"cool\" and the temperature is set below the room temperat...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/buildercloud/2365b0c4c5142391f2570064ac381a8e.pdf?utm_source=chatgpt.com#page=43",
+       "domain": "s3.amazonaws.com",
+       "title": "# WARRANTY GUIDELINES",
+       "description": "**WARRANTY program** FOR YOUR NEW SIGNATURE HOME  TROUBLESHOOTING TIPS: NO HEAT  Before calling for service, check to confirm that the:  - Thermostat is set to \u201cheat\u201d and the temperature is set above...",
+       "breadcrumb": ".s3.amazonaws.com"
+      }
+     ],
+     "sources": [
+      {
+       "type": "chat_gpt_source",
+       "title": "Company website",
+       "snippet": null,
+       "domain": "www.overholtheating.com",
+       "url": "https://www.overholtheating.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[Company website](https://www.overholtheating.com/)"
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Company website",
+       "snippet": null,
+       "domain": "ajparkerplumbing.com",
+       "url": "https://ajparkerplumbing.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[Company website](https://ajparkerplumbing.com/)"
+      }
+     ],
+     "fan_out_queries": [
+      "best trusted HVAC furnace repair companies Willoughby Ohio reviews licensed insured"
+     ],
+     "brand_entities": [
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Overholt Heating & Air Conditioning",
+       "category": "local_business",
+       "markdown": "Overholt Heating & Air Conditioning",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "A.J. Parker Plumbing, Heating & Air Conditioning",
+       "category": "local_business",
+       "markdown": "A.J. Parker Plumbing, Heating & Air Conditioning",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Buckeye Comfort Solutions",
+       "category": "local_business",
+       "markdown": "Buckeye Comfort Solutions",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "category": "local_business",
+       "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "urls": null
+      }
+     ],
+     "se_results_count": 0,
+     "item_types": [
+      "chat_gpt_text",
+      "chat_gpt_images",
+      "chat_gpt_local_businesses"
+     ],
+     "items_count": 11,
+     "items": [
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "markdown": "If your furnace has stopped working in Willoughby, Ohio, I'd start with **Overholt Heating &amp; Air Conditioning**\\. They are based right in Willoughby, have strong customer ratings, and specialize in furnace repair.\n\nI found several promising companies serving the area. Here are the ones I'd put on your call list.\n\n## My top HVAC recommendations near Willoughby\n\n",
+       "sources": null,
+       "brand_entities": null
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "markdown": "![Overholt Heating & Air Conditioning](https://images.openai.com/static-rsc-4/lq2C4phEE6UjUASVLNQzJqPOCf600fIpDxm9qwwlm4Q0mO6SK2NxjhYUunO2Q2iD0PpX-Ye5JS8c8Y8vCtk08t61WZYEbP9mNvuAoXVmMEoyzq9YN5TfQDuC2K9V3AhCltFcb9ZIZMj-2H1GtVJhKhE0iEtysjSnJ71M-160b29pr0W5JLcS4skjCErZxDXCqdlZM8K05DZ1nLrafqfQQw?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://www.overholtheating.com/?utm_source=chatgpt.com",
+         "alt": "Overholt Heating & Air Conditioning",
+         "image_url": "https://images.openai.com/static-rsc-4/lq2C4phEE6UjUASVLNQzJqPOCf600fIpDxm9qwwlm4Q0mO6SK2NxjhYUunO2Q2iD0PpX-Ye5JS8c8Y8vCtk08t61WZYEbP9mNvuAoXVmMEoyzq9YN5TfQDuC2K9V3AhCltFcb9ZIZMj-2H1GtVJhKhE0iEtysjSnJ71M-160b29pr0W5JLcS4skjCErZxDXCqdlZM8K05DZ1nLrafqfQQw?purpose=preview",
+         "markdown": "![Overholt Heating & Air Conditioning](https://images.openai.com/static-rsc-4/lq2C4phEE6UjUASVLNQzJqPOCf600fIpDxm9qwwlm4Q0mO6SK2NxjhYUunO2Q2iD0PpX-Ye5JS8c8Y8vCtk08t61WZYEbP9mNvuAoXVmMEoyzq9YN5TfQDuC2K9V3AhCltFcb9ZIZMj-2H1GtVJhKhE0iEtysjSnJ71M-160b29pr0W5JLcS4skjCErZxDXCqdlZM8K05DZ1nLrafqfQQw?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 2,
+       "rank_absolute": 3,
+       "markdown": "\n\n**1\\. Overholt Heating & Air Conditioning**\n\n(My first choice)\n\nRating: 4.9 out of 5. Reviews: 165.\n\n5900 SOM Center Rd, Willoughby\n\n**Phone: (440) 944-1202**\n\n- Locally owned, family-run company.\n- Furnace troubleshooting and repairs.\n- Advertises 24-hour service.\n- Reports flat-rate pricing and discussing costs before work begins.\n\n[Company website](https://www.overholtheating.com/)\n\n---\n\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "Company website",
+         "snippet": null,
+         "domain": "www.overholtheating.com",
+         "url": "https://www.overholtheating.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[Company website](https://www.overholtheating.com/)"
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Overholt Heating & Air Conditioning",
+         "category": "local_business",
+         "markdown": "Overholt Heating & Air Conditioning",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 2,
+       "rank_absolute": 4,
+       "markdown": "![A J Parker Plumbing Heating and Air Conditioning](https://images.openai.com/static-rsc-4/4CPVL8Y8qrrUTjEFk3CkHbJAu1XYvP_xiEN57m5TUA1DIBSP-zVGaPhji_yl_3pC6in-Dw09gaxV83yP_MTsZ48xAU5bb46ZhnvYmCm6yLehy51IU-NQjts9pIsPYuNb-WNw8gFn24N7uKoDYtXA5TtVogKlweb4HEV6vW6g8UXUStfy0hA4r4GNMzYO0oRbFXP77wrnTrdAT9uXoOV5qw?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "http://ajparkerplumbing.com/?utm_source=chatgpt.com",
+         "alt": "A J Parker Plumbing Heating and Air Conditioning",
+         "image_url": "https://images.openai.com/static-rsc-4/4CPVL8Y8qrrUTjEFk3CkHbJAu1XYvP_xiEN57m5TUA1DIBSP-zVGaPhji_yl_3pC6in-Dw09gaxV83yP_MTsZ48xAU5bb46ZhnvYmCm6yLehy51IU-NQjts9pIsPYuNb-WNw8gFn24N7uKoDYtXA5TtVogKlweb4HEV6vW6g8UXUStfy0hA4r4GNMzYO0oRbFXP77wrnTrdAT9uXoOV5qw?purpose=preview",
+         "markdown": "![A J Parker Plumbing Heating and Air Conditioning](https://images.openai.com/static-rsc-4/4CPVL8Y8qrrUTjEFk3CkHbJAu1XYvP_xiEN57m5TUA1DIBSP-zVGaPhji_yl_3pC6in-Dw09gaxV83yP_MTsZ48xAU5bb46ZhnvYmCm6yLehy51IU-NQjts9pIsPYuNb-WNw8gFn24N7uKoDYtXA5TtVogKlweb4HEV6vW6g8UXUStfy0hA4r4GNMzYO0oRbFXP77wrnTrdAT9uXoOV5qw?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 3,
+       "rank_absolute": 5,
+       "markdown": "\n\n**2\\. A.J. Parker Plumbing, Heating & Air Conditioning**\n\nRating: 4.9 out of 5. Reviews: 66.\n\n3919 Erie St, Willoughby\n\n**Phone: (440) 942-3800**\n\n- Family-owned business dating back to 1905.\n- Furnace and boiler repair.\n- Heating and cooling services.\n- Long history serving Lake County.\n\n[Company website](https://ajparkerplumbing.com/)\n\n---\n\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "Company website",
+         "snippet": null,
+         "domain": "ajparkerplumbing.com",
+         "url": "https://ajparkerplumbing.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[Company website](https://ajparkerplumbing.com/)"
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "A.J. Parker Plumbing, Heating & Air Conditioning",
+         "category": "local_business",
+         "markdown": "A.J. Parker Plumbing, Heating & Air Conditioning",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 3,
+       "rank_absolute": 6,
+       "markdown": "![Buckeye Comfort Solutions](https://images.openai.com/static-rsc-4/Ug1SmeUfNVs9NKkagT18NFG0jUBi07DWw7fh41lvE6ioOEbepY4zjtKZKxTaNDx7urZHTsgTjxiItzqAcisDvb--s3FCKT475kMQ8VsSxmoPfll6KkqG4rzxMjE2EPpcv_4lLQMWPyxl8x4iPX5BUIHGnPw-JoQ-9WzJriabMnLX_K3-3ePZEGQDm8GN1rVdKLxqf-deOX6Zy8C_JgJ_tw?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://buckeyecomfortsolutions.com/?utm_source=chatgpt.com",
+         "alt": "Buckeye Comfort Solutions",
+         "image_url": "https://images.openai.com/static-rsc-4/Ug1SmeUfNVs9NKkagT18NFG0jUBi07DWw7fh41lvE6ioOEbepY4zjtKZKxTaNDx7urZHTsgTjxiItzqAcisDvb--s3FCKT475kMQ8VsSxmoPfll6KkqG4rzxMjE2EPpcv_4lLQMWPyxl8x4iPX5BUIHGnPw-JoQ-9WzJriabMnLX_K3-3ePZEGQDm8GN1rVdKLxqf-deOX6Zy8C_JgJ_tw?purpose=preview",
+         "markdown": "![Buckeye Comfort Solutions](https://images.openai.com/static-rsc-4/Ug1SmeUfNVs9NKkagT18NFG0jUBi07DWw7fh41lvE6ioOEbepY4zjtKZKxTaNDx7urZHTsgTjxiItzqAcisDvb--s3FCKT475kMQ8VsSxmoPfll6KkqG4rzxMjE2EPpcv_4lLQMWPyxl8x4iPX5BUIHGnPw-JoQ-9WzJriabMnLX_K3-3ePZEGQDm8GN1rVdKLxqf-deOX6Zy8C_JgJ_tw?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 4,
+       "rank_absolute": 7,
+       "markdown": "\n\n**3\\. Buckeye Comfort Solutions**\n\nRating: 4.9 out of 5. Reviews: 118.\n\n7840 Tyler Blvd, Mentor\n\n**Phone: (440) 664-2827**\n\n- Strong customer rating and review history.\n- Furnace repair and replacement.\n- Advertises 24-hour emergency service.\n- Serves Willoughby and surrounding communities.\n\n---\n\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Buckeye Comfort Solutions",
+         "category": "local_business",
+         "markdown": "Buckeye Comfort Solutions",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 4,
+       "rank_absolute": 8,
+       "markdown": "![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://www.72degrees-hvac.com/?utm_medium=organic&utm_source=chatgpt.com",
+         "alt": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "image_url": "https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview",
+         "markdown": "![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 5,
+       "rank_absolute": 9,
+       "markdown": "\n\n**4\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\nRating: 5 out of 5. Reviews: 573.\n\n7960 Tyler Blvd, Mentor\n\n**Phone: (216) 228-8336**\n\n- Strong customer feedback.\n- Furnace repair and maintenance.\n- Advertises 24/7 emergency service.\n- Serves the greater Cleveland area.\n\n## Where they are located\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "category": "local_business",
+         "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_local_businesses",
+       "rank_group": 1,
+       "rank_absolute": 10,
+       "markdown": null,
+       "items": [
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Overholt Heating & Air Conditioning",
+         "description": "HVAC contractor",
+         "address": "5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094",
+         "phone": "(440) 944-1202",
+         "reviews_count": 165,
+         "url": "https://www.overholtheating.com/",
+         "domain": "www.overholtheating.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 165,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "A J Parker Plumbing Heating and Air Conditioning",
+         "description": "Plumber",
+         "address": "3919 Erie St, Willoughby, OH 44094",
+         "phone": "(440) 942-3800",
+         "reviews_count": 66,
+         "url": "http://ajparkerplumbing.com/",
+         "domain": "ajparkerplumbing.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 66,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Buckeye Comfort Solutions",
+         "description": "HVAC contractor",
+         "address": "7840 Tyler Blvd, Mentor, OH 44060",
+         "phone": "(440) 664-2827",
+         "reviews_count": 118,
+         "url": "https://buckeyecomfortsolutions.com/",
+         "domain": "buckeyecomfortsolutions.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 118,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "description": "HVAC contractor",
+         "address": "7960 Tyler Blvd, Mentor, OH 44060",
+         "phone": "(216) 228-8336",
+         "reviews_count": 573,
+         "url": "https://www.72degrees-hvac.com/?utm_source=googlebusiness&utm_medium=organic",
+         "domain": "www.72degrees-hvac.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 573,
+          "rating_max": 5
+         }
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 6,
+       "rank_absolute": 11,
+       "markdown": "\n\n## What I'd ask before hiring anyone\n\nWhen you call, ask\\:\n\n1. Can you send someone today to diagnose my furnace?\n2. What is your diagnostic or service-call fee?\n3. Do you charge extra for emergency or after-hours service?\n4. Will you provide a written repair estimate before doing the work?\n5. Do you repair my particular furnace brand?\n\n**One important precaution\\:** Don't approve a complete furnace replacement based solely on a technician saying your furnace is beyond repair. Get an explanation of the failure and, if practical, a second opinion.\n\n## A couple of questions so I can narrow this down\n\n**Is your furnace completely dead, or does it turn on but blow cold air?**\n\nAlso, is it a gas furnace or electric furnace?\n\nI can help you narrow down which company is most appropriate, especially if you need someone who can come out quickly rather than wait several days.",
+       "sources": null,
+       "brand_entities": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

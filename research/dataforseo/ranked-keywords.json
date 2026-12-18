@@ -1,0 +1,3620 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.3564 sec.",
+ "cost": 0.01404,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181916-1481-0381-0000-99505f8b2e4e",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.3258 sec.",
+   "cost": 0.01404,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "dataforseo_labs",
+    "google",
+    "ranked_keywords",
+    "live"
+   ],
+   "data": {
+    "api": "dataforseo_labs",
+    "function": "ranked_keywords",
+    "se_type": "google",
+    "target": "overholtheating.com",
+    "location_name": "United States",
+    "language_code": "en",
+    "limit": 200
+   },
+   "result": [
+    {
+     "se_type": "google",
+     "target": "overholtheating.com",
+     "location_code": 2840,
+     "language_code": "en",
+     "total_count": 17,
+     "items_count": 17,
+     "metrics": {
+      "organic": {
+       "pos_1": 0,
+       "pos_2_3": 1,
+       "pos_4_10": 0,
+       "pos_11_20": 1,
+       "pos_21_30": 1,
+       "pos_31_40": 5,
+       "pos_41_50": 3,
+       "pos_51_60": 4,
+       "pos_61_70": 1,
+       "pos_71_80": 1,
+       "pos_81_90": 0,
+       "pos_91_100": 0,
+       "etv": 17.025655808858573,
+       "count": 17,
+       "estimated_paid_traffic_cost": 273.8482388105476,
+       "is_new": 12,
+       "is_up": 2,
+       "is_down": 2,
+       "is_lost": 0,
+       "clickstream_etv": null,
+       "clickstream_gender_distribution": null,
+       "clickstream_age_distribution": null
+      },
+      "paid": {
+       "pos_1": 0,
+       "pos_2_3": 0,
+       "pos_4_10": 0,
+       "pos_11_20": 0,
+       "pos_21_30": 0,
+       "pos_31_40": 0,
+       "pos_41_50": 0,
+       "pos_51_60": 0,
+       "pos_61_70": 0,
+       "pos_71_80": 0,
+       "pos_81_90": 0,
+       "pos_91_100": 0,
+       "etv": 0,
+       "count": 0,
+       "estimated_paid_traffic_cost": 0,
+       "is_new": 0,
+       "is_up": 0,
+       "is_down": 0,
+       "is_lost": 0,
+       "clickstream_etv": null,
+       "clickstream_gender_distribution": null,
+       "clickstream_age_distribution": null
+      },
+      "featured_snippet": null,
+      "local_pack": null,
+      "ai_overview_reference": null
+     },
+     "metrics_absolute": null,
+     "items": [
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "overholt heat and air",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-13 08:15:56 +00:00",
+         "competition": 0.23999999463558197,
+         "competition_level": "LOW",
+         "cpc": 16.309999465942383,
+         "search_volume": 140,
+         "low_top_of_page_bid": 4.449999809265137,
+         "high_top_of_page_bid": 17.950000762939453,
+         "categories": [
+          10004,
+          10281,
+          11117,
+          11238,
+          12508,
+          13464
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 110
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -21,
+          "quarterly": -48,
+          "yearly": 0
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=overholt%20heat%20and%20air&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "organic"
+         ],
+         "se_results_count": 93,
+         "last_updated_time": "2026-12-06 23:33:42 +00:00",
+         "previous_updated_time": "2026-08-11 11:51:50 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 3.9000000953674316,
+         "dofollow": 1.2000000476837158,
+         "referring_pages": 3.799999952316284,
+         "referring_domains": 2.200000047683716,
+         "referring_main_domains": 2.0999999046325684,
+         "rank": 23,
+         "main_domain_rank": 482.1000061035156,
+         "last_updated_time": "2026-12-06 23:33:42 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "informational",
+         "foreign_intent": [
+          "transactional"
+         ],
+         "last_updated_time": "2026-04-29 17:18:56 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 2,
+         "rank_absolute": 4,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development of an effective indoor\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Overholt%20Heating%20offers%20indoor%20air,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 15.910277366638184,
+         "estimated_paid_traffic_cost": 259.4966125488281,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 4,
+          "is_new": false,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 116,
+          "main_domain_rank": 97
+         }
+        },
+        "check_url": "https://www.google.com/search?q=overholt%20heat%20and%20air&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "organic"
+        ],
+        "se_results_count": 93,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-06 23:33:42 +00:00",
+        "previous_updated_time": "2026-08-11 11:51:50 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "sensi predict",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-22 14:04:18 +00:00",
+         "competition": 0.3499999940395355,
+         "competition_level": "MEDIUM",
+         "cpc": 0.5600000023841858,
+         "search_volume": 40,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10108
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 40
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 30
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 30
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 150,
+          "quarterly": 0,
+          "yearly": 25
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=sensi%20predict&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "video",
+          "related_searches",
+          "images"
+         ],
+         "se_results_count": 106,
+         "last_updated_time": "2026-10-01 23:18:15 +00:00",
+         "previous_updated_time": "2026-08-14 12:55:31 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 84.9000015258789,
+         "dofollow": 56.599998474121094,
+         "referring_pages": 74,
+         "referring_domains": 43.400001525878906,
+         "referring_main_domains": 40.900001525878906,
+         "rank": 30.899999618530273,
+         "main_domain_rank": 445.79998779296875,
+         "last_updated_time": "2026-10-01 23:18:16 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "informational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-30 03:02:19 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 13,
+         "rank_absolute": 17,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Sensi Predict | - heating",
+         "url": "https://www.overholtheating.com/sensipredict/",
+         "breadcrumb": "https://www.overholtheating.com \u203a sensipredict",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "Sensi Predict constantly compares your HVAC's health reviewing data and your system's standards. Looking for unforeseen or undetected malfunctions, Predict\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Sensi Predict constantly compares your HVAC's health reviewing data"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/sensipredict/#:~:text=Sensi%20Predict%20constantly%20compares%20your,the%20need%20for%20filter%20replacement."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/sensipredict/",
+         "etv": 0.11113400757312775,
+         "estimated_paid_traffic_cost": 0.062235042452812195,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": null,
+         "rank_info": {
+          "page_rank": 0,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=sensi%20predict&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "video",
+         "related_searches",
+         "images"
+        ],
+        "se_results_count": 106,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-01 23:18:15 +00:00",
+        "previous_updated_time": "2026-08-14 12:55:31 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "holt heating and air",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-22 22:43:07 +00:00",
+         "competition": 0.27000001072883606,
+         "competition_level": "LOW",
+         "cpc": 40.310001373291016,
+         "search_volume": 50,
+         "low_top_of_page_bid": 8.449999809265137,
+         "high_top_of_page_bid": 33.25,
+         "categories": [
+          10004,
+          10281,
+          11117,
+          11238,
+          12508,
+          13464
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 70
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 20
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 30
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -50,
+          "quarterly": -50,
+          "yearly": -50
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=holt%20heating%20and%20air&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 104,
+         "last_updated_time": "2026-09-28 07:31:21 +00:00",
+         "previous_updated_time": "2026-07-29 00:18:22 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 110.5,
+         "dofollow": 61.70000076293945,
+         "referring_pages": 106.5999984741211,
+         "referring_domains": 46.599998474121094,
+         "referring_main_domains": 34.599998474121094,
+         "rank": 59.400001525878906,
+         "main_domain_rank": 379.29998779296875,
+         "last_updated_time": "2026-09-28 07:31:21 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-27 20:44:05 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 25,
+         "rank_absolute": 32,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "INDOOR AIR QUALITY. Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=INDOOR%20AIR%20QUALITY,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.13680694997310638,
+         "estimated_paid_traffic_cost": 5.514688491821289,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 26,
+          "is_new": false,
+          "is_up": false,
+          "is_down": true
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=holt%20heating%20and%20air&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 104,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-09-28 07:31:21 +00:00",
+        "previous_updated_time": "2026-07-29 00:18:22 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "overlake heating and air conditioning",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-14 07:26:43 +00:00",
+         "competition": 0.1899999976158142,
+         "competition_level": "LOW",
+         "cpc": 24.670000076293945,
+         "search_volume": 480,
+         "low_top_of_page_bid": 4.980000019073486,
+         "high_top_of_page_bid": 17.170000076293945,
+         "categories": [
+          10004,
+          10282,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 390
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 590
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 590
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 390
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 480
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 390
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": 0,
+          "yearly": -75
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": "overlake heating & air conditioning",
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=overlake%20heating%20and%20air%20conditioning&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "organic",
+          "people_also_ask",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews",
+          "third_party_reviews"
+         ],
+         "se_results_count": 108,
+         "last_updated_time": "2026-09-22 21:28:14 +00:00",
+         "previous_updated_time": "2026-07-18 15:39:29 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 13.699999809265137,
+         "dofollow": 3.200000047683716,
+         "referring_pages": 12,
+         "referring_domains": 5.400000095367432,
+         "referring_main_domains": 5.300000190734863,
+         "rank": 24.899999618530273,
+         "main_domain_rank": 615.5999755859375,
+         "last_updated_time": "2026-09-22 21:29:38 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "commercial",
+         "foreign_intent": [
+          "informational",
+          "navigational"
+         ],
+         "last_updated_time": "2026-04-29 17:44:09 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 34,
+         "rank_absolute": 38,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development of an effective indoor\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Overholt%20Heating%20offers%20indoor%20air,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.016271032392978668,
+         "estimated_paid_traffic_cost": 0.4014063775539398,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=overlake%20heating%20and%20air%20conditioning&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "organic",
+         "people_also_ask",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews",
+         "third_party_reviews"
+        ],
+        "se_results_count": 108,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-09-22 21:28:14 +00:00",
+        "previous_updated_time": "2026-07-18 15:39:29 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "overcashier and horst",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-10 06:06:57 +00:00",
+         "competition": 0.18000000715255737,
+         "competition_level": "LOW",
+         "cpc": 7.170000076293945,
+         "search_volume": 320,
+         "low_top_of_page_bid": 2.2699999809265137,
+         "high_top_of_page_bid": 9.09000015258789,
+         "categories": [
+          10008
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 390
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 320
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 320
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": 23,
+          "yearly": 52
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=overcashier%20and%20horst&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "images",
+          "people_also_ask",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 88,
+         "last_updated_time": "2026-12-01 16:00:38 +00:00",
+         "previous_updated_time": "2026-09-08 23:30:43 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 1333.199951171875,
+         "dofollow": 465.3999938964844,
+         "referring_pages": 466.70001220703125,
+         "referring_domains": 3,
+         "referring_main_domains": 2.200000047683716,
+         "rank": 39.5,
+         "main_domain_rank": 555,
+         "last_updated_time": "2026-12-01 16:00:58 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 17:45:29 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 35,
+         "rank_absolute": 39,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development of an effective indoor\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Overholt%20Heating%20offers%20indoor%20air,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.256119042634964,
+         "estimated_paid_traffic_cost": 1.8363735675811768,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 59,
+          "is_new": false,
+          "is_up": true,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=overcashier%20and%20horst&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "images",
+         "people_also_ask",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 88,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-01 16:00:38 +00:00",
+        "previous_updated_time": "2026-09-08 23:30:43 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "overholt moorman electric",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-13 03:39:39 +00:00",
+         "competition": 0,
+         "competition_level": "LOW",
+         "cpc": null,
+         "search_volume": 50,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10004,
+          13804
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 40
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 90
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": 0,
+          "yearly": -25
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=overholt%20moorman%20electric&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 167,
+         "last_updated_time": "2026-09-27 02:22:10 +00:00",
+         "previous_updated_time": "2026-07-27 08:24:01 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 0.4000000059604645,
+         "dofollow": 0.10000000149011612,
+         "referring_pages": 0.4000000059604645,
+         "referring_domains": 0.4000000059604645,
+         "referring_main_domains": 0.30000001192092896,
+         "rank": 7.800000190734863,
+         "main_domain_rank": 470.29998779296875,
+         "last_updated_time": "2026-09-27 02:22:10 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "transactional",
+         "foreign_intent": [
+          "navigational"
+         ],
+         "last_updated_time": "2026-04-29 17:52:07 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 35,
+         "rank_absolute": 36,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "With over 50 years of experience, Overholt Heating quickly diagnoses your heating problem\u2014or installs new equipment that delivers high-efficiency performance\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating quickly diagnoses your heating problem"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=With%20over%2050%20years%20of,for%20many%20winters%20to%20come."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.0646827220916748,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 33,
+          "is_new": false,
+          "is_up": false,
+          "is_down": true
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=overholt%20moorman%20electric&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 167,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-09-27 02:22:10 +00:00",
+        "previous_updated_time": "2026-07-27 08:24:01 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "barberton heating and cooling",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-11 16:30:37 +00:00",
+         "competition": 0.6499999761581421,
+         "competition_level": "MEDIUM",
+         "cpc": 43.63999938964844,
+         "search_volume": 40,
+         "low_top_of_page_bid": 7.720000267028809,
+         "high_top_of_page_bid": 44.04999923706055,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 10
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 70
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 40
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 0,
+          "quarterly": -20,
+          "yearly": -20
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=barberton%20heating%20and%20cooling&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 109,
+         "last_updated_time": "2026-10-04 23:58:05 +00:00",
+         "previous_updated_time": "2026-08-17 17:50:20 +00:00"
+        },
+        "avg_backlinks_info": null,
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 02:13:05 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 38,
+         "rank_absolute": 42,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development of an effective indoor\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Overholt%20Heating%20offers%20indoor%20air,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.04413985833525658,
+         "estimated_paid_traffic_cost": 1.9262633323669434,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=barberton%20heating%20and%20cooling&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 109,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-04 23:58:05 +00:00",
+        "previous_updated_time": "2026-08-17 17:50:20 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "overcashier & horst",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-23 07:25:32 +00:00",
+         "competition": 0.05999999865889549,
+         "competition_level": "LOW",
+         "cpc": 11.25,
+         "search_volume": 320,
+         "low_top_of_page_bid": 2.450000047683716,
+         "high_top_of_page_bid": 10.210000038146973,
+         "categories": [
+          10008
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 390
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 320
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 320
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 210
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 23,
+          "quarterly": 52,
+          "yearly": 52
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=overcashier%20%26%20horst&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 78,
+         "last_updated_time": "2026-12-01 16:14:51 +00:00",
+         "previous_updated_time": "2026-07-04 19:21:05 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 1333.199951171875,
+         "dofollow": 465.3999938964844,
+         "referring_pages": 466.70001220703125,
+         "referring_domains": 3,
+         "referring_main_domains": 2.200000047683716,
+         "rank": 39.5,
+         "main_domain_rank": 555,
+         "last_updated_time": "2026-12-01 16:14:52 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 16:56:35 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 40,
+         "rank_absolute": 41,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[10]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Overholt Heating offers indoor air quality services \u2014 including maintenance of existing units, installation of new units, and development of an effective indoor\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "Overholt Heating offers indoor air quality services"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Overholt%20Heating%20offers%20indoor%20air,the%20weather%20is%20like%20outside."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.1448410153388977,
+         "estimated_paid_traffic_cost": 1.629461407661438,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=overcashier%20%26%20horst&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 78,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-01 16:14:51 +00:00",
+        "previous_updated_time": "2026-07-04 19:21:05 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "orrville plumbing and heating",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-12 21:43:45 +00:00",
+         "competition": 0.09000000357627869,
+         "competition_level": "LOW",
+         "cpc": 12.380000114440918,
+         "search_volume": 260,
+         "low_top_of_page_bid": 2.809999942779541,
+         "high_top_of_page_bid": 12.170000076293945,
+         "categories": [
+          10004,
+          10282,
+          13462
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 480
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 260
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 210
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 170
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 50,
+          "quarterly": 85,
+          "yearly": 243
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=orrville%20plumbing%20and%20heating&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 42,
+         "last_updated_time": "2026-12-04 07:52:58 +00:00",
+         "previous_updated_time": "2026-09-13 02:46:25 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 0.4000000059604645,
+         "dofollow": 0.4000000059604645,
+         "referring_pages": 0.4000000059604645,
+         "referring_domains": 0.4000000059604645,
+         "referring_main_domains": 0.30000001192092896,
+         "rank": 15.600000381469727,
+         "main_domain_rank": 565.7999877929688,
+         "last_updated_time": "2026-12-04 07:52:59 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 17:23:16 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 43,
+         "rank_absolute": 45,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Ignoring a small plumbing issue now can lead to expensive, intrusive repairs later. Remember the last time that \u201clittle water heater leak\u201d brought your whole\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "plumbing"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Ignoring%20a%20small%20plumbing%20issue,whole%20house%20to%20a%20standstill%3F"
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.10396800935268402,
+         "estimated_paid_traffic_cost": 1.2871239185333252,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=orrville%20plumbing%20and%20heating&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 42,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-04 07:52:58 +00:00",
+        "previous_updated_time": "2026-09-13 02:46:25 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "byesville heating and cooling",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-17 16:40:34 +00:00",
+         "competition": 0.4099999964237213,
+         "competition_level": "MEDIUM",
+         "cpc": 14.920000076293945,
+         "search_volume": 40,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 30
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 30
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -25,
+          "quarterly": -40,
+          "yearly": -57
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 7,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=byesville%20heating%20and%20cooling&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews"
+         ],
+         "se_results_count": 114,
+         "last_updated_time": "2026-10-04 17:37:24 +00:00",
+         "previous_updated_time": "2026-08-17 12:22:08 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 104.4000015258789,
+         "dofollow": 35.20000076293945,
+         "referring_pages": 47.79999923706055,
+         "referring_domains": 11.800000190734863,
+         "referring_main_domains": 11.5,
+         "rank": 86.30000305175781,
+         "main_domain_rank": 534.2999877929688,
+         "last_updated_time": "2026-10-04 17:37:25 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-25 13:27:28 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 47,
+         "rank_absolute": 53,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "We do more than a regular tune up. Our expert service technicians perform cleaning, lubrication, refrigerant check, carbon monoxide testing, drain clearing, and\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=We%20do%20more%20than%20a,more%20efficient%20and%20lasts%20longer."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.025271816179156303,
+         "estimated_paid_traffic_cost": 0.37705549597740173,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=byesville%20heating%20and%20cooling&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews"
+        ],
+        "se_results_count": 114,
+        "keyword_difficulty": 7,
+        "is_lost": false,
+        "last_updated_time": "2026-10-04 17:37:24 +00:00",
+        "previous_updated_time": "2026-08-17 12:22:08 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "ober and sons",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-13 23:33:56 +00:00",
+         "competition": 0.05000000074505806,
+         "competition_level": "LOW",
+         "cpc": null,
+         "search_volume": 170,
+         "low_top_of_page_bid": 9.180000305175781,
+         "high_top_of_page_bid": 12.970000267028809,
+         "categories": [
+          10008
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 170
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 110
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 170
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -35,
+          "quarterly": -35,
+          "yearly": -21
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=ober%20and%20sons&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 74,
+         "last_updated_time": "2026-12-05 15:44:05 +00:00",
+         "previous_updated_time": "2026-09-13 03:02:11 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 33.29999923706055,
+         "dofollow": 12.5,
+         "referring_pages": 28.899999618530273,
+         "referring_domains": 17.299999237060547,
+         "referring_main_domains": 16,
+         "rank": 19.200000762939453,
+         "main_domain_rank": 404.20001220703125,
+         "last_updated_time": "2026-12-05 15:44:06 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-29 17:51:47 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 48,
+         "rank_absolute": 52,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[8]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Ignoring a small plumbing issue now can lead to expensive, intrusive repairs later. Remember the last time that \u201clittle water heater leak\u201d brought your whole\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Ignoring%20a%20small%20plumbing%20issue,whole%20house%20to%20a%20standstill%3F"
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.03564178943634033,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": 54,
+          "is_new": false,
+          "is_up": true,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=ober%20and%20sons&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 74,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-05 15:44:05 +00:00",
+        "previous_updated_time": "2026-09-13 03:02:11 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "hvac jackson ohio",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-12 07:46:47 +00:00",
+         "competition": 0.9700000286102295,
+         "competition_level": "HIGH",
+         "cpc": 7.550000190734863,
+         "search_volume": 30,
+         "low_top_of_page_bid": 9.1899995803833,
+         "high_top_of_page_bid": 31.15999984741211,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 40
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 30
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -33,
+          "quarterly": 0,
+          "yearly": -33
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=hvac%20jackson%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 93,
+         "last_updated_time": "2026-10-03 09:49:44 +00:00",
+         "previous_updated_time": "2026-08-15 23:12:42 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 302.20001220703125,
+         "dofollow": 179.10000610351562,
+         "referring_pages": 183.10000610351562,
+         "referring_domains": 5.699999809265137,
+         "referring_main_domains": 5.599999904632568,
+         "rank": 32.79999923706055,
+         "main_domain_rank": 437.79998779296875,
+         "last_updated_time": "2026-10-03 09:49:45 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-27 22:59:06 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 55,
+         "rank_absolute": 65,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "AC breakdowns seem to show up at the worst times: during a record-breaking heat wave or when guests arrive. Masters of troubleshooting, Overholt Heating\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=AC%20breakdowns%20seem%20to%20show,ways%20to%20keep%20you%20cool."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.020295169204473495,
+         "estimated_paid_traffic_cost": 0.1532285213470459,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=hvac%20jackson%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 93,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-03 09:49:44 +00:00",
+        "previous_updated_time": "2026-08-15 23:12:42 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "heating and cooling byesville ohio",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-11-20 08:34:44 +00:00",
+         "competition": 0.4099999964237213,
+         "competition_level": "MEDIUM",
+         "cpc": 14.920000076293945,
+         "search_volume": 40,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 30
+          },
+          {
+           "year": 2025,
+           "month": 11,
+           "search_volume": 30
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -25,
+          "quarterly": -40,
+          "yearly": -57
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=heating%20and%20cooling%20byesville%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 123,
+         "last_updated_time": "2026-10-03 15:48:26 +00:00",
+         "previous_updated_time": "2026-08-16 04:14:46 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 23.600000381469727,
+         "dofollow": 20.600000381469727,
+         "referring_pages": 23.5,
+         "referring_domains": 21.5,
+         "referring_main_domains": 20.799999237060547,
+         "rank": 35.20000076293945,
+         "main_domain_rank": 490.70001220703125,
+         "last_updated_time": "2026-10-03 15:48:26 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": [
+          "commercial"
+         ],
+         "last_updated_time": "2026-04-27 23:02:30 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 59,
+         "rank_absolute": 70,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "AC breakdowns seem to show up at the worst times: during a record-breaking heat wave or when guests arrive. Masters of troubleshooting, Overholt Heating ... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": [
+          "heat",
+          "Heating"
+         ],
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=AC%20breakdowns%20seem%20to%20show,ways%20to%20keep%20you%20cool."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.03035200759768486,
+         "estimated_paid_traffic_cost": 0.45285195112228394,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=heating%20and%20cooling%20byesville%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 123,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-03 15:48:26 +00:00",
+        "previous_updated_time": "2026-08-16 04:14:46 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "hvac riverhead",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-10 14:29:22 +00:00",
+         "competition": 0.07000000029802322,
+         "competition_level": "LOW",
+         "cpc": null,
+         "search_volume": 90,
+         "low_top_of_page_bid": 12.770000457763672,
+         "high_top_of_page_bid": 116.58999633789062,
+         "categories": [
+          10004,
+          10009,
+          10282,
+          10418,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 320
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 10
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 210
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 260
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 1500,
+          "quarterly": 3100,
+          "yearly": -33
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=hvac%20riverhead&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "ai_overview",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 54,
+         "last_updated_time": "2026-12-09 17:54:14 +00:00",
+         "previous_updated_time": null
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 3.200000047683716,
+         "dofollow": 1.100000023841858,
+         "referring_pages": 3,
+         "referring_domains": 1.399999976158142,
+         "referring_main_domains": 1.399999976158142,
+         "rank": 17.600000381469727,
+         "main_domain_rank": 430.5,
+         "last_updated_time": "2026-12-09 17:54:15 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": [
+          "transactional"
+         ],
+         "last_updated_time": "2026-11-07 12:06:43 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 60,
+         "rank_absolute": 66,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[10]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "AC breakdowns seem to show up at the worst times: during a record-breaking heat wave or when guests arrive. Masters of troubleshooting, Overholt Heating\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=AC%20breakdowns%20seem%20to%20show,ways%20to%20keep%20you%20cool."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.06666430830955505,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 116,
+          "main_domain_rank": 97
+         }
+        },
+        "check_url": "https://www.google.com/search?q=hvac%20riverhead&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "ai_overview",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 54,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-12-09 17:54:14 +00:00",
+        "previous_updated_time": null
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "reliable heating and cooling massillon ohio",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-14 17:59:00 +00:00",
+         "competition": 0.5600000023841858,
+         "competition_level": "MEDIUM",
+         "cpc": null,
+         "search_volume": 30,
+         "low_top_of_page_bid": 2.809999942779541,
+         "high_top_of_page_bid": 10.430000305175781,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 10
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 10
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 70
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 50
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -67,
+          "quarterly": -67,
+          "yearly": -80
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=reliable%20heating%20and%20cooling%20massillon%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "organic",
+          "people_also_ask",
+          "related_searches",
+          "knowledge_graph",
+          "google_reviews",
+          "third_party_reviews"
+         ],
+         "se_results_count": 94,
+         "last_updated_time": "2026-10-02 05:32:08 +00:00",
+         "previous_updated_time": "2026-05-14 10:46:28 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 27.700000762939453,
+         "dofollow": 22.100000381469727,
+         "referring_pages": 27.700000762939453,
+         "referring_domains": 25.200000762939453,
+         "referring_main_domains": 24.899999618530273,
+         "rank": 16.100000381469727,
+         "main_domain_rank": 553,
+         "last_updated_time": "2026-10-02 05:32:10 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "commercial",
+         "foreign_intent": null,
+         "last_updated_time": "2026-04-28 22:19:10 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 60,
+         "rank_absolute": 67,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "We do more than a regular tune up. Our expert service technicians perform cleaning, lubrication, refrigerant check, carbon monoxide testing, drain clearing, and\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=We%20do%20more%20than%20a,more%20efficient%20and%20lasts%20longer."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.007847200147807598,
+         "estimated_paid_traffic_cost": null,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=reliable%20heating%20and%20cooling%20massillon%20ohio&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "organic",
+         "people_also_ask",
+         "related_searches",
+         "knowledge_graph",
+         "google_reviews",
+         "third_party_reviews"
+        ],
+        "se_results_count": 94,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-02 05:32:08 +00:00",
+        "previous_updated_time": "2026-05-14 10:46:28 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "hvac huber heights",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-10 01:10:46 +00:00",
+         "competition": 0.9200000166893005,
+         "competition_level": "HIGH",
+         "cpc": 45,
+         "search_volume": 40,
+         "low_top_of_page_bid": 35.06999969482422,
+         "high_top_of_page_bid": 73.75,
+         "categories": [
+          10004,
+          10282,
+          11147,
+          11284
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 20
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 30
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 10
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 40
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 40
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": -71,
+          "quarterly": 0,
+          "yearly": 0
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 0,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=hvac%20huber%20heights&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "organic",
+          "people_also_ask",
+          "related_searches"
+         ],
+         "se_results_count": 110,
+         "last_updated_time": "2026-10-03 09:50:25 +00:00",
+         "previous_updated_time": "2026-08-15 23:29:20 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 21.100000381469727,
+         "dofollow": 18.700000762939453,
+         "referring_pages": 20.700000762939453,
+         "referring_domains": 3.299999952316284,
+         "referring_main_domains": 3.200000047683716,
+         "rank": 39.79999923706055,
+         "main_domain_rank": 438.8999938964844,
+         "last_updated_time": "2026-10-03 09:50:25 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "navigational",
+         "foreign_intent": null,
+         "last_updated_time": "2026-05-03 10:21:49 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 68,
+         "rank_absolute": 78,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": null,
+         "description": "AC breakdowns seem to show up at the worst times: during a record-breaking heat wave or when guests arrive. Masters of troubleshooting, Overholt Heating\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=AC%20breakdowns%20seem%20to%20show,ways%20to%20keep%20you%20cool."
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.01576700247824192,
+         "estimated_paid_traffic_cost": 0.7095150947570801,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 99,
+          "main_domain_rank": 93
+         }
+        },
+        "check_url": "https://www.google.com/search?q=hvac%20huber%20heights&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "organic",
+         "people_also_ask",
+         "related_searches"
+        ],
+        "se_results_count": 110,
+        "keyword_difficulty": 0,
+        "is_lost": false,
+        "last_updated_time": "2026-10-03 09:50:25 +00:00",
+        "previous_updated_time": "2026-08-15 23:29:20 +00:00"
+       }
+      },
+      {
+       "se_type": "google",
+       "keyword_data": {
+        "se_type": "google",
+        "keyword": "hvac london",
+        "location_code": 2840,
+        "language_code": "en",
+        "keyword_info": {
+         "se_type": "google",
+         "last_updated_time": "2026-12-12 08:48:23 +00:00",
+         "competition": 0.05000000074505806,
+         "competition_level": "LOW",
+         "cpc": 0.03999999910593033,
+         "search_volume": 90,
+         "low_top_of_page_bid": null,
+         "high_top_of_page_bid": null,
+         "categories": [
+          10004,
+          10282,
+          11284,
+          12582
+         ],
+         "monthly_searches": [
+          {
+           "year": 2026,
+           "month": 11,
+           "search_volume": 70
+          },
+          {
+           "year": 2026,
+           "month": 10,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 9,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 8,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 7,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 6,
+           "search_volume": 210
+          },
+          {
+           "year": 2026,
+           "month": 5,
+           "search_volume": 140
+          },
+          {
+           "year": 2026,
+           "month": 4,
+           "search_volume": 110
+          },
+          {
+           "year": 2026,
+           "month": 3,
+           "search_volume": 50
+          },
+          {
+           "year": 2026,
+           "month": 2,
+           "search_volume": 90
+          },
+          {
+           "year": 2026,
+           "month": 1,
+           "search_volume": 50
+          },
+          {
+           "year": 2025,
+           "month": 12,
+           "search_volume": 40
+          }
+         ],
+         "search_volume_trend": {
+          "monthly": 40,
+          "quarterly": -36,
+          "yearly": -59
+         }
+        },
+        "keyword_info_normalized_with_bing": null,
+        "keyword_info_normalized_with_clickstream": null,
+        "clickstream_keyword_info": null,
+        "keyword_properties": {
+         "se_type": "google",
+         "core_keyword": null,
+         "synonym_clustering_algorithm": "keyword_metrics",
+         "keyword_difficulty": 4,
+         "detected_language": "en",
+         "is_another_language": false
+        },
+        "serp_info": {
+         "se_type": "google",
+         "check_url": "https://www.google.com/search?q=hvac%20london&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+         "serp_item_types": [
+          "local_pack",
+          "ai_overview",
+          "people_also_ask",
+          "organic"
+         ],
+         "se_results_count": 45,
+         "last_updated_time": "2026-12-09 17:54:34 +00:00",
+         "previous_updated_time": "2026-09-20 01:13:06 +00:00"
+        },
+        "avg_backlinks_info": {
+         "se_type": "google",
+         "backlinks": 62.099998474121094,
+         "dofollow": 38.29999923706055,
+         "referring_pages": 54,
+         "referring_domains": 39.099998474121094,
+         "referring_main_domains": 36.599998474121094,
+         "rank": 80.80000305175781,
+         "main_domain_rank": 236,
+         "last_updated_time": "2026-12-09 17:54:35 +00:00"
+        },
+        "search_intent_info": {
+         "se_type": "google",
+         "main_intent": "commercial",
+         "foreign_intent": [
+          "navigational"
+         ],
+         "last_updated_time": "2026-04-28 07:04:07 +00:00"
+        }
+       },
+       "ranked_serp_element": {
+        "se_type": "google",
+        "serp_item": {
+         "se_type": "google",
+         "type": "organic",
+         "rank_group": 72,
+         "rank_absolute": 77,
+         "position": "left",
+         "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]",
+         "domain": "www.overholtheating.com",
+         "title": "Overholt Heating & Air Conditioning",
+         "url": "https://www.overholtheating.com/",
+         "breadcrumb": "https://www.overholtheating.com",
+         "website_name": "overholtheating.com",
+         "is_image": false,
+         "is_video": false,
+         "is_featured_snippet": false,
+         "is_malicious": false,
+         "checks": [
+          "from_web"
+         ],
+         "description": "Ignoring a small plumbing issue now can lead to expensive, intrusive repairs later. Remember the last time that \u201clittle water heater leak\u201d brought your whole\u00a0... Read more",
+         "pre_snippet": null,
+         "extended_snippet": null,
+         "amp_version": false,
+         "rating": null,
+         "highlighted": null,
+         "links": [
+          {
+           "type": "link_element",
+           "title": "Read more",
+           "description": null,
+           "url": "https://www.overholtheating.com/#:~:text=Ignoring%20a%20small%20plumbing%20issue,whole%20house%20to%20a%20standstill%3F"
+          }
+         ],
+         "about_this_result": null,
+         "main_domain": "overholtheating.com",
+         "relative_url": "/",
+         "etv": 0.035576511174440384,
+         "estimated_paid_traffic_cost": 0.0014230605447664857,
+         "clickstream_etv": null,
+         "rank_changes": {
+          "previous_rank_absolute": null,
+          "is_new": true,
+          "is_up": false,
+          "is_down": false
+         },
+         "backlinks_info": {
+          "referring_domains": 11,
+          "referring_main_domains": 11,
+          "referring_pages": 14,
+          "dofollow": 4,
+          "backlinks": 16,
+          "time_update": "2026-12-12 00:53:13 +00:00"
+         },
+         "rank_info": {
+          "page_rank": 116,
+          "main_domain_rank": 97
+         }
+        },
+        "check_url": "https://www.google.com/search?q=hvac%20london&hl=en&gl=US&ie=UTF-8&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+        "serp_item_types": [
+         "local_pack",
+         "ai_overview",
+         "people_also_ask",
+         "organic"
+        ],
+        "se_results_count": 45,
+        "keyword_difficulty": 4,
+        "is_lost": false,
+        "last_updated_time": "2026-12-09 17:54:34 +00:00",
+        "previous_updated_time": "2026-09-20 01:13:06 +00:00"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "2.2053 sec.",
+ "cost": 0.005841,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181922-1481-0612-0000-0fc152c2da99",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "2.1998 sec.",
+   "cost": 0.005841,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "perplexity",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "perplexity",
+    "user_prompt": "Who is the best HVAC company in Willoughby, Ohio?",
+    "model_name": "sonar",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "sonar",
+     "input_tokens": 20,
+     "output_tokens": 221,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.005241,
+     "datetime": "2026-12-18 19:22:54 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "**Anderson HVAC, Plumbing & Electrical** appears to be the strongest overall choice near Willoughby. It has a 4.9-star Google rating from more than 4,000 reviews and received the highest local score in the available comparison.[1][2]\n\nFor a company **based in Willoughby**, consider:\n\n- **Overholt Heating & Air Conditioning** \u2014 4.9 stars from roughly 160\u2013230 reviews, with a Willoughby address.[8][9]\n- **Tom Schaefer Plumbing, Heating & Cooling** \u2014 4.9 stars from 411 reviews and based in Willoughby.[2]\n- **W.F. Hann & Sons** \u2014 serves Willoughby and has operated in Northeast Ohio since 1907.[3]\n\n**Recommendation:** Get quotes from Anderson and Overholt, then compare the written diagnosis, equipment warranty, labor warranty, permit details, and total installed cost. Ratings can change, and the best choice may depend on whether you need emergency repair, replacement, or routine maintenance.",
+         "annotations": [
+          {
+           "title": "27 Best Plumbers in Willoughby, OH (Dec 2026) | 5 Star",
+           "url": "https://www.5starhomeservicepros.com/plumbing/oh/willoughby/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "21 Best HVAC companies in Eastlake, OH (Dec 2026) | 5 Star",
+           "url": "https://www.5starhomeservicepros.com/hvac/oh/eastlake/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Heating, Cooling & Plumbing Services in Willoughby, OH",
+           "url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Top 10 Best Heating and air conditioning pros in Willoughby, OH",
+           "url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Top-Rated Air Conditioning Services Experts in Willoughby, OH",
+           "url": "https://www.homeadvisor.com/c.Air-Conditioning.Willoughby.OH.-12002.html",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor",
+           "url": "https://www.homeadvisor.com/c.Heating-Furnace-Systems.Willoughby.OH.-12040.html",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Best 30 Heating Contractors Specialties in Willoughby, OH with Reviews | The Real Yellow Pages\u00ae",
+           "url": "https://www.yellowpages.com/willoughby-oh/heating-contractors-specialties",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Overholt Heating & Air Conditioning: HVAC company in Willoughby, OH | 5 Star Home Service Pros",
+           "url": "https://www.5starhomeservicepros.com/pro/overholt-heating-and-air-conditioning-willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Top Heating & Air Conditioning/HVAC Companies in Willoughby, OH | Birdeye",
+           "url": "https://reviews.birdeye.com/d/heating-air-conditioning-hvac/willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "HVAC contractors near Willoughby, OH",
+           "url": "https://www.thumbtack.com/oh/willoughby/hvac-contractors",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": null,
+     "search_results": [
+      {
+       "title": "27 Best Plumbers in Willoughby, OH (Dec 2026) | 5 Star",
+       "url": "https://www.5starhomeservicepros.com/plumbing/oh/willoughby/",
+       "date": "2026-12-18 00:00:00 +00:00",
+       "snippet": "27 Best Plumbers in Willoughby, OH (Dec 2026) | 5 Star\n# Best plumbers in Willoughby, OH\n...\nWe ranked 27 plumbers within 16 miles of Willoughby that clear our bar (4.5\u2605+, 20+ reviews, score 60+).\n...\nThe highest-scoring plumber in and near Willoughby is Anderson HVAC, Plumbing & Electrical (score 9..."
+      },
+      {
+       "title": "21 Best HVAC companies in Eastlake, OH (Dec 2026) | 5 Star",
+       "url": "https://www.5starhomeservicepros.com/hvac/oh/eastlake/",
+       "date": "2026-12-13 00:00:00 +00:00",
+       "snippet": "# Best HVAC companies in Eastlake, OH\n...\nThe highest-scoring HVAC company in and near Eastlake is Anderson HVAC, Plumbing & Electrical (score 90, 4.9 stars from 4,382 Google reviews).\n...\nGorjanc Home Services provides residential heating, cooling, plumbing, and electrical service in Cleveland and ..."
+      },
+      {
+       "title": "Heating, Cooling & Plumbing Services in Willoughby, OH",
+       "url": "https://wfhann.com/service-area/willoughby-oh/",
+       "date": "2026-12-16 00:00:00 +00:00",
+       "snippet": "Local HVAC & Plumbing Company in Willoughby, OH\n...\nContact the professionals at W.F. Hann & Sons to handle any HVAC or plumbing problems you have in Cleveland, OH, or the surrounding areas.\n...\n# Heating, Cooling & Plumbing Services in Willoughby, OH\nWhen you need a professional plumbing and HVAC c..."
+      },
+      {
+       "title": "Top 10 Best Heating and air conditioning pros in Willoughby, OH",
+       "url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm",
+       "date": "2026-10-20 00:00:00 +00:00",
+       "snippet": "Top 10 Best Heating and air conditioning pros in Willoughby, OH | Angi\n...\n2. Find Pros Near You\n3. Heating and Air Conditioning Service Pros\n...\nWe are a family ran and owned business that covers the Central and Northeastern parts of Ohio.\n...\n#### State Heating & AC\n4.13(\n15\n)\n\u2022** Approved Pro\n......"
+      },
+      {
+       "title": "Top-Rated Air Conditioning Services Experts in Willoughby, OH",
+       "url": "https://www.homeadvisor.com/c.Air-Conditioning.Willoughby.OH.-12002.html",
+       "date": "2026-10-30 00:00:00 +00:00",
+       "snippet": "Top-Rated Air Conditioning Services Experts in Willoughby, OH | HomeAdvisor\n1. Home\n...\n3. Willoughby\n4. Air Conditioning Services\n# Get matched with top air conditioning pros in Willoughby, OH\n...\nCompare quotes and choose the best pro for the job.\n## Top-Rated Air conditioning pros in Willoughby -..."
+      },
+      {
+       "title": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor",
+       "url": "https://www.homeadvisor.com/c.Heating-Furnace-Systems.Willoughby.OH.-12040.html",
+       "date": "2026-12-18 00:00:00 +00:00",
+       "snippet": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor\n...\nCompare quotes and choose the best pro for the job.\n## Top-Rated Furnace / forced air heating system install or replace pros in Willoughby - Updated Dec 2026\nShowing 1-10 of 251\nK & K Heati..."
+      },
+      {
+       "title": "Best 30 Heating Contractors Specialties in Willoughby, OH with Reviews | The Real Yellow Pages\u00ae",
+       "url": "https://www.yellowpages.com/willoughby-oh/heating-contractors-specialties",
+       "date": "2025-04-16 00:00:00 +00:00",
+       "snippet": "## 1. D & S Heating and Cooling\n**13 Years**\n**11 Years**with\nFrom Business: D&S Heating and Cooling Enterprises, Inc. is an HVAC Contractor in Mentor, Ohio and surrounding areas.\n...\n## 2. Mighty Ducts\n**31 Years**\nServing theWilloughby Area\n...\n## 3. Great Lakes Heating And Air Conditioning\n**31 Y..."
+      },
+      {
+       "title": "Overholt Heating & Air Conditioning: HVAC company in Willoughby, OH | 5 Star Home Service Pros",
+       "url": "https://www.5starhomeservicepros.com/pro/overholt-heating-and-air-conditioning-willoughby-oh/",
+       "date": "2026-11-24 00:00:00 +00:00",
+       "snippet": "Overholt Heating & Air Conditioning: HVAC company in Willoughby, OH | 5 Star Home Service Pros\nHVAC company \u00b7 Willoughby, OH\n# Overholt Heating & Air Conditioning\n**4.9** from 162 Google reviews#22 of 35 HVAC companies near Eastlake Last updated Nov 1, 2026\n**70** SCORE\n...\nScores are calculated the..."
+      },
+      {
+       "title": "Top Heating & Air Conditioning/HVAC Companies in Willoughby, OH | Birdeye",
+       "url": "https://reviews.birdeye.com/d/heating-air-conditioning-hvac/willoughby-oh/",
+       "date": "2026-10-29 00:00:00 +00:00",
+       "snippet": "Top Heating & Air Conditioning/HVAC Companies in Willoughby, OH | Birdeye\n...\n# Best Heating & Air Conditioning/HVAC Stores in Willoughby, OH\nOpen nowFilter by\n10 businesses found\nSort:\n## 1 Overholt Heating & Air Conditioning\n4.9238 reviews\n5900 Som Center Rd Suite 12-157, 5900 Som Center Road #12,..."
+      },
+      {
+       "title": "HVAC contractors near Willoughby, OH",
+       "url": "https://www.thumbtack.com/oh/willoughby/hvac-contractors",
+       "date": "2026-09-20 00:00:00 +00:00",
+       "snippet": "The 10 Best HVAC Contractors in Willoughby, OH (with Free Estimates)\n7 near you\n## Find a HVAC contractor in your area\n7 near you\nFind a pro\n1. Thumbtack\n2. OH\n3. Willoughby\n4. Hvac Contractors\n# HVAC contractors near Willoughby, OH\n## Top pros for your project\n...\nGlobal Heating & Cooling\nGlobal He..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

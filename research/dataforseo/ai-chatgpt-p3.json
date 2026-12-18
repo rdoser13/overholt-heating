@@ -1,0 +1,613 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "17.5820 sec.",
+ "cost": 0.004,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181923-1481-0629-0000-742f87050aa6",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "17.4792 sec.",
+   "cost": 0.004,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "chat_gpt",
+    "llm_scraper",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "live",
+    "se": "chat_gpt",
+    "keyword": "I need to replace my furnace and air conditioner in Lake County, Ohio. Which HVAC contractor should I hire?",
+    "location_name": "United States",
+    "language_code": "en",
+    "force_web_search": true,
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "I need to replace my furnace and air conditioner in Lake County, Ohio. Which HVAC contractor should I hire?",
+     "location_code": 2840,
+     "language_code": "en",
+     "model": "gpt-6",
+     "check_url": "https://chatgpt.com/?prompt=I%20need%20to%20replace%20my%20furnace%20and%20air%20conditioner%20in%20Lake%20County%2C%20Ohio.%20Which%20HVAC%20contractor%20should%20I%20hire%3F&hints=search",
+     "datetime": "2026-12-18 19:23:55 +00:00",
+     "markdown": "# Best HVAC contractors for furnace and AC replacement in Lake County, Ohio\n\n**My recommendation is to get a replacement quote from Lakeshore Heating &amp; Cooling first, then compare it against Hearn Plumbing, Heating &amp; Air and DeSplinter 72 Degrees.**\n\nI wouldn't hire an HVAC company based on the lowest advertised price or a manufacturer's brand name. Replacing both your furnace and air conditioner is a significant investment, and installation quality, correct sizing, and warranty support matter enormously.\n\nHere are the three companies I'd put on your shortlist based on the local search.\n\n## My top three recommendations\n\n![Lakeshore Heating & Cooling](https://images.openai.com/static-rsc-4/gM1Adk7NEghAW9DbbsGPv8coeXUK1rvHyE8gAYZYlEXSSlNVvVkxpx3q6Uuafox0SNsVhWfNxnQ1KKZdDNjPVdPh3T2TYpXDN_8uzOHNVoiY73qxelXusGa_CCPlR9RVeMqd5nsQSxFLG8uwPdEbB0HjNAxnYO-U5FPOoAdyEUfkv0C-6F6N52jrdqDUtMmowOkvo-QeRs3BPtfvr-dM4A?purpose=preview)\n\n**1\\. Lakeshore Heating & Cooling**\n\n(My first call)\n\n- Family-owned, with HVAC roots dating to 1965.\n- Three Lake County locations: Eastlake, Mentor and Madison.\n- Trane Comfort Specialist dealer.\n- Advertises free written estimates for new systems.\n- Phone: **\\(440) 944-0072**\n\nWebsite: [mylakeshorehvac.com](https://mylakeshorehvac.com/)\\. BBB accredited, A+ rating. [www.bbb.org](https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/lakeshore-heating-cooling-0312-92056675?utm_source=chatgpt.com)[mylakeshorehvac.com](https://mylakeshorehvac.com/?utm_source=chatgpt.com)\n\n---\n\n![Hearn Plumbing, Heating & Air](https://images.openai.com/static-rsc-4/so_i5wfbwDNq1iqzIVkzbMJtQfu6hXgHyUH6ALKqPAcHE1bvOhshWLz7NKnZJ21G5VGqQidAPi3P2XoE1TCQLJ7-Q5DIF72pSeQTlFkoGyo067ONpDfV_8pC3Fbp0ggFXLYoSo1GsRMmUdVwiNuo0Ty6UTExj1FGpwUqrYqwLP4m9WaePhog13xhRt0d_dqY0Gzx4OmhLGXNs5FimWchyQ?purpose=preview)\n\n**2\\. Hearn Plumbing, Heating & Air**\n\n- Family-owned and operating since 1946.\n- Based in Madison.\n- Strong local reputation, with approximately 993 Google reviews and a reported 4.9 rating in a recent directory check.\n- Offers free estimates.\n- Phone: **\\(440) 428-3905**\n\nWebsite: [hearnph.com](https://hearnph.com/)\\. [plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com)[www.buildzoom.com](https://www.buildzoom.com/contractor/hearn-plumbing-heating-air?utm_source=chatgpt.com)[plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hearn-plumbing-heating-and-air/?utm_source=chatgpt.com)\n\n---\n\n![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)\n\n**3\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\n- Based in Mentor.\n- Installs and services furnaces and air conditioners.\n- Works with several major HVAC equipment brands.\n- Approximately 4.9 stars from 559 reviews in a recent directory check.\n- Phone: **\\(216) 228-8336**\n\nWebsite: [Verify company website before contacting](https://www.tri-denheatingandair.com/)\\. [plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJH0APQ0mvMYgRlsjecH0pNFQ&hl=en&utm_source=chatgpt.com)\n\n## Other contractors worth getting a quote from\n\nTwo additional companies I'd consider\\:\n\n- **Burrier Service Co.** \u2014 Mentor-based, locally owned, with a reported 4.8-star rating and 136 reviews. Phone: (440) 974-8155.\n- **MasterTech Heating and Air** \u2014 Smaller local Painesville contractor, with a reported 5-star rating and 108 reviews. Phone: (216) 973-0854.\n\n## Where they are located\n\n\n## What I would insist on before signing\n\nGet three written proposals and make sure each contractor provides\\:\n\n1. **Manual J load calculation** \u2014 verifies the correct furnace and AC size for your home.\n2. **Complete equipment specifications** \u2014 exact model numbers, efficiency ratings and matched equipment.\n3. **Installation details** \u2014 ductwork inspection, refrigerant lines, condensate drainage, electrical work and permits.\n4. **Written warranties** \u2014 manufacturer parts warranty and contractor labor warranty.\n5. **Total installed price** \u2014 including removal and disposal of old equipment.\n6. **References** \u2014 ideally homeowners who had both furnace and AC replaced in the last year.\n\nDon't automatically buy the highest-efficiency equipment. Make sure the additional cost makes economic sense.\n\n## Let me narrow this down to the best contractor for your home\n\nI have three questions that would help me make a more confident recommendation.\n\n**1\\. What city or township is your home in?**\n\n- [x] Mentor\n- [ ] Willoughby\n- [ ] Painesville\n- [ ] Concord Township\n- [ ] Madison\n- [ ] Eastlake\n- [ ] Willowick\n- [ ] Kirtland\n- [ ] Other Lake County location\n\n---\n\n**2\\. What type of furnace do you currently have?**\n\n- [x] Natural gas\n- [ ] Propane\n- [ ] Electric\n- [ ] Oil\n- [ ] Not sure\n\n---\n\n**3\\. What is your approximate budget for both replacements?**\n\n- [ ] Under $8,000\n- [x] $8,000\u2013$12,000\n- [ ] $12,000\u2013$16,000\n- [ ] $16,000\u2013$20,000\n- [ ] Over $20,000\n- [ ] Not sure yet\n\n---\n\n**Bonus: How old is your current system?**\n\n- [ ] Under 10 years\n- [ ] 10\u201315 years\n- [x] 15\u201320 years\n- [ ] Over 20 years\n- [ ] Not sure\n\n**Submit answers**\n\nWith those answers, I can help identify which contractor I'd hire, what equipment I'd consider, and what a reasonable installed price would be in Lake County.",
+     "search_results": [
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/lakeshore-heating-cooling-0312-92056675",
+       "domain": "www.bbb.org",
+       "title": "Lakeshore Heating & Cooling | BBB Business Profile",
+       "description": null,
+       "breadcrumb": "www.bbb.org"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.buildzoom.com/contractor/hearn-plumbing-heating-air",
+       "domain": "www.buildzoom.com",
+       "title": "Hearn Plumbing Heating & Air | Madison OH | Get a Bid | BuildZoom",
+       "description": null,
+       "breadcrumb": "www.buildzoom.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://mylakeshorehvac.com/",
+       "domain": "mylakeshorehvac.com",
+       "title": "Furnace & AC Repair & Installation in Lake County, OH | Lakeshore",
+       "description": null,
+       "breadcrumb": "mylakeshorehvac.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://mylakeshorehvac.com/plans",
+       "domain": "mylakeshorehvac.com",
+       "title": "Furnace & AC Repair & Installation in Lake County, OH",
+       "description": null,
+       "breadcrumb": "mylakeshorehvac.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/ac-installation/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Best HVAC contractors in Lake County, OH: all 14 ranked",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/hearn-plumbing-heating-and-air/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Hearn Plumbing, Heating & Air in Madison, OH",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Best HVAC contractors in Lake County, OH: all 31 ranked",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/furnace-installation/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Best HVAC contractors in Lake County, OH: all 11 ranked",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/dk-heating-and-sons/",
+       "domain": "plumbinginformationsite.com",
+       "title": "DK Heating & Sons in Perry, OH",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/heat-pump-installation/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Best HVAC contractors in Lake County, OH: all 10 ranked",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/herczog-heating-and-ac/",
+       "domain": "plumbinginformationsite.com",
+       "title": "Herczog Heating & AC Inc in Mentor-on-the-Lake, OH",
+       "description": null,
+       "breadcrumb": "plumbinginformationsite.com"
+      }
+     ],
+     "sources": [
+      {
+       "type": "chat_gpt_source",
+       "title": "mylakeshorehvac.com",
+       "snippet": null,
+       "domain": "mylakeshorehvac.com",
+       "url": "https://mylakeshorehvac.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[mylakeshorehvac.com](https://mylakeshorehvac.com/)"
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Lakeshore Heating & Cooling",
+       "snippet": null,
+       "domain": "www.bbb.org",
+       "url": "https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/lakeshore-heating-cooling-0312-92056675?utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "BBB Business Profile",
+       "publication_date": null,
+       "markdown": null
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Furnace & AC Repair & Installation in Lake County, OH",
+       "snippet": null,
+       "domain": "mylakeshorehvac.com",
+       "url": "https://mylakeshorehvac.com/?utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "Lakeshore",
+       "publication_date": null,
+       "markdown": null
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "hearnph.com",
+       "snippet": null,
+       "domain": "hearnph.com",
+       "url": "https://hearnph.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[hearnph.com](https://hearnph.com/)"
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Best HVAC contractors in Lake County, OH: all 31 ranked",
+       "snippet": null,
+       "domain": "plumbinginformationsite.com",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "PlumbingInformationSite.com",
+       "publication_date": null,
+       "markdown": null
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Hearn Plumbing Heating & Air | Madison OH | Get a Bid",
+       "snippet": null,
+       "domain": "www.buildzoom.com",
+       "url": "https://www.buildzoom.com/contractor/hearn-plumbing-heating-air?utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "BuildZoom",
+       "publication_date": null,
+       "markdown": null
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Hearn Plumbing, Heating & Air in Madison, OH",
+       "snippet": null,
+       "domain": "plumbinginformationsite.com",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/hearn-plumbing-heating-and-air/?utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "PlumbingInformationSite.com",
+       "publication_date": null,
+       "markdown": null
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "Verify company website before contacting",
+       "snippet": null,
+       "domain": "www.tri-denheatingandair.com",
+       "url": "https://www.tri-denheatingandair.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[Verify company website before contacting](https://www.tri-denheatingandair.com/)"
+      },
+      {
+       "type": "chat_gpt_source",
+       "title": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+       "snippet": "7960 Tyler Blvd, Mentor, OH 44060",
+       "domain": "www.google.com",
+       "url": "https://www.google.com/maps/place/?q=place_id%3AChIJH0APQ0mvMYgRlsjecH0pNFQ&hl=en&utm_source=chatgpt.com",
+       "thumbnail": null,
+       "source_name": "google.com",
+       "publication_date": null,
+       "markdown": null
+      }
+     ],
+     "fan_out_queries": [
+      "best HVAC contractors Lake County Ohio furnace air conditioner replacement reviews licenses warranties"
+     ],
+     "brand_entities": [
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Lakeshore Heating & Cooling",
+       "category": "local_business",
+       "markdown": "Lakeshore Heating & Cooling",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Hearn Plumbing, Heating & Air",
+       "category": "local_business",
+       "markdown": "Hearn Plumbing, Heating & Air",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "category": "local_business",
+       "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Burrier Service Co.",
+       "category": "local_business",
+       "markdown": "Burrier Service Co.",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "MasterTech Heating and Air",
+       "category": "local_business",
+       "markdown": "MasterTech Heating and Air",
+       "urls": null
+      }
+     ],
+     "se_results_count": 0,
+     "item_types": [
+      "chat_gpt_text",
+      "chat_gpt_images",
+      "chat_gpt_local_businesses"
+     ],
+     "items_count": 9,
+     "items": [
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "markdown": "# Best HVAC contractors for furnace and AC replacement in Lake County, Ohio\n\n**My recommendation is to get a replacement quote from Lakeshore Heating &amp; Cooling first, then compare it against Hearn Plumbing, Heating &amp; Air and DeSplinter 72 Degrees.**\n\nI wouldn't hire an HVAC company based on the lowest advertised price or a manufacturer's brand name. Replacing both your furnace and air conditioner is a significant investment, and installation quality, correct sizing, and warranty support matter enormously.\n\nHere are the three companies I'd put on your shortlist based on the local search.\n\n## My top three recommendations\n\n",
+       "sources": null,
+       "brand_entities": null
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "markdown": "![Lakeshore Heating & Cooling](https://images.openai.com/static-rsc-4/gM1Adk7NEghAW9DbbsGPv8coeXUK1rvHyE8gAYZYlEXSSlNVvVkxpx3q6Uuafox0SNsVhWfNxnQ1KKZdDNjPVdPh3T2TYpXDN_8uzOHNVoiY73qxelXusGa_CCPlR9RVeMqd5nsQSxFLG8uwPdEbB0HjNAxnYO-U5FPOoAdyEUfkv0C-6F6N52jrdqDUtMmowOkvo-QeRs3BPtfvr-dM4A?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://mylakeshorehvac.com/service-areas/eastlake?utm_medium=organic&utm_campaign=gbp-eastlake-oh&utm_source=chatgpt.com",
+         "alt": "Lakeshore Heating & Cooling",
+         "image_url": "https://images.openai.com/static-rsc-4/gM1Adk7NEghAW9DbbsGPv8coeXUK1rvHyE8gAYZYlEXSSlNVvVkxpx3q6Uuafox0SNsVhWfNxnQ1KKZdDNjPVdPh3T2TYpXDN_8uzOHNVoiY73qxelXusGa_CCPlR9RVeMqd5nsQSxFLG8uwPdEbB0HjNAxnYO-U5FPOoAdyEUfkv0C-6F6N52jrdqDUtMmowOkvo-QeRs3BPtfvr-dM4A?purpose=preview",
+         "markdown": "![Lakeshore Heating & Cooling](https://images.openai.com/static-rsc-4/gM1Adk7NEghAW9DbbsGPv8coeXUK1rvHyE8gAYZYlEXSSlNVvVkxpx3q6Uuafox0SNsVhWfNxnQ1KKZdDNjPVdPh3T2TYpXDN_8uzOHNVoiY73qxelXusGa_CCPlR9RVeMqd5nsQSxFLG8uwPdEbB0HjNAxnYO-U5FPOoAdyEUfkv0C-6F6N52jrdqDUtMmowOkvo-QeRs3BPtfvr-dM4A?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 2,
+       "rank_absolute": 3,
+       "markdown": "\n\n**1\\. Lakeshore Heating & Cooling**\n\n(My first call)\n\n- Family-owned, with HVAC roots dating to 1965.\n- Three Lake County locations: Eastlake, Mentor and Madison.\n- Trane Comfort Specialist dealer.\n- Advertises free written estimates for new systems.\n- Phone: **\\(440) 944-0072**\n\nWebsite: [mylakeshorehvac.com](https://mylakeshorehvac.com/)\\. BBB accredited, A+ rating. [www.bbb.org](https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/lakeshore-heating-cooling-0312-92056675?utm_source=chatgpt.com)[mylakeshorehvac.com](https://mylakeshorehvac.com/?utm_source=chatgpt.com)\n\n---\n\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "mylakeshorehvac.com",
+         "snippet": null,
+         "domain": "mylakeshorehvac.com",
+         "url": "https://mylakeshorehvac.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[mylakeshorehvac.com](https://mylakeshorehvac.com/)"
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Lakeshore Heating & Cooling",
+         "snippet": null,
+         "domain": "www.bbb.org",
+         "url": "https://www.bbb.org/us/oh/eastlake/profile/heating-and-air-conditioning/lakeshore-heating-cooling-0312-92056675?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "BBB Business Profile",
+         "publication_date": null,
+         "markdown": null
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Furnace & AC Repair & Installation in Lake County, OH",
+         "snippet": null,
+         "domain": "mylakeshorehvac.com",
+         "url": "https://mylakeshorehvac.com/?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "Lakeshore",
+         "publication_date": null,
+         "markdown": null
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Lakeshore Heating & Cooling",
+         "category": "local_business",
+         "markdown": "Lakeshore Heating & Cooling",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 2,
+       "rank_absolute": 4,
+       "markdown": "![Hearn Plumbing, Heating & Air](https://images.openai.com/static-rsc-4/so_i5wfbwDNq1iqzIVkzbMJtQfu6hXgHyUH6ALKqPAcHE1bvOhshWLz7NKnZJ21G5VGqQidAPi3P2XoE1TCQLJ7-Q5DIF72pSeQTlFkoGyo067ONpDfV_8pC3Fbp0ggFXLYoSo1GsRMmUdVwiNuo0Ty6UTExj1FGpwUqrYqwLP4m9WaePhog13xhRt0d_dqY0Gzx4OmhLGXNs5FimWchyQ?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://hearnph.com/?utm_medium=organic&utm_source=chatgpt.com",
+         "alt": "Hearn Plumbing, Heating & Air",
+         "image_url": "https://images.openai.com/static-rsc-4/so_i5wfbwDNq1iqzIVkzbMJtQfu6hXgHyUH6ALKqPAcHE1bvOhshWLz7NKnZJ21G5VGqQidAPi3P2XoE1TCQLJ7-Q5DIF72pSeQTlFkoGyo067ONpDfV_8pC3Fbp0ggFXLYoSo1GsRMmUdVwiNuo0Ty6UTExj1FGpwUqrYqwLP4m9WaePhog13xhRt0d_dqY0Gzx4OmhLGXNs5FimWchyQ?purpose=preview",
+         "markdown": "![Hearn Plumbing, Heating & Air](https://images.openai.com/static-rsc-4/so_i5wfbwDNq1iqzIVkzbMJtQfu6hXgHyUH6ALKqPAcHE1bvOhshWLz7NKnZJ21G5VGqQidAPi3P2XoE1TCQLJ7-Q5DIF72pSeQTlFkoGyo067ONpDfV_8pC3Fbp0ggFXLYoSo1GsRMmUdVwiNuo0Ty6UTExj1FGpwUqrYqwLP4m9WaePhog13xhRt0d_dqY0Gzx4OmhLGXNs5FimWchyQ?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 3,
+       "rank_absolute": 5,
+       "markdown": "\n\n**2\\. Hearn Plumbing, Heating & Air**\n\n- Family-owned and operating since 1946.\n- Based in Madison.\n- Strong local reputation, with approximately 993 Google reviews and a reported 4.9 rating in a recent directory check.\n- Offers free estimates.\n- Phone: **\\(440) 428-3905**\n\nWebsite: [hearnph.com](https://hearnph.com/)\\. [plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com)[www.buildzoom.com](https://www.buildzoom.com/contractor/hearn-plumbing-heating-air?utm_source=chatgpt.com)[plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hearn-plumbing-heating-and-air/?utm_source=chatgpt.com)\n\n---\n\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "hearnph.com",
+         "snippet": null,
+         "domain": "hearnph.com",
+         "url": "https://hearnph.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[hearnph.com](https://hearnph.com/)"
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Best HVAC contractors in Lake County, OH: all 31 ranked",
+         "snippet": null,
+         "domain": "plumbinginformationsite.com",
+         "url": "https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "PlumbingInformationSite.com",
+         "publication_date": null,
+         "markdown": null
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Hearn Plumbing Heating & Air | Madison OH | Get a Bid",
+         "snippet": null,
+         "domain": "www.buildzoom.com",
+         "url": "https://www.buildzoom.com/contractor/hearn-plumbing-heating-air?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "BuildZoom",
+         "publication_date": null,
+         "markdown": null
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Hearn Plumbing, Heating & Air in Madison, OH",
+         "snippet": null,
+         "domain": "plumbinginformationsite.com",
+         "url": "https://plumbinginformationsite.com/oh/lake-county/hearn-plumbing-heating-and-air/?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "PlumbingInformationSite.com",
+         "publication_date": null,
+         "markdown": null
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Hearn Plumbing, Heating & Air",
+         "category": "local_business",
+         "markdown": "Hearn Plumbing, Heating & Air",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 3,
+       "rank_absolute": 6,
+       "markdown": "![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://www.72degrees-hvac.com/?utm_medium=organic&utm_source=chatgpt.com",
+         "alt": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "image_url": "https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview",
+         "markdown": "![DeSplinter 72 Degrees\u00ae Air Conditioning & Heating](https://images.openai.com/static-rsc-4/8N7cPUBl0Ti7dI7smK1-7Bc4Zh-pVTP5hMY4YDApS3oVt07Sj9F4ZQH2rVhhyHMaWZgEd3DtmSTLsX43k4aby8GghT1tlIr8ccG7GYtSTGFm70is9m8D37XMwg6xpvjOeHs3p67GCU3j6-zq8pDTo95RNlDQwibOhL162znDrSkOYLoSiE5Ge_-TxoAYyF04fHrTm0NP7nkhg0473kfhqA?purpose=preview)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 4,
+       "rank_absolute": 7,
+       "markdown": "\n\n**3\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\n- Based in Mentor.\n- Installs and services furnaces and air conditioners.\n- Works with several major HVAC equipment brands.\n- Approximately 4.9 stars from 559 reviews in a recent directory check.\n- Phone: **\\(216) 228-8336**\n\nWebsite: [Verify company website before contacting](https://www.tri-denheatingandair.com/)\\. [plumbinginformationsite.com](https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJH0APQ0mvMYgRlsjecH0pNFQ&hl=en&utm_source=chatgpt.com)\n\n## Other contractors worth getting a quote from\n\nTwo additional companies I'd consider\\:\n\n- **Burrier Service Co.** \u2014 Mentor-based, locally owned, with a reported 4.8-star rating and 136 reviews. Phone: (440) 974-8155.\n- **MasterTech Heating and Air** \u2014 Smaller local Painesville contractor, with a reported 5-star rating and 108 reviews. Phone: (216) 973-0854.\n\n## Where they are located\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "Verify company website before contacting",
+         "snippet": null,
+         "domain": "www.tri-denheatingandair.com",
+         "url": "https://www.tri-denheatingandair.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[Verify company website before contacting](https://www.tri-denheatingandair.com/)"
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "Best HVAC contractors in Lake County, OH: all 31 ranked",
+         "snippet": null,
+         "domain": "plumbinginformationsite.com",
+         "url": "https://plumbinginformationsite.com/oh/lake-county/hvac-contractors/?utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "PlumbingInformationSite.com",
+         "publication_date": null,
+         "markdown": null
+        },
+        {
+         "type": "chat_gpt_source",
+         "title": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "snippet": "7960 Tyler Blvd, Mentor, OH 44060",
+         "domain": "www.google.com",
+         "url": "https://www.google.com/maps/place/?q=place_id%3AChIJH0APQ0mvMYgRlsjecH0pNFQ&hl=en&utm_source=chatgpt.com",
+         "thumbnail": null,
+         "source_name": "google.com",
+         "publication_date": null,
+         "markdown": null
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "category": "local_business",
+         "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "urls": null
+        },
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Burrier Service Co.",
+         "category": "local_business",
+         "markdown": "Burrier Service Co.",
+         "urls": null
+        },
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "MasterTech Heating and Air",
+         "category": "local_business",
+         "markdown": "MasterTech Heating and Air",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_local_businesses",
+       "rank_group": 1,
+       "rank_absolute": 8,
+       "markdown": null,
+       "items": [
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Lakeshore Heating & Cooling",
+         "description": "Air conditioning repair service",
+         "address": "1017 Woodstock Rd, Eastlake, OH 44095",
+         "phone": "(440) 944-0072",
+         "reviews_count": 2,
+         "url": "https://mylakeshorehvac.com/service-areas/eastlake?utm_source=google&utm_medium=organic&utm_campaign=gbp-eastlake-oh",
+         "domain": "mylakeshorehvac.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 2,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Hearn Plumbing, Heating & Air",
+         "description": "HVAC contractor",
+         "address": "319 N Lake St, Madison, OH 44057",
+         "phone": "(440) 428-3905",
+         "reviews_count": 15,
+         "url": "https://hearnph.com/?utm_source=gbp&utm_medium=organic",
+         "domain": "hearnph.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 3.9,
+          "votes_count": 15,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "description": "HVAC contractor",
+         "address": "7960 Tyler Blvd, Mentor, OH 44060",
+         "phone": "(216) 228-8336",
+         "reviews_count": 573,
+         "url": "https://www.72degrees-hvac.com/?utm_source=googlebusiness&utm_medium=organic",
+         "domain": "www.72degrees-hvac.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 573,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Burrier Service Co LLC",
+         "description": "HVAC contractor",
+         "address": "8669 Twinbrook Rd, Mentor, OH 44060",
+         "phone": "(440) 974-8155",
+         "reviews_count": 136,
+         "url": "https://burrierservice.com/",
+         "domain": "burrierservice.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.8,
+          "votes_count": 136,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "MasterTech Heating and Air",
+         "description": "HVAC contractor",
+         "address": "174 Chestnut St unit 5, Painesville, OH 44077",
+         "phone": "(216) 973-0854",
+         "reviews_count": 108,
+         "url": "https://mastertechcomfort.com/",
+         "domain": "mastertechcomfort.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 108,
+          "rating_max": 5
+         }
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 5,
+       "rank_absolute": 9,
+       "markdown": "\n\n## What I would insist on before signing\n\nGet three written proposals and make sure each contractor provides\\:\n\n1. **Manual J load calculation** \u2014 verifies the correct furnace and AC size for your home.\n2. **Complete equipment specifications** \u2014 exact model numbers, efficiency ratings and matched equipment.\n3. **Installation details** \u2014 ductwork inspection, refrigerant lines, condensate drainage, electrical work and permits.\n4. **Written warranties** \u2014 manufacturer parts warranty and contractor labor warranty.\n5. **Total installed price** \u2014 including removal and disposal of old equipment.\n6. **References** \u2014 ideally homeowners who had both furnace and AC replaced in the last year.\n\nDon't automatically buy the highest-efficiency equipment. Make sure the additional cost makes economic sense.\n\n## Let me narrow this down to the best contractor for your home\n\nI have three questions that would help me make a more confident recommendation.\n\n**1\\. What city or township is your home in?**\n\n- [x] Mentor\n- [ ] Willoughby\n- [ ] Painesville\n- [ ] Concord Township\n- [ ] Madison\n- [ ] Eastlake\n- [ ] Willowick\n- [ ] Kirtland\n- [ ] Other Lake County location\n\n---\n\n**2\\. What type of furnace do you currently have?**\n\n- [x] Natural gas\n- [ ] Propane\n- [ ] Electric\n- [ ] Oil\n- [ ] Not sure\n\n---\n\n**3\\. What is your approximate budget for both replacements?**\n\n- [ ] Under $8,000\n- [x] $8,000\u2013$12,000\n- [ ] $12,000\u2013$16,000\n- [ ] $16,000\u2013$20,000\n- [ ] Over $20,000\n- [ ] Not sure yet\n\n---\n\n**Bonus: How old is your current system?**\n\n- [ ] Under 10 years\n- [ ] 10\u201315 years\n- [x] 15\u201320 years\n- [ ] Over 20 years\n- [ ] Not sure\n\n**Submit answers**\n\nWith those answers, I can help identify which contractor I'd hire, what equipment I'd consider, and what a reasonable installed price would be in Lake County.",
+       "sources": null,
+       "brand_entities": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "2.6397 sec.",
+ "cost": 0.005915,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181923-1481-0612-0000-180cf312ac55",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "2.6333 sec.",
+   "cost": 0.005915,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "perplexity",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "perplexity",
+    "user_prompt": "My furnace stopped working. Which heating and air conditioning company near Willoughby, OH can I trust to fix it?",
+    "model_name": "sonar",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "sonar",
+     "input_tokens": 31,
+     "output_tokens": 284,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.005315,
+     "datetime": "2026-12-18 19:23:37 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "A strong local choice is **Tom Schaefer Plumbing, Heating & Cooling**. It is based in Willoughby at 4350 Glenbrook Road, handles furnace repairs and HVAC systems, and has an **A+ BBB rating**. Call **(440) 602-7300** for service.[1][5][9]\n\nOther reputable options to compare:\n\n- **W.F. Hann & Sons** \u2014 serves Willoughby, offers emergency heating service, and repairs all major heating and cooling equipment. Call **(216) 831-4200**.[2]\n- **Anderson** \u2014 provides Willoughby furnace repair for no-heat calls, short-cycling, ignition issues, and blower problems.[3]\n- **P.K. Wadsworth** \u2014 provides heating service throughout Willoughby; listed service number: **(440) 588-3025**.[4]\n- **Kobella Plumbing Heating Cooling** \u2014 serves Willoughby and says it diagnoses furnaces that fail to start, blow cool air, or make unusual noises.[8]\n\nWhen calling, ask for the diagnostic fee, earliest arrival time, warranty on parts and labor, and a written repair estimate before authorizing replacement work. If you smell gas, leave immediately and call **911 or your gas utility**\u2014don\u2019t operate switches or the furnace.",
+         "annotations": [
+          {
+           "title": "Furnace Repair near Willoughby, OH | Better Business Bureau",
+           "url": "https://www.bbb.org/us/oh/willoughby/category/furnace-repair",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Heating, Cooling & Plumbing Services in Willoughby, OH",
+           "url": "https://wfhann.com/service-area/willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "HVAC, Plumber & Electrician in Willoughby, OH",
+           "url": "https://www.myandersonhvac.com/service-area/willoughby/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "HVAC, Plumbing & Electrical in Willoughby, OH",
+           "url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Heating Repair & Maintenance - Tom Schaefer Plumbing",
+           "url": "https://tomschaeferplumbing.com/heating/heating-repair-maintenance/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Heating System Repair near Willoughby, OH | Better Business Bureau",
+           "url": "https://www.bbb.org/us/oh/willoughby/category/heating-system-repair",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor",
+           "url": "https://www.homeadvisor.com/c.Heating-Furnace-Systems.Willoughby.OH.-12040.html",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Heating, Air Conditioning & Plumbing Services In Willoughby",
+           "url": "https://www.choosekobella.com/service-area/willoughby-oh/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Tom Schaefer Plumbing, Heating and Cooling | BBB Business Profile",
+           "url": "https://www.bbb.org/us/oh/willoughby/profile/plumber/tom-schaefer-plumbing-heating-and-cooling-0312-42001516",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          },
+          {
+           "title": "Best 30 Furnace Repair Cleaning in Willoughby, OH with Reviews | The Real Yellow Pages\u00ae",
+           "url": "https://www.yellowpages.com/willoughby-oh/furnace-repair-cleaning",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": null,
+     "search_results": [
+      {
+       "title": "Furnace Repair near Willoughby, OH | Better Business Bureau",
+       "url": "https://www.bbb.org/us/oh/willoughby/category/furnace-repair",
+       "date": "2026-11-09 00:00:00 +00:00",
+       "snippet": "Furnace Repair near Willoughby, OH | Better Business Bureau\n...\nBest Match\n# Showing: 760 results for Furnace Repair near Willoughby, OH\n...\n### Bill Reynolds Heating & Air Conditioning\nHeating and Air Conditioning, Plumber, Air Conditioning Contractors ...\nBBB Rating: A+Service Area\n...\n### Lakesho..."
+      },
+      {
+       "title": "Heating, Cooling & Plumbing Services in Willoughby, OH",
+       "url": "https://wfhann.com/service-area/willoughby-oh/",
+       "date": "2026-12-16 00:00:00 +00:00",
+       "snippet": "Local HVAC & Plumbing Company in Willoughby, OH\n...\nContact the professionals at W.F. Hann & Sons to handle any HVAC or plumbing problems you have in Cleveland, OH, or the surrounding areas.\nOur trained and experienced team has the tools to fix your furnace, AC, pipes, and more!\nCall 216-831-4200 to..."
+      },
+      {
+       "title": "HVAC, Plumber & Electrician in Willoughby, OH",
+       "url": "https://www.myandersonhvac.com/service-area/willoughby/",
+       "date": "2026-12-17 00:00:00 +00:00",
+       "snippet": "HVAC, Plumber & Electrician in Willoughby, OH | Anderson\n...\nAnderson\u2019s plumbers, electricians and heating and cooling technicians work in Willoughby homes every week, from riverside houses near downtown to 1970s ranches, newer subdivisions and condominiums.\nWhether the sump pump quit during a thaw,..."
+      },
+      {
+       "title": "HVAC, Plumbing & Electrical in Willoughby, OH",
+       "url": "https://www.pkwadsworth.com/service-area/willoughby-oh/",
+       "date": "2026-12-11 00:00:00 +00:00",
+       "snippet": "Top Rated AC, Heating & Plumbing Services in Willoughby, OH\nCall Today (440) 363-6809 Schedule Service\n...\nP.K. Wadsworth provides heating, cooling, plumbing, electrical, and indoor air quality service throughout Willoughby.\nCall (440) 588-3025 or contact us online when something in your home needs ..."
+      },
+      {
+       "title": "Heating Repair & Maintenance - Tom Schaefer Plumbing",
+       "url": "https://tomschaeferplumbing.com/heating/heating-repair-maintenance/",
+       "date": "2026-10-29 00:00:00 +00:00",
+       "snippet": "Heating Repair and Maintenance - Tom Schaefer Plumbing\n440-602-7300\n...\nWhen your heating system stops working or isn\u2019t running efficiently, you need fast, dependable service you can trust.\nAt Tom Schaefer Plumbing, Heating & Cooling, we specialize in expert heating repair and maintenance to keep yo..."
+      },
+      {
+       "title": "Heating System Repair near Willoughby, OH | Better Business Bureau",
+       "url": "https://www.bbb.org/us/oh/willoughby/category/heating-system-repair",
+       "date": "2026-11-08 00:00:00 +00:00",
+       "snippet": "Heating System Repair near Willoughby, OH | Better Business Bureau\n...\nBest Match\n# Showing: 1,010 results for Heating System Repair near Willoughby, OH\n...\n### H Jack's Plumbing & Heating Co\nPlumber, Heating and Air Conditioning, Bathroom Remodel ...\nBBB Rating: A+Service Area\n...\n4350 Glenbrook Rd..."
+      },
+      {
+       "title": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor",
+       "url": "https://www.homeadvisor.com/c.Heating-Furnace-Systems.Willoughby.OH.-12040.html",
+       "date": "2026-12-18 00:00:00 +00:00",
+       "snippet": "Top-Rated Furnace / Forced Air Heating System Installs or Replaces Experts in Willoughby, OH | HomeAdvisor\n...\n# Get matched with top furnace / forced air heating system install or replace pros in Willoughby, OH\n...\n## Top-Rated Furnace / forced air heating system install or replace pros in Willough..."
+      },
+      {
+       "title": "Heating, Air Conditioning & Plumbing Services In Willoughby",
+       "url": "https://www.choosekobella.com/service-area/willoughby-oh/",
+       "date": "2026-11-26 00:00:00 +00:00",
+       "snippet": "Heating, Air Conditioning & Plumbing Services In Willoughby\n...\n# HVAC & Plumbing Services in Willoughby, OH\n...\nKobella Plumbing Heating Cooling helps Willoughby homeowners protect their comfort, reduce utility waste, and avoid repeat repairs.\nWe provide dependable HVAC and plumbing services in Wil..."
+      },
+      {
+       "title": "Tom Schaefer Plumbing, Heating and Cooling | BBB Business Profile",
+       "url": "https://www.bbb.org/us/oh/willoughby/profile/plumber/tom-schaefer-plumbing-heating-and-cooling-0312-42001516",
+       "date": "2026-12-18 00:00:00 +00:00",
+       "snippet": "Tom Schaefer Plumbing, Heating and Cooling | BBB Business Profile\n...\n(440) 602-7300\n...\nTom Schaefer Plumbing, Heating and Cooling\n4350 Glenbrook Rd\nWilloughby, OH 44094-8213\n...\nTom Schaefer Plumbing, Heating and Cooling is an HVAC contractor.\n...\nTom Schaefer Plumbing Heating & Cooling specialize..."
+      },
+      {
+       "title": "Best 30 Furnace Repair Cleaning in Willoughby, OH with Reviews | The Real Yellow Pages\u00ae",
+       "url": "https://www.yellowpages.com/willoughby-oh/furnace-repair-cleaning",
+       "date": "2025-04-28 00:00:00 +00:00",
+       "snippet": "## 3. Two Seasons Heating & Cooling\n...\nFrom Business: If you're looking for a heating and cooling expert in Willoughby, we're here to help.\nWe have the expertise to get your H.V.A.C. systems running smoothly.\n...\n## 4. A-All Comfort Heating & Air Conditioning\nServing theWilloughby Area\n...\nI had pr..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

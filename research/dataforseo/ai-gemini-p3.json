@@ -1,0 +1,230 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "7.5906 sec.",
+ "cost": 0.031672,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181924-1481-0612-0000-f30107bb7219",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "7.5834 sec.",
+   "cost": 0.031672,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "gemini",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "gemini",
+    "user_prompt": "I need to replace my furnace and air conditioner in Lake County, Ohio. Which HVAC contractor should I hire?",
+    "model_name": "gemini-3.6-flash",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "gemini-3.6-flash",
+     "input_tokens": 31,
+     "output_tokens": 813,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.031072,
+     "datetime": "2026-12-18 19:24:21 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "Because replacing both a furnace and an air conditioner is a major investment, it is best to get **3 written quotes** from well-established, highly rated contractors in your local area. \n\nHere are some of the top-rated local HVAC contractors in and around Lake County, Ohio (serving Mentor, Willoughby, Eastlake, Painesville, Concord, etc.), along with what to look for before hiring.\n\n---\n\n### Top-Rated HVAC Contractors Serving Lake County, OH\n\n1. **Lakeshore Heating & Cooling** *(Mentor / Eastlake)*\n   * **Why consider them:** Heavily focused on Lake County, carrying excellent reviews for full system installations. They frequently offer flexible financing options and seasonal rebate packages on full AC/furnace combos.\n2. **Tinmen Mechanical 72 Degrees** *(Mentor)*\n   * **Why consider them:** BBB Accredited with an A+ rating. They service all of Lake County and are well-regarded for upfront pricing and quality equipment installations.\n3. **Black River Heating & Cooling** *(Mentor)*\n   * **Why consider them:** Locally operated out of Mentor, offering full-service residential heating, cooling, and heat pump installations.\n4. **Steve's Air Conditioning, Heating & Electrical** *(Mentor)*\n   * **Why consider them:** Long-time local contractor with an A+ BBB rating, offering combined HVAC and electrical expertise (which is helpful if your new system needs electrical panel upgrades).\n5. **Arco Home Services** *(Lake County Region)*\n   * **Why consider them:** A large, established regional contractor providing whole-home HVAC replacement, warranties, and emergency support across Northeast Ohio.\n\n---\n\n### Key Steps Before Making Your Decision\n\n1. **Schedule a Manual J Load Calculation:** \n   * Avoid any contractor who simply matches the size of your old equipment. A proper contractor will calculate your home\u2019s square footage, insulation, and window efficiency to size your new system correctly.\n2. **Explore Heat Pumps (Dual Fuel):**\n   * Given Ohio's cold winters and humid summers, ask contractors about a **Dual Fuel system** (an electric heat pump paired with a high-efficiency gas furnace). Heat pumps handle mild winter days efficiently, and the furnace kicks in during extreme freezes.\n3. **Check for Tax Credits & Utility Rebates:**\n   * **Federal Inflation Reduction Act (IRA):** High-efficiency heat pumps and furnaces may qualify for federal tax credits (up to $2,000 for qualifying heat pumps under Section 25C).\n   * **Local Utility Rebates:** Ask the contractor if the models they quote qualify for energy efficiency rebates through **FirstEnergy / Illuminating Company** or **Dominion Energy Ohio**.\n4. **Compare Warranties & Brands:**\n   * Pay attention not just to the manufacturer warranty (usually 10 years on parts), but to the **contractor's labor warranty** (typically 1 to 2 years, though some offer up to 10 years).\n5. **Verify Licensing & Insurance:**\n   * Ensure the company holds an active license with the **State of Ohio Construction Industry Licensing Board (OCILB)** and carries liability and workers' compensation insurance.",
+         "annotations": [
+          {
+           "title": "todayshomeowner.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWkSsbonKI2rvs5cDWn7NAThCMaHT2fkTBB_XBH0IuU-hp3HBogKQ6KW1QRQl2oSIu3SjZVp7OHDfoeEoj4PihxRyEbyfNE_UkRdW6H_ZMXju7xE-VxbHtwQAgGX6F7wI6PFnSDzLCXjI=",
+           "direct_url": "https://todayshomeowner.com/near-me/ohio/lake/hvac/",
+           "start_index": 0,
+           "end_index": 184,
+           "text": "Because replacing both a furnace and an air conditioner is a major investment, it is best to get **3 written quotes** from well-established, highly rated contractors in your local area"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 450,
+           "end_index": 503,
+           "text": "**Lakeshore Heating & Cooling** *(Mentor / Eastlake)*"
+          },
+          {
+           "title": "mylakeshorehvac.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt8YBzC1x1M_OsZPrqROWT92SNtzID5f_0L3-jGpYy_DfDeAppPSzvyyUw-jA4pLuzRrodLvV0PkJhvbAuKtfqUHlTbupAQx7wgDX-q7N7oKQS",
+           "direct_url": "https://mylakeshorehvac.com/",
+           "start_index": 450,
+           "end_index": 503,
+           "text": "**Lakeshore Heating & Cooling** *(Mentor / Eastlake)*"
+          },
+          {
+           "title": "mylakeshorehvac.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt8YBzC1x1M_OsZPrqROWT92SNtzID5f_0L3-jGpYy_DfDeAppPSzvyyUw-jA4pLuzRrodLvV0PkJhvbAuKtfqUHlTbupAQx7wgDX-q7N7oKQS",
+           "direct_url": "https://mylakeshorehvac.com/",
+           "start_index": 509,
+           "end_index": 620,
+           "text": "**Why consider them:** Heavily focused on Lake County, carrying excellent reviews for full system installations"
+          },
+          {
+           "title": "mylakeshorehvac.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt8YBzC1x1M_OsZPrqROWT92SNtzID5f_0L3-jGpYy_DfDeAppPSzvyyUw-jA4pLuzRrodLvV0PkJhvbAuKtfqUHlTbupAQx7wgDX-q7N7oKQS",
+           "direct_url": "https://mylakeshorehvac.com/",
+           "start_index": 622,
+           "end_index": 725,
+           "text": "They frequently offer flexible financing options and seasonal rebate packages on full AC/furnace combos"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 730,
+           "end_index": 773,
+           "text": "**Tinmen Mechanical 72 Degrees** *(Mentor)*"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 730,
+           "end_index": 773,
+           "text": "**Tinmen Mechanical 72 Degrees** *(Mentor)*"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 779,
+           "end_index": 834,
+           "text": "**Why consider them:** BBB Accredited with an A+ rating"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 779,
+           "end_index": 834,
+           "text": "**Why consider them:** BBB Accredited with an A+ rating"
+          },
+          {
+           "title": "cuyahogafallshvac.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH26Iug2ntV_-_33ujM359INY66iPIj4zmnae9ATucUWyb2RaECSPzft8Mz1FJ-NR7DPJQijzca5Veh0t5mQ4xB_i7M0TJ6auV-FkfpAxLCaXBZdcckl-T2BgZSlcUeakp33EjpDkAwjM_br2VK2jSxpL85ywV3c8SYoNc=",
+           "direct_url": "https://cuyahogafallshvac.com/blog/top-hvac-companies-cuyahoga-falls/",
+           "start_index": 836,
+           "end_index": 945,
+           "text": "They service all of Lake County and are well-regarded for upfront pricing and quality equipment installations"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 836,
+           "end_index": 945,
+           "text": "They service all of Lake County and are well-regarded for upfront pricing and quality equipment installations"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 836,
+           "end_index": 945,
+           "text": "They service all of Lake County and are well-regarded for upfront pricing and quality equipment installations"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtPvrIeqtP2UBkQFQfyHtG-aFHbbMd0T6mCdWBpYHri-cB3wMjFrxYIAAP1WIvovL_VRAdpIohARJS9ePgYC1Ug2m-wvLGSdLZpCiOOBZ93pXq_tu8oeEydPGr1rtbbPCc65WpSvvFSnzxLE4=",
+           "direct_url": "https://www.angi.com/companylist/us/oh/mentor/hvac.htm",
+           "start_index": 950,
+           "end_index": 994,
+           "text": "**Black River Heating & Cooling** *(Mentor)*"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 950,
+           "end_index": 994,
+           "text": "**Black River Heating & Cooling** *(Mentor)*"
+          },
+          {
+           "title": "angi.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtPvrIeqtP2UBkQFQfyHtG-aFHbbMd0T6mCdWBpYHri-cB3wMjFrxYIAAP1WIvovL_VRAdpIohARJS9ePgYC1Ug2m-wvLGSdLZpCiOOBZ93pXq_tu8oeEydPGr1rtbbPCc65WpSvvFSnzxLE4=",
+           "direct_url": "https://www.angi.com/companylist/us/oh/mentor/hvac.htm",
+           "start_index": 1000,
+           "end_index": 1134,
+           "text": "**Why consider them:** Locally operated out of Mentor, offering full-service residential heating, cooling, and heat pump installations"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 1139,
+           "end_index": 1200,
+           "text": "**Steve's Air Conditioning, Heating & Electrical** *(Mentor)*"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 1139,
+           "end_index": 1200,
+           "text": "**Steve's Air Conditioning, Heating & Electrical** *(Mentor)*"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 1206,
+           "end_index": 1396,
+           "text": "**Why consider them:** Long-time local contractor with an A+ BBB rating, offering combined HVAC and electrical expertise (which is helpful if your new system needs electrical panel upgrades)"
+          },
+          {
+           "title": "bbb.org",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcS68Sz29ZE35SmZuW2ru3cUCZaAzVQRns1qhWY5Lk4jsYD8vMRqFzDhoJJofyfJgJWp6DHdO_GNQ6H-0gLEF8xXgFR740Oa_e-AIiryU75QZFVt-ndNYNWRGo8qt01JD8r22O6Mrm45qVcDCYW4eKUfNkU3T3QFzODXM=",
+           "direct_url": "https://www.bbb.org/us/oh/mentor/category/air-conditioning-contractor",
+           "start_index": 1206,
+           "end_index": 1396,
+           "text": "**Why consider them:** Long-time local contractor with an A+ BBB rating, offering combined HVAC and electrical expertise (which is helpful if your new system needs electrical panel upgrades)"
+          },
+          {
+           "title": "goarco.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNtOC_Q1wZoneDj4hzXw5dcbS3QMD53KjUkmIU_H80q7tcn4OjleKcVfgNsih64Q_2hn-kYOzuWytOTcgPSWsAhC4mnWj6wXr5LpXa6DXg2I-N7fetk7Inlw==",
+           "direct_url": "https://www.goarco.com/lake-county/",
+           "start_index": 1401,
+           "end_index": 1446,
+           "text": "**Arco Home Services** *(Lake County Region)*"
+          },
+          {
+           "title": "goarco.com",
+           "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNtOC_Q1wZoneDj4hzXw5dcbS3QMD53KjUkmIU_H80q7tcn4OjleKcVfgNsih64Q_2hn-kYOzuWytOTcgPSWsAhC4mnWj6wXr5LpXa6DXg2I-N7fetk7Inlw==",
+           "direct_url": "https://www.goarco.com/lake-county/",
+           "start_index": 1452,
+           "end_index": 1610,
+           "text": "**Why consider them:** A large, established regional contractor providing whole-home HVAC replacement, warranties, and emergency support across Northeast Ohio"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": [
+      "top rated HVAC contractors Lake County Ohio",
+      "best furnace air conditioner installation Lake County OH"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "9.2406 sec.",
+ "cost": 0.048626,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181922-1481-0612-0000-6a5fae384df3",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "9.2325 sec.",
+   "cost": 0.048626,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "claude",
+    "llm_responses",
+    "live"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "llm_responses",
+    "se": "claude",
+    "user_prompt": "Who is the best HVAC company in Willoughby, Ohio?",
+    "model_name": "claude-sonnet-5",
+    "web_search": true
+   },
+   "result": [
+    {
+     "model_name": "claude-sonnet-5",
+     "input_tokens": 15133,
+     "output_tokens": 776,
+     "reasoning_tokens": 0,
+     "web_search": true,
+     "money_spent": 0.048026,
+     "datetime": "2026-12-18 19:22:43 +00:00",
+     "items": [
+      {
+       "type": "message",
+       "sections": [
+        {
+         "type": "text",
+         "text": "There isn't a single definitive \"best\" HVAC company in Willoughby, Ohio\u2014rankings vary by source and are based on customer reviews, which are subjective. That said, several companies consistently show up at the top of local review platforms:\n\n- **Lakeshore Heating & Cooling** \u2013 ",
+         "annotations": null
+        },
+        {
+         "type": "text",
+         "text": "frequently appears at the top of Yelp's list of best HVAC companies in Willoughby",
+         "annotations": [
+          {
+           "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR WILLOUGHBY, OH 44094 - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+           "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ".\n- **Steadfast Plumbing & Heating** \u2013 a well-reviewed local option ",
+         "annotations": null
+        },
+        {
+         "type": "text",
+         "text": "with 25 years in business and certified professionals",
+         "annotations": [
+          {
+           "title": "TOP 10 BEST Hvac near Willoughby, OH - Updated 2025 - Yelp",
+           "url": "https://www.yelp.com/search?find_desc=Hvac&find_loc=Willoughby%2C+OH",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ", with customers noting ",
+         "annotations": null
+        },
+        {
+         "type": "text",
+         "text": "\"Top of the line products installed, professional and fast response and service, curtious installers\"",
+         "annotations": [
+          {
+           "title": "TOP 10 BEST Hvac near Willoughby, OH - Updated 2025 - Yelp",
+           "url": "https://www.yelp.com/search?find_desc=Hvac&find_loc=Willoughby%2C+OH",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ".\n- **Regal Heating & Cooling** \u2013 serves Willoughby directly, with reviewers saying ",
+         "annotations": null
+        },
+        {
+         "type": "text",
+         "text": "\"Great job from Scott. He was quick to answer my inquiry, set up an appointment right away and he showed up on time... Did great work for a fair price.\"",
+         "annotations": [
+          {
+           "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR WILLOUGHBY, OH 44096 - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+           "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44096",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "\n- **Anderson Heating, Cooling, Plumbing & Electric** \u2013 a long-standing provider, having ",
+         "annotations": null
+        },
+        {
+         "type": "text",
+         "text": "served Willoughby and the Cleveland area since 1982 as a leading HVAC, electrical and plumbing provider",
+         "annotations": [
+          {
+           "title": "HVAC Electrician Plumber Willoughby, OH",
+           "url": "https://www.myandersonhvac.com/service-area/willoughby/",
+           "start_index": null,
+           "end_index": null,
+           "text": null
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": ".\n- **Fahrenheit 422 HVAC** and **W F Hann & Sons** also appear repeatedly on top-10 lists for the area.\n\nSince \"best\" can depend on what you need (repair vs. installation, residential vs. commercial, pricing, response time, etc.), I'd recommend:\n\n1. Checking recent Google and Yelp reviews for the companies above specific to your needs.\n2. Getting 2\u20133 quotes, since pricing and availability vary.\n3. Confirming licensing, insurance, and manufacturer certifications (e.g., for specific brands like Carrier, Trane, or Lennox) if you need installation work.\n\nWould you like me to look into a specific type of service (e.g., furnace repair, AC installation, or maintenance plans) to narrow down the best fit?",
+         "annotations": null
+        }
+       ]
+      }
+     ],
+     "fan_out_queries": [
+      "best HVAC company Willoughby Ohio"
+     ],
+     "search_results": [
+      {
+       "title": "TOP 10 BEST Hvac near Willoughby, OH 44094 - Updated 2025 - Yelp",
+       "url": "https://www.yelp.com/search?find_desc=Hvac&find_loc=Willoughby,+OH+44094",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "TOP 10 BEST Hvac near Willoughby, OH - Updated 2025 - Yelp",
+       "url": "https://www.yelp.com/search?find_desc=Hvac&find_loc=Willoughby%2C+OH",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "TOP 10 BEST Hvac Services near Willoughby, OH - Updated 2026 - Quality & Affordability - Yelp",
+       "url": "https://www.yelp.com/search?find_desc=Hvac+Services&find_loc=Willoughby%2C+OH",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR WILLOUGHBY, OH 44094 - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+       "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44094",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR WILLOUGHBY, OH - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+       "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC NEAR WILLOUGHBY, OH 44096 - (2026 GUIDE) - VERIFIED LISTINGS ONLY - HOURS - YELP",
+       "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Willoughby%2C+OH+44096",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "THE BEST 10 Heating & Air Conditioning/HVAC near 37151 Ben Hur Ave, Willoughby, OH 44094 - Last Updated February 2023 - Yelp",
+       "url": "https://yelp.com/search?amp=&cflt=hvac&find_loc=37151+Ben+Hur+Ave%2C+Willoughby%2C+OH+44094",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "HVAC Electrician Plumber Willoughby, OH",
+       "url": "https://www.myandersonhvac.com/service-area/willoughby/",
+       "date": "2024-12-14 19:22:43 +00:00",
+       "snippet": null
+      },
+      {
+       "title": "How much do air conditioning repair services typically cost?",
+       "url": "https://www.homeadvisor.com/tloc/Willoughby-OH/Central-A-C-Service-or-Repair/",
+       "date": null,
+       "snippet": null
+      },
+      {
+       "title": "Central A C Install",
+       "url": "https://www.homeadvisor.com/tloc/Aurora-OH/Central-A-C-Install",
+       "date": null,
+       "snippet": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

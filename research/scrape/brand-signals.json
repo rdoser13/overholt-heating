@@ -1,0 +1,636 @@
+{
+  "start_url": "https://www.overholtheating.com/",
+  "crawled_pages": 20,
+  "pages": [
+    {
+      "url": "https://www.overholtheating.com/",
+      "file": "pages/home.txt",
+      "title": "",
+      "meta_description": "",
+      "h1": [
+        "",
+        "If Your Furnace Won't Go...",
+        "Call the Big \"O\"",
+        "That goes for your air conditioner too"
+      ],
+      "h2": [
+        "How Can We Help You?"
+      ],
+      "visible_words": 411
+    },
+    {
+      "url": "https://www.overholtheating.com/sitemap/",
+      "file": "pages/sitemap.txt",
+      "title": "Overholt Heating & Air Conditioning \u00bb Sitemap",
+      "meta_description": "",
+      "h1": [
+        "Overholt Heating & Air Conditioning"
+      ],
+      "h2": [
+        "Sitemap",
+        "Info & Utils",
+        "Leave a Reply",
+        "Pages",
+        "Archives",
+        "Categories",
+        "Meta"
+      ],
+      "visible_words": 137
+    },
+    {
+      "url": "https://www.overholtheating.com/privacy_policy/",
+      "file": "pages/privacy-policy.txt",
+      "title": "Privacy Policy |",
+      "meta_description": "",
+      "h1": [
+        "Privacy Policy of Overholt Heating and Air Conditioning, Inc"
+      ],
+      "h2": [
+        "Information Collection and Use",
+        "Log Data",
+        "Cookies",
+        "Service Providers",
+        "Security",
+        "Links to Other Sites",
+        "Changes to This Privacy Policy",
+        "Contact Us"
+      ],
+      "visible_words": 736
+    },
+    {
+      "url": "https://www.overholtheating.com/about/",
+      "file": "pages/about.txt",
+      "title": "About |",
+      "meta_description": "",
+      "h1": [],
+      "h2": [],
+      "visible_words": 348
+    },
+    {
+      "url": "https://www.overholtheating.com/contact/",
+      "file": "pages/contact.txt",
+      "title": "Contact |",
+      "meta_description": "",
+      "h1": [],
+      "h2": [
+        "For Fastest Service Call",
+        "440-944-1202"
+      ],
+      "visible_words": 36
+    },
+    {
+      "url": "https://www.overholtheating.com/repair/",
+      "file": "pages/repair.txt",
+      "title": "Repair |",
+      "meta_description": "",
+      "h1": [
+        "",
+        "Your Heating & Air ConditioningRepair Specialists for Over 50 YEARS",
+        ""
+      ],
+      "h2": [
+        "How Can We Help You?",
+        "3 EASY STEPS",
+        "Our Promise"
+      ],
+      "visible_words": 311
+    },
+    {
+      "url": "https://www.overholtheating.com/replacement/",
+      "file": "pages/replacement.txt",
+      "title": "Replacement |",
+      "meta_description": "",
+      "h1": [
+        "",
+        "Air Conditioner and Furnace Installation"
+      ],
+      "h2": [
+        "How Can We Help You?",
+        "3 EASY STEPS",
+        "Our Promise"
+      ],
+      "visible_words": 426
+    },
+    {
+      "url": "https://www.overholtheating.com/maintenance/",
+      "file": "pages/maintenance.txt",
+      "title": "Maintenance |",
+      "meta_description": "",
+      "h1": [
+        "",
+        "Your Heating & Air ConditioningMaintenance Specialists for Over 50 YEARS",
+        ""
+      ],
+      "h2": [
+        "How Can We Help You?",
+        "3 EASY STEPS",
+        "Our Promise"
+      ],
+      "visible_words": 250
+    },
+    {
+      "url": "https://www.overholtheating.com/financing/",
+      "file": "pages/financing.txt",
+      "title": "Financing |",
+      "meta_description": "",
+      "h1": [],
+      "h2": [
+        "Our Promise"
+      ],
+      "visible_words": 259
+    },
+    {
+      "url": "https://www.overholtheating.com/sensipredict/",
+      "file": "pages/sensipredict.txt",
+      "title": "Sensi Predict |",
+      "meta_description": "",
+      "h1": [
+        "A Check Engine Light For Your Home",
+        "Predict. Prevent. Protect."
+      ],
+      "h2": [
+        "Sensi Predict Smart HVAC Solution",
+        "Sensi Predict keeps youin-the-know and in control."
+      ],
+      "visible_words": 396
+    },
+    {
+      "url": "https://www.overholtheating.com/sensipredictprice/",
+      "file": "pages/sensipredictprice.txt",
+      "title": "Sensi Predict Price |",
+      "meta_description": "",
+      "h1": [
+        "Predict. Prevent. Protect."
+      ],
+      "h2": [
+        "Pricing Plans",
+        "Sensi Predict Smart HVAC Solution",
+        "Sensi Predict keeps youin-the-know and in control."
+      ],
+      "visible_words": 592
+    },
+    {
+      "url": "https://www.overholtheating.com/winter21/",
+      "file": "pages/winter21.txt",
+      "title": "Winter Special |",
+      "meta_description": "",
+      "h1": [
+        "Having Trouble With Your Heating? We Can Help!"
+      ],
+      "h2": [
+        "Let's Start By Saving You Money",
+        "Specializing In Home HVAC Repair and Replacement.",
+        "Let's Get Started",
+        "Northeast Ohio's Home Heating & Air Conditioning Experts!",
+        "What Are You Waiting For? Let's Get You Warm and Cozy!"
+      ],
+      "visible_words": 485
+    },
+    {
+      "url": "https://www.overholtheating.com/water-heater-special/",
+      "file": "pages/water-heater-special.txt",
+      "title": "Water Heater Special |",
+      "meta_description": "",
+      "h1": [
+        "Having Trouble With Your Water Heater? We Can Help!"
+      ],
+      "h2": [
+        "Let's Start By Saving You Money",
+        "Specializing In Home Water Heater Repair and Replacement.",
+        "Let's Get Started",
+        "Northeast Ohio's Home Water Heater Experts!",
+        "What Are You Waiting For? Call Now!"
+      ],
+      "visible_words": 466
+    },
+    {
+      "url": "https://www.overholtheating.com/schedule/hvac-services/",
+      "file": "pages/schedule-hvac-services.txt",
+      "title": "HVAC Services | Overholt Heating & Air Conditioning |",
+      "meta_description": "",
+      "h1": [
+        "Your Choice for the Best HVAC Services in Willoughby & Surrounding Areas",
+        "Request HVAC Service"
+      ],
+      "h2": [
+        "WHY CHOOSE US",
+        "OUR SERVICES",
+        "About Overholt Heating and Air Conditioning:",
+        "SERVICE AREA",
+        "Get in touch with us."
+      ],
+      "visible_words": 843
+    },
+    {
+      "url": "https://www.overholtheating.com/schedule/",
+      "file": "pages/schedule.txt",
+      "title": "Overholt Heating & Air Conditioning \u00bb schedule",
+      "meta_description": "",
+      "h1": [
+        "Overholt Heating & Air Conditioning"
+      ],
+      "h2": [
+        "schedule",
+        "Info & Utils",
+        "Pages",
+        "Archives",
+        "Categories",
+        "Meta"
+      ],
+      "visible_words": 126
+    },
+    {
+      "url": "https://www.overholtheating.com/slide-anything-popup-preview/",
+      "file": "pages/slide-anything-popup-preview.txt",
+      "title": "",
+      "meta_description": "",
+      "h1": [],
+      "h2": [],
+      "visible_words": 108
+    },
+    {
+      "url": "https://www.overholtheating.com/thank-you/",
+      "file": "pages/thank-you.txt",
+      "title": "Thank You | Overholt Heating & Air Conditioning |",
+      "meta_description": "",
+      "h1": [],
+      "h2": [],
+      "visible_words": 75
+    },
+    {
+      "url": "https://www.overholtheating.com/schedule/thank-you/",
+      "file": "pages/schedule-thank-you.txt",
+      "title": "Thank You |",
+      "meta_description": "",
+      "h1": [],
+      "h2": [
+        "THANKS FOR CONTACTING US!"
+      ],
+      "visible_words": 53
+    },
+    {
+      "url": "https://www.overholtheating.com/schedule/landing-page-template/",
+      "file": "pages/schedule-landing-page-template.txt",
+      "title": "landing page template |",
+      "meta_description": "",
+      "h1": [
+        "Lorem Ipsum has been the industry's",
+        "Request Service"
+      ],
+      "h2": [
+        "WHY CHOOSE US",
+        "OUR SERVICES",
+        "ABOUT US",
+        "SERVICE AREA",
+        "GET QUALITY SERVICE"
+      ],
+      "visible_words": 952
+    },
+    {
+      "url": "https://www.overholtheating.com/wp-login.php",
+      "file": "pages/wp-login-php.txt",
+      "title": "Bot Verification",
+      "meta_description": "",
+      "h1": [],
+      "h2": [],
+      "visible_words": 10
+    }
+  ],
+  "likely_js_rendered": false,
+  "colors_by_frequency": [
+    [
+      "#ffffff",
+      1107
+    ],
+    [
+      "#192e45",
+      356
+    ],
+    [
+      "#0d72b9",
+      290
+    ],
+    [
+      "#000000",
+      231
+    ],
+    [
+      "#ed3532",
+      167
+    ],
+    [
+      "#ed3432",
+      116
+    ],
+    [
+      "#aca48d",
+      56
+    ],
+    [
+      "#ff6900",
+      51
+    ],
+    [
+      "#f77d6c",
+      50
+    ],
+    [
+      "#0693e3",
+      37
+    ],
+    [
+      "#eeeeee",
+      36
+    ],
+    [
+      "#cf2e2e",
+      34
+    ],
+    [
+      "#fcb900",
+      34
+    ],
+    [
+      "#9b51e0",
+      34
+    ],
+    [
+      "#3569b4",
+      31
+    ],
+    [
+      "#0177b5",
+      31
+    ],
+    [
+      "#eaeaea",
+      29
+    ],
+    [
+      "#333333",
+      29
+    ],
+    [
+      "#252525",
+      29
+    ],
+    [
+      "#fffdfd",
+      26
+    ],
+    [
+      "#32373c",
+      23
+    ],
+    [
+      "#464646",
+      22
+    ],
+    [
+      "#fdf9e8",
+      21
+    ],
+    [
+      "#00d084",
+      20
+    ],
+    [
+      "#020381",
+      20
+    ]
+  ],
+  "css_brand_variables": [
+    [
+      "--tve-applied-color: rgb(255,255,255) !important",
+      31
+    ],
+    [
+      "--tcb-applied-color: rgb(25, 46, 69)  !important",
+      27
+    ],
+    [
+      "--tcb-applied-color: rgb(25,46,69)",
+      24
+    ],
+    [
+      "--tcb-typography-color: rgb(25,46,69)",
+      24
+    ],
+    [
+      "--tve-applied-color: rgb(25,46,69)",
+      24
+    ],
+    [
+      "--tcb-color-0: rgb(25, 46, 69)",
+      19
+    ],
+    [
+      "--tcb-color-0-h: 211",
+      19
+    ],
+    [
+      "--tcb-color-0-s: 46%",
+      19
+    ],
+    [
+      "--tcb-color-0-l: 18%",
+      19
+    ],
+    [
+      "--tcb-color-0-a: 1",
+      19
+    ],
+    [
+      "--tcb-color-1: rgb(172, 164, 141)",
+      19
+    ],
+    [
+      "--tcb-color-1-h: 44",
+      19
+    ],
+    [
+      "--tcb-color-1-s: 15%",
+      19
+    ],
+    [
+      "--tcb-color-1-l: 61%",
+      19
+    ],
+    [
+      "--tcb-color-1-a: 1",
+      19
+    ],
+    [
+      "--tcb-applied-color: rgb(255,255,255) !important",
+      18
+    ],
+    [
+      "--wp--preset--color--black: #000000",
+      17
+    ],
+    [
+      "--wp--preset--color--cyan-bluish-gray: #abb8c3",
+      17
+    ],
+    [
+      "--wp--preset--color--white: #ffffff",
+      17
+    ],
+    [
+      "--wp--preset--color--pale-pink: #f78da7",
+      17
+    ],
+    [
+      "--wp--preset--color--vivid-red: #cf2e2e",
+      17
+    ],
+    [
+      "--wp--preset--color--luminous-vivid-orange: #ff6900",
+      17
+    ],
+    [
+      "--wp--preset--color--luminous-vivid-amber: #fcb900",
+      17
+    ],
+    [
+      "--wp--preset--color--light-green-cyan: #7bdcb5",
+      17
+    ],
+    [
+      "--wp--preset--color--vivid-green-cyan: #00d084",
+      17
+    ],
+    [
+      "--wp--preset--color--pale-cyan-blue: #8ed1fc",
+      17
+    ],
+    [
+      "--wp--preset--color--vivid-cyan-blue: #0693e3",
+      17
+    ],
+    [
+      "--wp--preset--color--vivid-purple: #9b51e0",
+      17
+    ],
+    [
+      "--tcb-local-color-icon: rgb(237,52,50)",
+      14
+    ],
+    [
+      "--tcb-local-color-var: rgb(237,52,50)",
+      14
+    ]
+  ],
+  "fonts_by_frequency": [
+    [
+      "Open Sans",
+      140
+    ],
+    [
+      "Bree Serif",
+      61
+    ],
+    [
+      "Droid Sans' !important",
+      38
+    ],
+    [
+      "Ubuntu' !important",
+      38
+    ],
+    [
+      "Playfair Display' !important",
+      38
+    ],
+    [
+      "Josefin Sans' !important",
+      38
+    ],
+    [
+      "Roboto !important",
+      26
+    ],
+    [
+      "Arial",
+      16
+    ],
+    [
+      "Barlow",
+      16
+    ],
+    [
+      "Oxygen",
+      8
+    ],
+    [
+      "Roboto",
+      8
+    ],
+    [
+      "lg",
+      8
+    ],
+    [
+      "Poppins",
+      5
+    ],
+    [
+      "gform-icons-theme",
+      5
+    ],
+    [
+      "icomoon",
+      4
+    ]
+  ],
+  "google_fonts": [
+    "Josefin Sans",
+    "Open Sans"
+  ],
+  "logo_candidates": [
+    "images/001-Overholt-Heating-and-Air-logo-with-mascot-full-color-horizon.png",
+    "images/029-cropped-Site-Icon-32x32.png",
+    "images/030-cropped-Site-Icon-192x192.png",
+    "images/031-cropped-Site-Icon-180x180.png"
+  ],
+  "hero_quality_images_1400w_plus": [
+    "images/001-Overholt-Heating-and-Air-logo-with-mascot-full-color-horizon.png",
+    "images/004-Home-Background.jpg",
+    "images/005-Truck-Home-Page.jpg",
+    "images/006-OVERHOLT-Website-Header-2.jpg",
+    "images/007-iStock-Repair.jpg",
+    "images/008-Replacement-Background.jpg",
+    "images/009-Maintenance-Background.jpg",
+    "images/011-dl-monthly-report-data-5423228.png",
+    "images/012-dl-sensi-predict-hub-data-5423234.png",
+    "images/013-dl-hub-on-hvac-unit-with-sensors-data-5423224.png",
+    "images/014-3-section-1.jpg",
+    "images/017-heating-special-header.jpg",
+    "images/018-Website-1920.jpg",
+    "images/023-Overholt-Truck-Wrapped.jpg",
+    "images/025-ac-fan.jpg",
+    "images/026-Untitled.jpg",
+    "images/027-OVERHOLT-Website-Header-JPEG.jpg"
+  ],
+  "images_downloaded": 31,
+  "social_links": {},
+  "phones_by_frequency": [
+    [
+      "(440) 944-1202",
+      133
+    ],
+    [
+      "(440) 664-2787",
+      3
+    ],
+    [
+      "(440) 291-3169",
+      3
+    ]
+  ],
+  "emails_by_frequency": [],
+  "jsonld_blocks": [],
+  "failures": [
+    "image https://toolbox.mysynchrony.com/images/SF_logo_goldcharcoal_transparent_rgb_250px.png: HTTP Error 404: Not Found"
+  ]
+}

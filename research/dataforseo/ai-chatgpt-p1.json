@@ -1,0 +1,522 @@
+{
+ "version": "0.1.20261210",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "14.5715 sec.",
+ "cost": 0.004,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "12181922-1481-0629-0000-96638f9c6f96",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "14.5331 sec.",
+   "cost": 0.004,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "ai_optimization",
+    "chat_gpt",
+    "llm_scraper",
+    "live",
+    "advanced"
+   ],
+   "data": {
+    "api": "ai_optimization",
+    "function": "live",
+    "se": "chat_gpt",
+    "keyword": "Who is the best HVAC company in Willoughby, Ohio?",
+    "location_name": "United States",
+    "language_code": "en",
+    "force_web_search": true,
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "keyword": "Who is the best HVAC company in Willoughby, Ohio?",
+     "location_code": 2840,
+     "language_code": "en",
+     "model": "gpt-6",
+     "check_url": "https://chatgpt.com/?prompt=Who%20is%20the%20best%20HVAC%20company%20in%20Willoughby%2C%20Ohio%3F&hints=search",
+     "datetime": "2026-12-18 19:22:33 +00:00",
+     "markdown": "Based on current ratings, review volume, local reputation, and available service information, **Overholt Heating & Air Conditioning is my top recommendation for HVAC service in Willoughby, Ohio.**\n\nIt stands out because it combines a strong customer rating with an established local presence and a substantial number of reviews.\n\n## Top 4 HVAC companies in Willoughby\n\n![Air Conditioning Cleaning, Check and Safety Inspection Berea, Strongsville OH - Max Air Comfort | Serving All of Cleveland](https://images.openai.com/static-rsc-4/m1rCdXkeOjecEUpNBVmdNmoq4ul4sauss9kZyqrgCFwqvEoywV4V8qhM3839cB-0bHLQqFqZmtXCryunvqHAjYkGyL0WbJ6URsZe4vutXEHjo9rP4LoqTDYtFuE3UpTx5qQYg71hrSodgqSCV0tPqdmLdnDWalZqsr0savtxgJPcSTRQtsBtU1RcncoBRIqX?purpose=fullsize)\n\n**1\\. Overholt Heating & Air Conditioning**\n\n(My top pick)\n\n# 4.9/5\n\n165 reviews \u00b7 Willoughby\n\n- Family-owned local company.\n- Furnace and AC repair and replacement.\n- Flat-rate pricing advertised.\n- Strong local reputation.\n\n**Phone\\:** \\(440) 944-1202\n\n5900 SOM Center Rd, Willoughby\n\n---\n\n\n\n**2\\. A.J. Parker Plumbing, Heating & Air Conditioning**\n\n## 4.9/5\n\n66 reviews \u00b7 Willoughby\n\n- Family-owned business.\n- Heating, cooling and plumbing.\n- Positive feedback about emergency responsiveness.\n\n**Phone\\:** \\(440) 942-3800\n\n---\n\n![$35 Service Calls Specials: Keep Your Home Comfortable All Year with Patriot Heating & Cooling \u2744\ufe0f\ud83d\udd25 - Patriot Heating and Cooling](https://images.openai.com/static-rsc-4/Q2YrhzO9HFetj1RxF6EcWRb3OhV3q0S5jKBUA6AqDopIJ-vAO6CEyns_-UhTg4LD0RBARSjkyC92CKOKG_vqk41-spscxIvCA1fLCQ0buHdC1qJpASvXFSZdneiGkHoEizW5PqUvTzMOy_gumGhxCnGZlbsfkTSoiloJE8zkn5bMyCbmVRFHA4snbzhfJSiF?purpose=fullsize)\n\n**3\\. Patriot Mechanical Heating & Cooling**\n\n## 4.8/5\n\n103 reviews \u00b7 Willoughby\n\n- Furnace and AC installation.\n- Heating and cooling repairs.\n- Advertises 24-hour emergency service.\n\n**Phone\\:** Check company website.\n\n[Company website](http://www.patriotmechanicalheat.com/)\n\n---\n\n![Load vs Capacity in HVAC: A Simple Guide to Smarter System Sizing](https://images.openai.com/static-rsc-4/xdItJYh5GU54ksRczlGqMA1X1MOiJ2U9GtPpgo99OidDN17w9yFIPlkXcKiiGgzDISXt8h6UhD5czvugU3R2B9wZ3nQkeLYYt-Q6DauTHxCq8mBpoZqJUn7D34zJrz9O05htgk_iHZvliq22NH0UyGOnxcUptTYkZ8SyevyjUBGCOKsbuud6AutLxDqFaW7x?purpose=fullsize)\n\n**4\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\n## 5.0/5\n\n573 reviews \u00b7 Mentor\n\n- Excellent review volume.\n- Furnace and AC installation.\n- Repairs and emergency service.\n- Serves the greater Cleveland area.\n\n**Phone\\:** \\(216) 228-8336\n\n*Ratings and review counts are based on available business listings and can change.*\n\n## Where they're located\n\n\n## My recommendation\n\nI'd start with Overholt and A.J. Parker. Get estimates from both before committing to a major installation.\n\nAsk each company for\\:\n\n- A written estimate with equipment and labor broken out.\n- Warranty details on parts and labor.\n- Confirmation of licensing and insurance.\n- Financing options, if needed.\n\n## One question that would help me narrow this down\\:\n\n**What HVAC work do you need?**\n\n- Furnace repair or replacement\n- Air conditioning repair or replacement\n- Complete new heating and cooling system\n- Routine maintenance or tune-up\n- Heat pump installation\n- Commercial HVAC\n\nI can narrow this down to the best company for that particular job rather than simply the highest-rated company.",
+     "search_results": [
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://reviews.birdeye.com/patriot-mechanical-heating-cooling-165415951560616?utm_source=chatgpt.com",
+       "domain": "reviews.birdeye.com",
+       "title": "Patriot Mechanical Heating & Cooling - 103 Reviews - Heating & Air Conditioning/HVAC in Willoughby, OH - Birdeye",
+       "description": "PATRIOT MECHANICAL HEATING & COOLING  4.8  [Button: 103 reviews]  * Heating & Air Conditioning/HVAC * Willoughby, OH  ABOUT THIS BUSINESS  ContractorsHeating & Air Conditioning/HVAC  LOCATION DETAILS...",
+       "breadcrumb": "birdeye.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://reviews.birdeye.com/d/heating-air-conditioning-hvac/willoughby-oh/?utm_source=chatgpt.com",
+       "domain": "reviews.birdeye.com",
+       "title": "Top Heating & Air Conditioning/HVAC Companies in Willoughby, OH | Birdeye",
+       "description": "[Input: Search business or category][Input: City, State, or Zip code]  Image: search  [Button: Write a review]  For businesses  [Input]  BEST HEATING & AIR CONDITIONING/HVAC STORES IN WILLOUGHBY, OH...",
+       "breadcrumb": "birdeye.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://reviews.birdeye.com/d/contractors/willoughby-oh/?utm_source=chatgpt.com",
+       "domain": "reviews.birdeye.com",
+       "title": "Top Contractors Companies in Willoughby, OH | Birdeye",
+       "description": "BEST CONTRACTORS IN WILLOUGHBY, OH  Open now Filter by  107 businesses found  Sort:  Recommended  Image: 1. Dynamic Roofing Solutions  1DYNAMIC ROOFING SOLUTIONS  4.9  192 reviews  2182 Lost Nation R...",
+       "breadcrumb": "birdeye.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.bestprosintown.com/oh/willoughby/hvac/?utm_source=chatgpt.com",
+       "domain": "www.bestprosintown.com",
+       "title": "6 Best Heating & Air Conditioning Near Willoughby, OH - 2026 BestProsInTown",
+       "description": "BEST HEATING & AIR CONDITIONING / HVAC IN WILLOUGHBY  Below are the best 6 HVAC services in Willoughby picked by BestProsInTown  6 BUSINESSES  1  TOM SCHAEFER PLUMBING  4350 Glenbrook Road, Willoughb...",
+       "breadcrumb": "bestprosintown.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.angi.com/companylist/us/oh/willoughby/hvac.htm?utm_source=chatgpt.com",
+       "domain": "www.angi.com",
+       "title": "Top 10 Best Heating and air conditioning pros in Willoughby, OH | Angi",
+       "description": "Image: Top-rated heating and air conditioning pros.  GET MATCHED WITH TOP HEATING AND AIR CONDITIONING PROS IN WILLOUGHBY, OH  ENTER YOUR ZIP AND GET MATCHED WITH UP TO 5 PROS  [Input: ZIP Code]  [Bu...",
+       "breadcrumb": "angi.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.homeadvisor.com/c.Air-Conditioning.Willoughby.OH.-12002.html?utm_source=chatgpt.com",
+       "domain": "www.homeadvisor.com",
+       "title": "Top-Rated Air Conditioning Services Experts in Willoughby, OH | HomeAdvisor",
+       "description": "FIND AIR CONDITIONING PROS IN WILLOUGHBY  Anderson HVAC + Plumbing + Electrical 4.8(317)Central A/C - InstallCentral A/C - Install - For BusinessCentral A/C - Service or Repair+10 more Serving Willou...",
+       "breadcrumb": "homeadvisor.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://plumbinginformationsite.com/oh/lake-county/tom-schaefer-plumbing-heating-and-cooling/?utm_source=chatgpt.com",
+       "domain": "plumbinginformationsite.com",
+       "title": "Tom Schaefer Plumbing, Heating & Cooling in Willoughby, OH",
+       "description": "TOM SCHAEFER PLUMBING, HEATING & COOLING  Plumbing \u00b7 HVAC \u00b7 Water heater repair and replacement \u00b7 Faucet, toilet and fixture work \u00b7 Sewer line repair \u00b7 Repiping \u00b7 AC repair \u00b7 Ductless mini-splits \u00b7 W...",
+       "breadcrumb": "plumbinginformationsite.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.hvaccompaniesdirectory.com/state/oh/willoughby?utm_source=chatgpt.com",
+       "domain": "www.hvaccompaniesdirectory.com",
+       "title": "HVAC companies in Willoughby, OH | HVAC Companies Directory",
+       "description": "HVAC COMPANIES IN WILLOUGHBY, OH  5 public business listings in Willoughby.  Image: Tom Schaefer Plumbing, Heating & Cooling logo4.9 / 5 369 public reviews  Plumber  TOM SCHAEFER PLUMBING, HEATING &...",
+       "breadcrumb": "hvaccompaniesdirectory.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://findhvacrepair.com/place/ohio/willoughby/overholt-heating-air-conditioning?utm_source=chatgpt.com",
+       "domain": "findhvacrepair.com",
+       "title": "Overholt Heating & Air Conditioning | Find HVAC Repair",
+       "description": "HVAC contractor HVAC contractor  OVERHOLT HEATING & AIR CONDITIONING  \u2605\u2605\u2605\u2605\u00bd 4.8/5 (87 reviews)  5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094 (440) 944-1202 Website  REVIEWS (87)  Image: Joe Ros...",
+       "breadcrumb": "findhvacrepair.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.contractorsranked.com/contractors/willoughby-oh?utm_source=chatgpt.com",
+       "domain": "www.contractorsranked.com",
+       "title": "Contractors in Willoughby, OH (2026): 38 Trades Ranked",
+       "description": "CR Score  HVAC CONTRACTORS  266 ranked HVAC contractors serve Willoughby.  1. 1  Anderson HVAC, Plumbing & Electrical  4.9 from 3,190 Google reviews \u00b7 7 mi away  85 CR Score 2. 2  Lakeshore Heating &...",
+       "breadcrumb": "contractorsranked.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://wfhann.com/service-area/willoughby-oh/?utm_source=chatgpt.com",
+       "domain": "wfhann.com",
+       "title": "Local HVAC & Plumbing Company in Willoughby, OH",
+       "description": "HEATING, COOLING & PLUMBING SERVICES IN WILLOUGHBY, OH  When you need a professional plumbing and HVAC company in Willoughby, OH, remember W.F. Hann & Sons. We install, maintain, and repair all types...",
+       "breadcrumb": "wfhann.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.thumbtack.com/oh/willoughby/hvac-contractors?utm_source=chatgpt.com",
+       "domain": "www.thumbtack.com",
+       "title": "The 10 Best HVAC Contractors in Willoughby, OH (with Free Estimates)",
+       "description": "HVAC CONTRACTORS NEAR WILLOUGHBY, OH  TOP PROS FOR YOUR PROJECT  Filters  These pros consistently receive high praise in customer reviews.These popular pros are highly sought after for their quality...",
+       "breadcrumb": "thumbtack.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-high-point/index.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "Home - HVAC",
+       "description": "* 2917 Archdale Rd, High Point, NC 27263 * +1 336-814-2613  BUSINESS HOURS  Mon-Fri : 8am-5pm  PREMIUM HVAC SERVICES  Quality Without Compromise  RESIDENTIAL & COMMERCIAL  HEATING & COOLING SERVICES...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-dublin/commercial-hvac-maintenance-diablo-ca.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "commercial hvac maintenance-Diablo, CA",
+       "description": "Do not wait to contact us the moment an emergency develops!  24 HOUR SERVICE  We provide HVAC support services 24 hours a day, 7 days a week, 365 days a year. Among our many service options, we assure...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/hvac-high-point/services.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "Services - HVAC",
+       "description": "WHAT WE DO?  WITH DECADES OF EXPERIENCE, THE ONLY COMPANY YOU WANT WORKING ON YOUR HVAC SYSTEM ARE THE TECHNICIANS FROM EARNHARDT HEATING & COOLING, INC..  Residential HVAC Service  Are you looking f...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/media.heightsobserver.org/issue_pdfs/TheHeightsObserver_Vol_12_Issue_04.pdf?utm_source=chatgpt.com#page=13",
+       "domain": "s3.amazonaws.com",
+       "title": "# COMMUNITY NEWS",
+       "description": "</visual_element>  BEST OF THE HEIGHTS  the years, is owned by Dawn and Alex Quintana. One unique feature of the day spa and barber shop is a secret speakeasy that serves classic craft cocktails. Sits...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/media.heightsobserver.org/issue_pdfs/TheHeightsObserver_Vol_17_Issue_08.pdf?utm_source=chatgpt.com#page=2",
+       "domain": "s3.amazonaws.com",
+       "title": "# OPINION\n\n## HEIGHTS OBSERVER\n\nThe *Heights Obser",
+       "description": "*  ---  BEST OF HEIGHTS CONTINUED FROM PAGE 1  **Best Salon or Spa:** Shawn Paul Salon Runners-up: Quintana\u2019s Barber & Dream Spa, Studio Taylor  **Best Place for a Manicure/Pedicure:** Shawn Paul Salo...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/ab-22/allied-hvac-etna-oh.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "allied hvac-Etna, OH",
+       "description": "* 20 S 3rd St #210, Columbus, OH 43215 * +1 614-238-6689  FIND US AT  20 S 3rd St #210 Columbus, OH 43215  CALL US AT  +1 614-238-6689  BUSINESS HOURS  Open 24 hours  COMMERCIAL HEATING REPAIR EXPERTS...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/media.westlakebayvillageobserver.com/issue_pdfs/Westlake%7CBayVillageObserver_Vol_11_Issue_10.pdf?utm_source=chatgpt.com#page=2",
+       "domain": "s3.amazonaws.com",
+       "title": "Newspaper",
+       "description": "ADVERTISEMENT \u2014 WESTLAND HEATING & AIR CONDITIONING  <visual_element id=\"e2\"> Tall, brightly colored yellow-to-orange advertisement with a cartoon sun wearing sunglasses, a Westland service van, and p...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/ab-22/bard-hvac-new-albany-oh.html?utm_source=chatgpt.com",
+       "domain": "s3.amazonaws.com",
+       "title": "bard hvac-New Albany, OH",
+       "description": "Have you been getting ill more? It might not just be the season, it may be the air in your house! If your heating system is having a hard time, it can\u2019t efficiently manage air in your home, resulting...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/buildercloud/ff9ce2902d67845a605018f5f1dcd9a8.pdf?utm_source=chatgpt.com#page=37",
+       "domain": "s3.amazonaws.com",
+       "title": "2026 Version Joe Homeowner's Manual",
+       "description": "CARING FOR YOUR HOME  LIMITED ONE-YEAR WARRANTY GUIDELINES  The air conditioning system should maintain a temperature of 78 degrees F or a differential of 15 degrees from the outside temperature, meas...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/omeka-lorain/original/0d8a5f26d92b30f8757d1fdf8ab183b2.pdf?utm_source=chatgpt.com#page=8",
+       "domain": "s3.amazonaws.com",
+       "title": "# THE PRESS & LIGHT \u2014 CLASSIFIED ADVERTISEMENTS",
+       "description": "DISPLAY ADVERTISEMENTS  NEED AN EXPERT?  Large black advertisement with white lettering reading \"NEED AN EXPERT?\" Five illustrated service icons depict a house, plumbing tools, a paintbrush and other...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://s3.amazonaws.com/media.heightsobserver.org/issue_pdfs/TheHeightsObserver_Vol_16_Issue_03.pdf?utm_source=chatgpt.com#page=10",
+       "domain": "s3.amazonaws.com",
+       "title": "CLEVELAND HEIGHTS NEWS",
+       "description": "APPLE CONSTRUCTION  Residential Contractor Serving Greater Cleveland since 1980 Kitchens, bathrooms, additions and more  **216-321-6639**  www.apple-construction.com \u2022 email: appleconstructioncle@gma...",
+       "breadcrumb": ".s3.amazonaws.com"
+      },
+      {
+       "type": "chatgpt_search_result",
+       "url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1689504.015&utm_source=chatgpt.com",
+       "domain": "www.osha.gov",
+       "title": "Inspection Detail | Occupational Safety and Health Administration osha.gov",
+       "description": "INSPECTION DETAIL  Case Status: CLOSED  INSPECTION: 1689504.015 - A-AA TERRY THE PLUMBER, LLC  Inspection Information - Office: Cleveland Area Office    Inspection Nr: 1689504.015  Report ID: 0522300...",
+       "breadcrumb": "osha.gov"
+      }
+     ],
+     "sources": [
+      {
+       "type": "chat_gpt_source",
+       "title": "Company website",
+       "snippet": null,
+       "domain": "www.patriotmechanicalheat.com",
+       "url": "http://www.patriotmechanicalheat.com/",
+       "thumbnail": null,
+       "source_name": null,
+       "publication_date": null,
+       "markdown": "[Company website](http://www.patriotmechanicalheat.com/)"
+      }
+     ],
+     "fan_out_queries": [
+      "best HVAC companies in Willoughby Ohio reviews ratings licensed insured"
+     ],
+     "brand_entities": [
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Overholt Heating & Air Conditioning",
+       "category": "local_business",
+       "markdown": "Overholt Heating & Air Conditioning",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "A.J. Parker Plumbing, Heating & Air Conditioning",
+       "category": "local_business",
+       "markdown": "A.J. Parker Plumbing, Heating & Air Conditioning",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "Patriot Mechanical Heating & Cooling",
+       "category": "local_business",
+       "markdown": "Patriot Mechanical Heating & Cooling",
+       "urls": null
+      },
+      {
+       "type": "chat_gpt_brand_entity",
+       "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "category": "local_business",
+       "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+       "urls": null
+      }
+     ],
+     "se_results_count": 0,
+     "item_types": [
+      "chat_gpt_text",
+      "chat_gpt_images",
+      "chat_gpt_local_businesses"
+     ],
+     "items_count": 11,
+     "items": [
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "markdown": "Based on current ratings, review volume, local reputation, and available service information, **Overholt Heating & Air Conditioning is my top recommendation for HVAC service in Willoughby, Ohio.**\n\nIt stands out because it combines a strong customer rating with an established local presence and a substantial number of reviews.\n\n## Top 4 HVAC companies in Willoughby\n\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Overholt Heating & Air Conditioning",
+         "category": "local_business",
+         "markdown": "Overholt Heating & Air Conditioning",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 1,
+       "rank_absolute": 2,
+       "markdown": "![Air Conditioning Cleaning, Check and Safety Inspection Berea, Strongsville OH - Max Air Comfort | Serving All of Cleveland](https://images.openai.com/static-rsc-4/m1rCdXkeOjecEUpNBVmdNmoq4ul4sauss9kZyqrgCFwqvEoywV4V8qhM3839cB-0bHLQqFqZmtXCryunvqHAjYkGyL0WbJ6URsZe4vutXEHjo9rP4LoqTDYtFuE3UpTx5qQYg71hrSodgqSCV0tPqdmLdnDWalZqsr0savtxgJPcSTRQtsBtU1RcncoBRIqX?purpose=fullsize)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://maxaircomfort.com/air-conditioning-cleaning-check-and-safety-inspection/",
+         "alt": "Air Conditioning Cleaning, Check and Safety Inspection Berea, Strongsville OH - Max Air Comfort | Serving All of Cleveland",
+         "image_url": "https://images.openai.com/static-rsc-4/m1rCdXkeOjecEUpNBVmdNmoq4ul4sauss9kZyqrgCFwqvEoywV4V8qhM3839cB-0bHLQqFqZmtXCryunvqHAjYkGyL0WbJ6URsZe4vutXEHjo9rP4LoqTDYtFuE3UpTx5qQYg71hrSodgqSCV0tPqdmLdnDWalZqsr0savtxgJPcSTRQtsBtU1RcncoBRIqX?purpose=fullsize",
+         "markdown": "![Air Conditioning Cleaning, Check and Safety Inspection Berea, Strongsville OH - Max Air Comfort | Serving All of Cleveland](https://images.openai.com/static-rsc-4/m1rCdXkeOjecEUpNBVmdNmoq4ul4sauss9kZyqrgCFwqvEoywV4V8qhM3839cB-0bHLQqFqZmtXCryunvqHAjYkGyL0WbJ6URsZe4vutXEHjo9rP4LoqTDYtFuE3UpTx5qQYg71hrSodgqSCV0tPqdmLdnDWalZqsr0savtxgJPcSTRQtsBtU1RcncoBRIqX?purpose=fullsize)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 2,
+       "rank_absolute": 3,
+       "markdown": "\n\n**1\\. Overholt Heating & Air Conditioning**\n\n(My top pick)\n\n# 4.9/5\n\n165 reviews \u00b7 Willoughby\n\n- Family-owned local company.\n- Furnace and AC repair and replacement.\n- Flat-rate pricing advertised.\n- Strong local reputation.\n\n**Phone\\:** \\(440) 944-1202\n\n5900 SOM Center Rd, Willoughby\n\n---\n\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Overholt Heating & Air Conditioning",
+         "category": "local_business",
+         "markdown": "Overholt Heating & Air Conditioning",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 2,
+       "rank_absolute": 4,
+       "markdown": null,
+       "items": null
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 3,
+       "rank_absolute": 5,
+       "markdown": "\n\n**2\\. A.J. Parker Plumbing, Heating & Air Conditioning**\n\n## 4.9/5\n\n66 reviews \u00b7 Willoughby\n\n- Family-owned business.\n- Heating, cooling and plumbing.\n- Positive feedback about emergency responsiveness.\n\n**Phone\\:** \\(440) 942-3800\n\n---\n\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "A.J. Parker Plumbing, Heating & Air Conditioning",
+         "category": "local_business",
+         "markdown": "A.J. Parker Plumbing, Heating & Air Conditioning",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 3,
+       "rank_absolute": 6,
+       "markdown": "![$35 Service Calls Specials: Keep Your Home Comfortable All Year with Patriot Heating & Cooling \u2744\ufe0f\ud83d\udd25 - Patriot Heating and Cooling](https://images.openai.com/static-rsc-4/Q2YrhzO9HFetj1RxF6EcWRb3OhV3q0S5jKBUA6AqDopIJ-vAO6CEyns_-UhTg4LD0RBARSjkyC92CKOKG_vqk41-spscxIvCA1fLCQ0buHdC1qJpASvXFSZdneiGkHoEizW5PqUvTzMOy_gumGhxCnGZlbsfkTSoiloJE8zkn5bMyCbmVRFHA4snbzhfJSiF?purpose=fullsize)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://www.patriotmechanicalheat.com/blog/hvac-services/35-service-calls-specials-keep-your-home-comfortable-all-year-with-patriot-heating-cooling-%E2%9D%84%EF%B8%8F%F0%9F%94%A5/",
+         "alt": "$35 Service Calls Specials: Keep Your Home Comfortable All Year with Patriot Heating & Cooling \u2744\ufe0f\ud83d\udd25 - Patriot Heating and Cooling",
+         "image_url": "https://images.openai.com/static-rsc-4/Q2YrhzO9HFetj1RxF6EcWRb3OhV3q0S5jKBUA6AqDopIJ-vAO6CEyns_-UhTg4LD0RBARSjkyC92CKOKG_vqk41-spscxIvCA1fLCQ0buHdC1qJpASvXFSZdneiGkHoEizW5PqUvTzMOy_gumGhxCnGZlbsfkTSoiloJE8zkn5bMyCbmVRFHA4snbzhfJSiF?purpose=fullsize",
+         "markdown": "![$35 Service Calls Specials: Keep Your Home Comfortable All Year with Patriot Heating & Cooling \u2744\ufe0f\ud83d\udd25 - Patriot Heating and Cooling](https://images.openai.com/static-rsc-4/Q2YrhzO9HFetj1RxF6EcWRb3OhV3q0S5jKBUA6AqDopIJ-vAO6CEyns_-UhTg4LD0RBARSjkyC92CKOKG_vqk41-spscxIvCA1fLCQ0buHdC1qJpASvXFSZdneiGkHoEizW5PqUvTzMOy_gumGhxCnGZlbsfkTSoiloJE8zkn5bMyCbmVRFHA4snbzhfJSiF?purpose=fullsize)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 4,
+       "rank_absolute": 7,
+       "markdown": "\n\n**3\\. Patriot Mechanical Heating & Cooling**\n\n## 4.8/5\n\n103 reviews \u00b7 Willoughby\n\n- Furnace and AC installation.\n- Heating and cooling repairs.\n- Advertises 24-hour emergency service.\n\n**Phone\\:** Check company website.\n\n[Company website](http://www.patriotmechanicalheat.com/)\n\n---\n\n",
+       "sources": [
+        {
+         "type": "chat_gpt_source",
+         "title": "Company website",
+         "snippet": null,
+         "domain": "www.patriotmechanicalheat.com",
+         "url": "http://www.patriotmechanicalheat.com/",
+         "thumbnail": null,
+         "source_name": null,
+         "publication_date": null,
+         "markdown": "[Company website](http://www.patriotmechanicalheat.com/)"
+        }
+       ],
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "Patriot Mechanical Heating & Cooling",
+         "category": "local_business",
+         "markdown": "Patriot Mechanical Heating & Cooling",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_images",
+       "rank_group": 4,
+       "rank_absolute": 8,
+       "markdown": "![Load vs Capacity in HVAC: A Simple Guide to Smarter System Sizing](https://images.openai.com/static-rsc-4/xdItJYh5GU54ksRczlGqMA1X1MOiJ2U9GtPpgo99OidDN17w9yFIPlkXcKiiGgzDISXt8h6UhD5czvugU3R2B9wZ3nQkeLYYt-Q6DauTHxCq8mBpoZqJUn7D34zJrz9O05htgk_iHZvliq22NH0UyGOnxcUptTYkZ8SyevyjUBGCOKsbuud6AutLxDqFaW7x?purpose=fullsize)",
+       "items": [
+        {
+         "type": "chat_gpt_images_element",
+         "url": "https://thefurnaceoutlet.com/blogs/hvac-tips/load-vs-capacity-in-hvac-a-simple-guide-to-smarter-system-sizing",
+         "alt": "Load vs Capacity in HVAC: A Simple Guide to Smarter System Sizing",
+         "image_url": "https://images.openai.com/static-rsc-4/xdItJYh5GU54ksRczlGqMA1X1MOiJ2U9GtPpgo99OidDN17w9yFIPlkXcKiiGgzDISXt8h6UhD5czvugU3R2B9wZ3nQkeLYYt-Q6DauTHxCq8mBpoZqJUn7D34zJrz9O05htgk_iHZvliq22NH0UyGOnxcUptTYkZ8SyevyjUBGCOKsbuud6AutLxDqFaW7x?purpose=fullsize",
+         "markdown": "![Load vs Capacity in HVAC: A Simple Guide to Smarter System Sizing](https://images.openai.com/static-rsc-4/xdItJYh5GU54ksRczlGqMA1X1MOiJ2U9GtPpgo99OidDN17w9yFIPlkXcKiiGgzDISXt8h6UhD5czvugU3R2B9wZ3nQkeLYYt-Q6DauTHxCq8mBpoZqJUn7D34zJrz9O05htgk_iHZvliq22NH0UyGOnxcUptTYkZ8SyevyjUBGCOKsbuud6AutLxDqFaW7x?purpose=fullsize)"
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 5,
+       "rank_absolute": 9,
+       "markdown": "\n\n**4\\. DeSplinter 72 Degrees Air Conditioning & Heating**\n\n## 5.0/5\n\n573 reviews \u00b7 Mentor\n\n- Excellent review volume.\n- Furnace and AC installation.\n- Repairs and emergency service.\n- Serves the greater Cleveland area.\n\n**Phone\\:** \\(216) 228-8336\n\n*Ratings and review counts are based on available business listings and can change.*\n\n## Where they're located\n",
+       "sources": null,
+       "brand_entities": [
+        {
+         "type": "chat_gpt_brand_entity",
+         "title": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "category": "local_business",
+         "markdown": "DeSplinter 72 Degrees Air Conditioning & Heating",
+         "urls": null
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_local_businesses",
+       "rank_group": 1,
+       "rank_absolute": 10,
+       "markdown": null,
+       "items": [
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Overholt Heating & Air Conditioning",
+         "description": "HVAC contractor",
+         "address": "5900 SOM Ctr Rd Suite 12-157, Willoughby, OH 44094",
+         "phone": "(440) 944-1202",
+         "reviews_count": 165,
+         "url": "https://www.overholtheating.com/",
+         "domain": "www.overholtheating.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 165,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "A J Parker Plumbing Heating and Air Conditioning",
+         "description": "Plumber",
+         "address": "3919 Erie St, Willoughby, OH 44094",
+         "phone": "(440) 942-3800",
+         "reviews_count": 66,
+         "url": "http://ajparkerplumbing.com/",
+         "domain": "ajparkerplumbing.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 4.9,
+          "votes_count": 66,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "Patriot Mechanical Heating & Cooling",
+         "description": "Heating contractor",
+         "address": "38167 Airport Pkwy, Willoughby, OH 44094",
+         "phone": "(440) 350-1211",
+         "reviews_count": 5,
+         "url": "http://www.patriotmechanicalheat.com/?utm_source=chatgpt.com",
+         "domain": "www.patriotmechanicalheat.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 5,
+          "rating_max": 5
+         }
+        },
+        {
+         "type": "chat_gpt_local_businesses_element",
+         "title": "DeSplinter 72 Degrees\u00ae Air Conditioning & Heating",
+         "description": "HVAC contractor",
+         "address": "7960 Tyler Blvd, Mentor, OH 44060",
+         "phone": "(216) 228-8336",
+         "reviews_count": 573,
+         "url": "https://www.72degrees-hvac.com/?utm_source=googlebusiness&utm_medium=organic",
+         "domain": "www.72degrees-hvac.com",
+         "rating": {
+          "rating_type": "Max5",
+          "value": 5,
+          "votes_count": 573,
+          "rating_max": 5
+         }
+        }
+       ]
+      },
+      {
+       "type": "chat_gpt_text",
+       "rank_group": 6,
+       "rank_absolute": 11,
+       "markdown": "\n\n## My recommendation\n\nI'd start with Overholt and A.J. Parker. Get estimates from both before committing to a major installation.\n\nAsk each company for\\:\n\n- A written estimate with equipment and labor broken out.\n- Warranty details on parts and labor.\n- Confirmation of licensing and insurance.\n- Financing options, if needed.\n\n## One question that would help me narrow this down\\:\n\n**What HVAC work do you need?**\n\n- Furnace repair or replacement\n- Air conditioning repair or replacement\n- Complete new heating and cooling system\n- Routine maintenance or tune-up\n- Heat pump installation\n- Commercial HVAC\n\nI can narrow this down to the best company for that particular job rather than simply the highest-rated company.",
+       "sources": null,
+       "brand_entities": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
