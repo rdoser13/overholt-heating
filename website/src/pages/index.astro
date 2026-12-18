@@ -144,7 +144,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
           <span class="h1-place">Your HVAC company in Willoughby, OH, since 1968.</span>
         </h1>
         <p class="hero-sub">
-          Heating, cooling and plumbing for homes across Lake County and the east side.
+          Heating, cooling and plumbing for homes across Lake County and the east side of Greater Cleveland.
           A real person answers day or night, and we call or text 30 minutes before we arrive.
         </p>
         <div class="hero-actions">
@@ -200,7 +200,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
               <p>{s.body}</p>
             </div>
             <figure class="stop-proof">
-              <blockquote><p>"{s.quote.text}"</p></blockquote>
+              <blockquote><p>“{s.quote.text}”</p></blockquote>
               <figcaption>{s.quote.name}, Google review, {s.quote.date}</figcaption>
             </figure>
           </li>
@@ -221,7 +221,7 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
         <a class="btn btn-red" href={`tel:${site.phoneE164}`}><Fragment set:html={phoneIcon} /><span>Call for a second opinion</span></a>
       </div>
       <figure class="second-quote">
-        <blockquote><p>"{reviews.sheila.text}"</p></blockquote>
+        <blockquote><p>{reviews.sheila.text}”</p></blockquote>
         <figcaption>{reviews.sheila.name}, Google review, {reviews.sheila.date}</figcaption>
       </figure>
     </div>
@@ -269,13 +269,13 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
       </div>
       <div class="review-grid">
         <figure class="review review-lead">
-          <blockquote><p>"{reviews.jerry.text}"</p></blockquote>
+          <blockquote><p>“{reviews.jerry.text}”</p></blockquote>
           <figcaption>{reviews.jerry.name}, Google review, {reviews.jerry.date}</figcaption>
         </figure>
         {[reviews.bd, reviews.mary, reviews.embCovers, reviews.greg, reviews.zev].map((r) => (
           <figure class="review">
             <span class="stars small" aria-label="5 out of 5 stars"><Fragment set:html={star.repeat(5)} /></span>
-            <blockquote><p>"{r.text}"</p></blockquote>
+            <blockquote><p>“{r.text}”</p></blockquote>
             <figcaption>{r.name}, Google review, {r.date}</figcaption>
           </figure>
         ))}
@@ -353,16 +353,14 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   .hero {
     position: relative;
     background: var(--navy);
-    background-image: radial-gradient(120% 90% at 85% 10%, #1f5f98 0%, rgba(31, 95, 152, 0) 60%);
     padding: clamp(2.5rem, 2rem + 3vw, 5rem) 0 0;
     overflow: hidden;
     isolation: isolate;
   }
   .hero-grid {
     display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 2rem; align-items: end;
-    position: relative; z-index: 2;
   }
-  .hero-copy { padding-bottom: clamp(7rem, 5rem + 6vw, 11rem); }
+  .hero-copy { padding-bottom: clamp(7rem, 5rem + 6vw, 11rem); position: relative; z-index: 2; }
   .hero h1 { color: var(--white); margin-bottom: 1.25rem; }
   .h1-slogan {
     display: block; font-size: var(--step-4); line-height: 1.02; letter-spacing: -0.015em;
@@ -384,8 +382,18 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   .stars { display: inline-flex; gap: 2px; color: #f6b93b; }
   .stars :global(svg) { width: 1.15rem; height: 1.15rem; }
   .stars.small :global(svg) { width: 1rem; height: 1rem; }
-  .hero-art { align-self: end; justify-self: center; position: relative; z-index: 3; margin-bottom: clamp(1.5rem, 3vw, 3rem); }
+  .hero-art { align-self: end; justify-self: center; position: relative; margin-bottom: clamp(1.5rem, 3vw, 3rem); }
+  /* The wrap's brand-blue panel with light rays behind the Big O */
+  .hero-art::before {
+    content: ''; position: absolute; z-index: 0;
+    left: 50%; bottom: -30%; width: 165%; aspect-ratio: 1; transform: translateX(-50%);
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 50% 50%, rgba(13, 114, 185, 0) 0 30%, var(--blue) 70%),
+      repeating-conic-gradient(from 0deg at 50% 50%, #2a8fd6 0deg 7deg, var(--blue) 7deg 18deg);
+  }
   .hero-art img {
+    position: relative; z-index: 3;
     width: clamp(240px, 30vw, 430px);
     filter: drop-shadow(0 18px 24px rgba(8, 18, 32, 0.45));
   }
@@ -406,10 +414,20 @@ const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentCol
   @keyframes settle { from { transform: translateY(18px) rotate(-3deg); } to { transform: none; } }
 
   @media (max-width: 860px) {
-    .hero-grid { grid-template-columns: 1fr; }
+    .hero { padding-top: 1.75rem; }
+    .hero-grid { grid-template-columns: 1fr; gap: 0; }
     .hero-copy { padding-bottom: 0; }
-    .hero-art { justify-self: end; margin: -1rem 0 0; padding-bottom: clamp(3.5rem, 9vw, 5rem); }
-    .hero-art img { width: clamp(170px, 46vw, 260px); }
+    .hero-art { justify-self: end; margin: 0.25rem 0 0; padding-bottom: clamp(3rem, 9vw, 4.5rem); }
+    .hero-art::before { width: 125%; bottom: -12%; }
+    .hero-art img { width: clamp(220px, 58vw, 280px); }
+  }
+  @media (max-width: 520px) {
+    .h1-slogan { font-size: 2.3rem; }
+    .h1-place { font-size: 1.15rem; margin-top: 0.6rem; }
+    .hero-sub { font-size: 1.05rem; }
+    .hero-actions { margin: 1.25rem 0 1rem; }
+    .hero-actions .btn-ghost { display: none; }
+    .facts-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1rem; }
   }
 
   /* ---------- Facts ---------- */
